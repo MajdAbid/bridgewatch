@@ -1,0 +1,272 @@
+{
+ "all": {
+  "auc": {
+   "all": {
+    "mean": 0.864,
+    "sd": 0.005
+   },
+   "matched on length + region": {
+    "mean": 0.796,
+    "sd": 0.006
+   },
+   "NY NJ CT PA": {
+    "mean": 0.721,
+    "sd": 0.008
+   },
+   "rest of US": {
+    "mean": 0.87,
+    "sd": 0.005
+   },
+   "over water": {
+    "mean": 0.799,
+    "sd": 0.01
+   },
+   "over land": {
+    "mean": 0.875,
+    "sd": 0.005
+   },
+   "pos = NBI new": {
+    "mean": 0.91,
+    "sd": 0.006
+   },
+   "pos = reconstr./web": {
+    "mean": 0.651,
+    "sd": 0.004
+   }
+  },
+  "ops": {
+   "prec@80rec_all": {
+    "mean": 0.812,
+    "sd": 0.01
+   },
+   "prec@80rec_tristate": {
+    "mean": 0.353,
+    "sd": 0.016
+   },
+   "rec@90prec_all": {
+    "mean": 0.653,
+    "sd": 0.023
+   }
+  },
+  "note": "E1: does 0.6 m NAIP change (DINOv2 patch stats) add to the 10 m model?",
+  "n": 1391,
+  "seconds": 90,
+  "when": "2026-10-27 01:23"
+ },
+ "all+naip": {
+  "auc": {
+   "all": {
+    "mean": 0.867,
+    "sd": 0.005
+   },
+   "matched on length + region": {
+    "mean": 0.806,
+    "sd": 0.007
+   },
+   "NY NJ CT PA": {
+    "mean": 0.716,
+    "sd": 0.008
+   },
+   "rest of US": {
+    "mean": 0.876,
+    "sd": 0.006
+   },
+   "over water": {
+    "mean": 0.812,
+    "sd": 0.011
+   },
+   "over land": {
+    "mean": 0.876,
+    "sd": 0.005
+   },
+   "pos = NBI new": {
+    "mean": 0.916,
+    "sd": 0.004
+   },
+   "pos = reconstr./web": {
+    "mean": 0.641,
+    "sd": 0.011
+   }
+  },
+  "ops": {
+   "prec@80rec_all": {
+    "mean": 0.814,
+    "sd": 0.009
+   },
+   "prec@80rec_tristate": {
+    "mean": 0.336,
+    "sd": 0.012
+   },
+   "rec@90prec_all": {
+    "mean": 0.69,
+    "sd": 0.016
+   }
+  },
+  "note": "E1: does 0.6 m NAIP change (DINOv2 patch stats) add to the 10 m model?",
+  "n": 1391,
+  "seconds": 90,
+  "when": "2026-10-27 01:25"
+ },
+ "all+naip+naipemb": {
+  "auc": {
+   "all": {
+    "mean": 0.869,
+    "sd": 0.004
+   },
+   "matched on length + region": {
+    "mean": 0.803,
+    "sd": 0.004
+   },
+   "NY NJ CT PA": {
+    "mean": 0.718,
+    "sd": 0.006
+   },
+   "rest of US": {
+    "mean": 0.877,
+    "sd": 0.003
+   },
+   "over water": {
+    "mean": 0.806,
+    "sd": 0.008
+   },
+   "over land": {
+    "mean": 0.88,
+    "sd": 0.003
+   },
+   "pos = NBI new": {
+    "mean": 0.918,
+    "sd": 0.003
+   },
+   "pos = reconstr./web": {
+    "mean": 0.642,
+    "sd": 0.008
+   }
+  },
+  "ops": {
+   "prec@80rec_all": {
+    "mean": 0.816,
+    "sd": 0.006
+   },
+   "prec@80rec_tristate": {
+    "mean": 0.353,
+    "sd": 0.011
+   },
+   "rec@90prec_all": {
+    "mean": 0.682,
+    "sd": 0.011
+   }
+  },
+  "note": "E3: full NAIP embedding change (PCA16) on top of the NAIP stats",
+  "n": 1391,
+  "seconds": 89,
+  "when": "2026-10-27 01:40"
+ },
+ "all+s1": {
+  "auc": {
+   "all": {
+    "mean": 0.871,
+    "sd": 0.003
+   },
+   "matched on length + region": {
+    "mean": 0.806,
+    "sd": 0.007
+   },
+   "NY NJ CT PA": {
+    "mean": 0.717,
+    "sd": 0.014
+   },
+   "rest of US": {
+    "mean": 0.882,
+    "sd": 0.005
+   },
+   "over water": {
+    "mean": 0.806,
+    "sd": 0.009
+   },
+   "over land": {
+    "mean": 0.882,
+    "sd": 0.003
+   },
+   "pos = NBI new": {
+    "mean": 0.92,
+    "sd": 0.002
+   },
+   "pos = reconstr./web": {
+    "mean": 0.647,
+    "sd": 0.013
+   }
+  },
+  "ops": {
+   "prec@80rec_all": {
+    "mean": 0.829,
+    "sd": 0.006
+   },
+   "prec@80rec_tristate": {
+    "mean": 0.352,
+    "sd": 0.016
+   },
+   "rec@90prec_all": {
+    "mean": 0.685,
+    "sd": 0.012
+   }
+  },
+  "note": "E2: annual Sentinel-1 radar (VV, VH, VV sd) as a third sequence",
+  "n": 1391,
+  "seconds": 111,
+  "when": "2026-10-27 02:02"
+ },
+ "all+naip+s1": {
+  "auc": {
+   "all": {
+    "mean": 0.874,
+    "sd": 0.004
+   },
+   "matched on length + region": {
+    "mean": 0.81,
+    "sd": 0.006
+   },
+   "NY NJ CT PA": {
+    "mean": 0.729,
+    "sd": 0.015
+   },
+   "rest of US": {
+    "mean": 0.882,
+    "sd": 0.004
+   },
+   "over water": {
+    "mean": 0.815,
+    "sd": 0.012
+   },
+   "over land": {
+    "mean": 0.884,
+    "sd": 0.005
+   },
+   "pos = NBI new": {
+    "mean": 0.924,
+    "sd": 0.002
+   },
+   "pos = reconstr./web": {
+    "mean": 0.642,
+    "sd": 0.015
+   }
+  },
+  "ops": {
+   "prec@80rec_all": {
+    "mean": 0.832,
+    "sd": 0.005
+   },
+   "prec@80rec_tristate": {
+    "mean": 0.356,
+    "sd": 0.032
+   },
+   "rec@90prec_all": {
+    "mean": 0.711,
+    "sd": 0.008
+   }
+  },
+  "note": "E2: annual Sentinel-1 radar (VV, VH, VV sd) as a third sequence",
+  "n": 1391,
+  "seconds": 113,
+  "when": "2026-10-27 02:04"
+ }
+}

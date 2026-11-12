@@ -1,0 +1,492 @@
+[
+  {
+    "site": "nbi_CT_03432",
+    "name": "Route 42 over Naugatuck River and Metro-North Railroad",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No CTDOT project, advisory or news item found for replacement or rehabilitation of this bridge in 2016-2026; the only inventory record found describes a 1966 steel stringer structure in fair condition.",
+    "sources": [
+      "https://bridgelookup.com/bridge/76327"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_03426",
+    "name": "Route 2A over NECRR, P&WRR and Thames River (Mohegan-Pequot Bridge)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The Thames crossing on Route 2A is the Mohegan-Pequot Bridge; sources show no replacement in 2016-2026, a proposed added bridge was deferred, and the Preston work was over other waterways.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mohegan%E2%80%93Pequot_Bridge",
+      "https://bridgelookup.com/bridge/76325"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000034057",
+    "name": "SR 127 (Buckingham Street) over Allegheny River, Tidioute truss bridge",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT's Tidioute Truss Bridge Preservation Project (deck and substructure repair, painting) is only planned, with construction slated for 2028, outside the window.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/projects-near-you/district-1-projects/route-127-truss-bridge",
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-1/2026/penndot-announces-a-public-meeting-for-the-tidioute-truss-bridge"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000040253",
+    "name": "US 219 over Casselman River and CSX railroad (Meyersdale)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Sources cover a 2013-2016 US 219 Somerset-Meyersdale construction contract and a planned 2029-2031 Meyersdale-Maryland project, but none names this bridge.",
+    "sources": [
+      "https://www.constructionequipmentguide.com/after-funding-delays-work-on-us-219-begins/23720?markdown=1",
+      "https://www.yahoo.com/news/route-219-project-clears-regulatory-223200110.html"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000007943",
+    "name": "SR 422 eastbound over Lake Arthur (Moraine State Park)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT plans replacement of the dual Route 422 bridges over Pleasant Valley Road for 2027-2028, which is after the window and a different crossing; no work found on the Lake Arthur span.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/projects-near-you/district-10-projects/route-422-over-route-4005"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_00115A",
+    "name": "I-95 over Yellow Mill Pond and Route 130 (Bridgeport)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The I-95 Bridgeport reconstruction that rebuilt this crossing was finished in 1999, before the window; no 2016-2026 work found on this structure.",
+    "sources": [
+      "https://cegltd.com/massive-i-95-bridgeport-corridor-speeds-forward/4083"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000038555",
+    "name": "Delaware Expressway (I-95) over Mifflin Street to Christian Street (Philadelphia)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches found only general I-95 reconstruction material and no source naming the Mifflin or Christian Street structure.",
+    "sources": [
+      "https://www.pa.gov/i95Updates"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_02368C",
+    "name": "I-84 WB ramp TR827 (Route 2 WB to I-84 WB), East Hartford",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The 2015-2018 Route 2/I-84 East Hartford bridge package (including a 2018 superstructure replacement on Bridge 2369) is nearby, but this structure number is not confirmed as part of it.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2018/closure-of-route-2-eastbound-ramp-from-founders-bridge-over-i84-scheduled-for-april-20-2018-weather",
+      "https://www.easthartfordct.gov/home/news/information-on-rt-2-i-84-interchange-closures-and-detours"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_1136177",
+    "name": "I-295 southbound over Watsons Creek and NJ Transit D&R line",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for a Watsons Creek bridge project; results were for I-295 work in other states and older NJ repairs.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001077069",
+    "name": "Route 907L (FDR Drive) over E 34th and E 35th Streets (Manhattan)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches returned FDR Drive projects at other locations (East 54th-63rd, East Houston, East 78th) and nothing for the 34th Street structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001091310",
+    "name": "Route 28 over South Street and county road (Otsego County)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A 2026 NYSDOT Southside Oneonta project covers NY 28 but names no bridge; the South Street structure was not identified.",
+    "sources": [
+      "https://www.wbng.com/2026/06/25/construction-ease-congestion-improve-safety-coming-oneonta/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000014371",
+    "name": "US 322 over Swatara Creek (Hummelstown)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT work on US 322 near the Swatara Creek bridge was pipe replacement and an intersection project ending 2027; none was confirmed on this bridge.",
+    "sources": [
+      "https://pa.gov/agencies/penndot/regional-offices/district-8/maintenance-and-traffic-bulletins/route-322-pipe-replacement-in-swatara-township--dauphin-county.html"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000039469",
+    "name": "SEPTA Park and Ride access ramp over access road (Delaware County)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for SEPTA Park and Ride 45G03 or this I-95 ramp bridge.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_06226",
+    "name": "I-291 WB over Route 159 and Deerfield Road (Windsor)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The 2026 I-291 work found is the Bissell Bridge over the Connecticut River, a different structure; no work found on this interchange bridge.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2026/bissell-bridge-rehabilitation-on-i-291-in-windsor-and-south-windsor"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001053882",
+    "name": "I-81 over North State Street and Route 290 junction (Syracuse)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The I-81 Viaduct program (north-side contracts since 2024) is ongoing and may include this structure, but no source names it.",
+    "sources": [
+      "https://www.constructionequipmentguide.com/work-continues-on-largest-project-in-nysdot-history/66608?markdown=1",
+      "https://spectrumlocalnews.com/nys/central-ny/news/2025/12/11/nysdot-gives-city-of-syracuse-i-81-project-update"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000028758",
+    "name": "SR 3007 (Stefko Boulevard) over Lehigh River (Minsi Trail Bridge, Bethlehem)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The Minsi Trail Bridge was reconstructed and opened in 1984, before the window; no 2016-2026 work found.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Minsi_Trail_Bridge"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_CT_03492",
+    "name": "Vacant Route 9 ramp over I-84 (Exit 39A, Farmington)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "CTDOT's 2024 and 2025 Exit 39A work was on the westbound ramp (Bridge 03490); this structure (03492) is not confirmed as part of it.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2025/bridge-work-on-i-84-westbound-ramp-39a",
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2024/closure-of-i84-eastbound-exit-39a-ramp-in-farmington"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000004610",
+    "name": "SR 73 over Maiden Creek (Lake Ontelaunee dam)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A PennDOT Ontelaunee (Lake) Bridge replace/rehab project is listed as under development with no construction shown; the listing uses SR 1003, so the match to SR 73 is uncertain.",
+    "sources": [
+      "https://gis.penndot.gov/paprojects/pdf/SummaryReport_Progress_Statewide_Under_Dev.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_3000001",
+    "name": "NJ Route 73 over Delaware River (Tacony-Palmyra Bridge)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2016",
+    "end": null,
+    "evidence": "Wikipedia reports rehabilitation and traffic-control improvements on the Tacony-Palmyra Bridge began in 2016; a July 2026 bid listing covers further structural steel and bearing repairs.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tacony%E2%80%93Palmyra_Bridge",
+      "https://projects.constructconnect.com/details/7636817-miscellaneous-structural-steel-repairs-and-bearing-replacement&find_loc=new-jersey-08065"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000002831",
+    "name": "Ramp B over Ramp U, Bridge Street and Pine Creek (Pittsburgh SB ramp to Route 28)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches did not return any source on this ramp structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001072520",
+    "name": "Route 220 over NY Susquehanna and Western RR and Chenango River (Norwich)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches returned only Route 220 projects in Pennsylvania and Virginia; no Norwich NY structure found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_01431",
+    "name": "I-291 over Connecticut River and PRV Road (Bissell Bridge)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2026",
+    "end": null,
+    "evidence": "CTDOT's Bissell Bridge rehabilitation on I-291 was awarded May 2026 (super- and substructure repairs, joint reconstruction, scheduled completion November 2027) and lane changes for it began October 2026.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2026/fall-2026-update-for-bissell-bridge-rehabilitation-on-i-291-in-windsor-and-south-windsor",
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2026/bissell-bridge-rehabilitation-on-i-291-in-windsor-and-south-windsor"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NY_000000003305510",
+    "name": "CR 16 over Hudson River Bikeway (Corinth)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for a Corinth, NY CR 16 bridge project.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000003895",
+    "name": "SR 65 access road over Norfolk Southern and SR 65 (Beaver County area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches found PennDOT Route 65 work in Beaver County on other crossings (Connoquenessing Creek) and nothing on this structure.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-65-bridge-replacement-project-begins-tuesday-in-beaver-cou"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000007646",
+    "name": "PA 32 / NJ 12 Uhlerstown-Frenchtown Bridge (Delaware River)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2025-02",
+    "end": null,
+    "evidence": "The Delaware River Joint Toll Bridge Commission ran a multi-phase rehabilitation of the 1931 truss from early 2025, with a Pennsylvania-bound detour from February 2025 through a planned November 2025 end; completion was not confirmed.",
+    "sources": [
+      "https://www.wfmz.com/news/area/western-newjersey/hunterdon-county/work-on-uhlerstown-frenchtown-toll-supported-bridge-to-begin-thursday-months-long-traffic-detour-to/article_0247657e-ee48-11ef-9a05-27079ef1d10c.html",
+      "https://drjtbc.org/2025/01/uninterrupted-9-month-long-pa-bound-traffic-detour-to-begin-on-or-about-february-13-at-uhlerstown-frenchtown-bridge/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NJ_M07946I",
+    "name": "NSI roadway over Beaverdam Brook (Monmouth County area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for this structure or brook.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000034010",
+    "name": "SR 59 Kinzua Road over Jakes Run (Mead Township)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT's 2024-2025 Route 59 rehabilitation in Mead Township was over Kinzua Creek on a 1962 truss, not this structure over Jakes Run.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-1/2025/lane-restrictions-lifted-on-route-59-bridge-in-warren-county"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000002027",
+    "name": "Glenfield Viaduct over NS RR, SR 65 and E. Beaver Street",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT's Glenfield Viaduct (Route 4165) preservation work is planned for 2027-2028 and sits in Allegheny County, which does not match this record's coordinates; no work confirmed.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/projects-near-you/district-11-projects/glenfield-viaduct-preservation"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002247640",
+    "name": "39th Street bridge over Sunnyside Yard (Queens)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a 2025 cosmetic repainting of the 39th Street bridge was found; the Amtrak yard work does not name this structure.",
+    "sources": [
+      "https://qns.com/2025/03/council-member-won-district-council-9-partner-to-repaint-graffiti-covered-39th-street-bridge-in-lic/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_00000000109254A",
+    "name": "I-90 EB ramp to Route 9 SB over CSX and Amtrak (Albany area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches returned the Castleton-on-Hudson I-90 bridge and nothing for this ramp.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000038651",
+    "name": "I-95 southbound over Amtrak at Ashburner Street (Philadelphia)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT's 2024 Ashburner Street closures were for grinding and striping; a 27-bridge I-95 repair contract exists but this structure is not named.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-6/2024/construction-activities-scheduled-at-night-on-i-95-south-in-philadelphia---"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000036017",
+    "name": "SR 56 over Kiski River and SR 2054 (Vandergrift Bridge)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No PennDOT replacement or major rehabilitation found; the only record found describes a 1933 truss in fair condition.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/List_of_crossings_of_the_Kiskiminetas_River"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000017042",
+    "name": "SR 4038 Layton Bridge over Youghiogheny River (Fayette County)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2026-01",
+    "end": null,
+    "evidence": "PennDOT broke ground on the Layton Bridge replacement in January 2026 and lists the project in construction, with completion expected November 2029.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-12/2026/shapiro-administration-breaks-ground-on-layton-bridge-replacemen",
+      "https://www.monvalleyindependent.com/2026/01/12/ground-broken-for-layton-bridge-replacement-project"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_PA_000000000029048",
+    "name": "SR 405 over North Branch Susquehanna River (Edison/Packers Island bridge)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2026",
+    "end": null,
+    "evidence": "A 2026 PennDOT job on the two Susquehanna bridges between Northumberland and Sunbury applied an epoxy overlay and new markings; this is maintenance-level work and the match to this structure is not certain.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-3/2026/bridge-work-this-weekend-on-edison-bridge-in-northumberland-coun"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_06026",
+    "name": "Route 156 over Niantic River (Niantic River Draw Bridge, Bridge 06026)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2020-04",
+    "end": null,
+    "evidence": "CTDOT's Niantic River Draw Bridge (06026) rehabilitation began April 2020 (steel painting, member and deck joint replacement, concrete deck repair, electrical and control house work), with a two-week full closure in March 2021.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2020/rehabilitation-of-bridge-06026-carrying-route-156-over-the-niantic-river-in-east-lyme-and-waterford",
+      "https://theday.com/local-news/20210227/two-week-detour-for-route-156-bridge-over-niantic-river-to-begin-march-7"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NJ_0716158",
+    "name": "NJ 21 southbound viaduct over Route 7/21 junction (Newark)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2013",
+    "end": "2016",
+    "evidence": "A NJDOT capital program entry describes a $30.7M southbound Route 21 viaduct rehabilitation (deck, parapets, structural repairs) from 2013 with completion scheduled for 2016.",
+    "sources": [
+      "https://nj.gov/transportation/capital/tcp14/sec3/county/essex.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NE_S48000310R",
+    "name": "I-480 eastbound over 20th to 16th Streets (Omaha)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2021-03",
+    "end": null,
+    "evidence": "NDOT's 2021 I-480 project (Hawkins Construction, awarded March 2021) covered bridge repairs and bridge overlay between 20th Street and the Missouri River; completion date not confirmed.",
+    "sources": [
+      "https://www.wowt.com/2021/03/16/ndot-starts-i-480-construction-project/",
+      "https://dot.nebraska.gov/media/0bpb25nv/march-update-letter-english.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_022200001416578",
+    "name": "IH-820 E to IH-35 N connector over IH-35W/IH-820 interchange (Fort Worth)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Sources describe the I-820/IH-35W interchange rebuilt through about 2018 with replacement of nine minor bridges over Mark IV Parkway and Little Fossil Creek, not this connector structure.",
+    "sources": [
+      "https://www.aaroads.com/guides/i-820-west-tx"
+    ],
+    "confidence": "low"
+  }
+]

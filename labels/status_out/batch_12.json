@@ -1,0 +1,447 @@
+[
+  {
+    "site": "nbi_NY_000000001073010",
+    "name": "150th Street bridge over I-878 (Bruckner Expwy), Bronx/Queens",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searched once; results were about other NYC bridges and no source for this crossing or any 2016-2026 work was found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000040929",
+    "name": "SR 3008 bridge over Allegheny River, Kennerdell (Clinton Twp., Venango Co., PA)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Wikipedia says the current girder bridge replaced a 1907 truss in 2000 (outside window); no 2016-2026 replacement or rehab found.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Kennerdell_Bridge"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000006041450",
+    "name": "US 219 bridge over Allegany River, Salamanca area (BIN 6041450)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A 2022 NYSDOT notice mentions planned general repairs (deck, joints, bearings, substructure) with completion in fall 2024, but I could not retrieve a source URL that I verified for this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002247300",
+    "name": "Thomson Avenue bridge over Sunnyside Yard rail complex, Long Island City",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Forgotten NY history article covers the bridge's origins (early 1900s) and a probably 1980s canopy; no 2016-2026 replacement or rehab found.",
+    "sources": [
+      "https://forgotten-ny.com/2021/10/thomson-avenue-bridge/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002240027",
+    "name": "Route 27 / FDR Drive bridge over East River, lower Manhattan (40.7096, -73.9919)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The NYSDOT FDR rehab I found (E 54th-63rd St, $136M) is about 1.5 miles north, so it does not match these coordinates; no dates or source for this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_00286",
+    "name": "I-395 bridge over Quinebaug River, Killingly, CT",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Found only a 2011 bearing-replacement notice for I-395 over Route 12 and a 1956 build record; nothing on this river bridge in 2016-2026.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_3200004",
+    "name": "Delaware Memorial Bridge, I-295/US 40 (northbound structure)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2022",
+    "end": "2023",
+    "evidence": "DRBA completed a $71M deck rehabilitation: top 2 in. of deck slabs replaced with UHPC plus deck relief and expansion joint replacement, in phases finishing Nov 2022 and before Thanksgiving 2023.",
+    "sources": [
+      "https://www.enr.com/articles/59377-best-project-highway-bridge-delaware-memorial-bridge-deck-rehabilitation-project",
+      "https://whyy.org/articles/delaware-memorial-bridge-resurfacing-project-finished/",
+      "https://www.drba.net/sites/default/files/2022-11/UHPC%20Completion%20Press%20Release.pdf"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_PA_000000000033932",
+    "name": "State Street (Veterans Memorial) bridge over Allegheny River, Oil City, PA",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2024-06",
+    "end": "2024-09",
+    "evidence": "PennDOT preservation project (deck, barriers, abutments, piers, expansion joints, lighting), contract about $2.7M, scheduled June to about September 2024; completion not confirmed.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-1/2024/preservation-work-on-the-state-street-bridge-in-oil-city-expected-to-start-next-month"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000009013",
+    "name": "PA 248 cantilever bridge (Cantilever, Northampton Co., PA)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches for a PA 248 cantilever bridge replacement turned up only unrelated structures (Northampton St bridge, I-476 over Lehigh River, a PA 248 tributary culvert).",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0226164",
+    "name": "I-80 bridge over Hackensack River area, 1.38 mi W of I-95 (Bergen Co., NJ)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results were 2008-2012 NJDOT/NJTPA capital documents for other Hackensack crossings; nothing on this I-80 structure in the window.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000005513219",
+    "name": "I-87 (Thruway) bridges over Catskill Creek, milepost 113.22, Catskill area",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2025",
+    "end": null,
+    "evidence": "Thruway Authority began a $9.3M preservation project on the bridges over Catskill Creek (concrete deck repairs, waterproofing membrane, asphalt, railings), with northbound work planned for 2025; completion not confirmed.",
+    "sources": [
+      "https://www.newyorkconstructionreport.com/?p=20408"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000028933",
+    "name": "NJ 94 / former US 611 Portland-Columbia bridge over Delaware River",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Route log describes the 1953 bridge and no later replacement; no 2016-2026 NJDOT or PennDOT work found.",
+    "sources": [
+      "https://alpsroads.net/roads/nj/spui/611.html"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000012217",
+    "name": "SR 220 bridge over Bald Eagle Creek, Castanea area, Clinton Co., PA",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT's 2025-2026 Route 220 preservation work in Clinton County (including six Castanea Twp. bridge decks from June 2026) may include this crossing, but no source names this bridge.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_1321150",
+    "name": "NJ 71 drawbridge over Shark River (Belmar/Avon-by-the-Sea)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only interim foundation and mechanical repairs after 2025 failures (reopened Aug 2025), which are not major rehabilitation; the 2011 electrical/mechanical rehab predates the window and the replacement is funded in the STIP but not yet built.",
+    "sources": [
+      "https://njbiz.com/route-71-drawbridge-reopens-belmar-avon/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000001095000",
+    "name": "NY Route 8 bridge over Susquehanna River, Afton (Chenango Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches returned only a historic 1868 suspension bridge and an unrelated rail bridge project in Afton; no Route 8 work found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000004050290",
+    "name": "NY Route 169 bridge at Canal Parking Lot, Herkimer/Mohawk area",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a 2010 Route 169 repair over Stoney Creek turned up; the Canal Parking Lot structure was not identified.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_4100001",
+    "name": "County Road 560 bridge over Delaware River, Dingmans Ferry area (Pike Co., PA/NJ)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Dingmans Ferry toll bridge is privately owned; no replacement or rehab project found for 2016-2026.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/County_Route_560_(New_Jersey)"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000004423081",
+    "name": "I-90 (Thruway) bridge over Erie Canalway Trail, near Interchange 28 (Herkimer area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Thruway bridge and Erie Canal Rail Trail projects found (Route 5S, $12.3M, fall 2026) are at a different location; this structure was not matched.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000004434120",
+    "name": "Oneida Street bridge over Oswego River, Oswego, NY",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches found only a Fulton, NY Oneida Street bridge over the canal and unrelated Oneida County projects.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000020944",
+    "name": "I-476 (PA Turnpike) bridge over Lackawanna River, Moosic, PA",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Found I-476 resurfacing elsewhere and a Route 3015 bridge over the Lackawanna (2027-2028), not this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000002811",
+    "name": "Fort Pitt Bridge over Route 837 / Carson St, Pittsburgh",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a 2026 PennDOT lane restriction for bridge inspection and a West Carson St bridge rehab still in preliminary engineering were found, neither confirmed to be this structure.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-837-west-carson-street-lane-restriction-next-week-"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000005002419",
+    "name": "I-90 (Thruway) bridge over NY Route 5, Herkimer area",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A Herkimer Thruway bridge replacement ($20.5M, due fall 2026) was found but crosses Mohawk St (Route 28), not Route 5, so it is not confirmed as this bridge.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_M09132A",
+    "name": "NJ Turnpike bridge near Interchange 11 / Route 444",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NJTA capital program results (widening, 56 of 66 bridges, construction from 2026) are generic; no source for this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000005501163",
+    "name": "Route 907K / Ramp 100X bridge, Bronx (I-87 junction, Bronx)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Route and ramp designations returned no matching NYSDOT or MTA project; only unrelated Cross Bronx and Whitestone work found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_E10620A",
+    "name": "NJ Turnpike TNW-14 roadway bridge over Passaic River, Newark/Kearny area",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results were NJDOT Pulaski Skyway and Route 280 documents, and NJTA programs too general to identify this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000014743",
+    "name": "Mulberry Street / S 10th Street ramp bridge over Paxton Creek, Harrisburg, PA",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Mulberry Street Bridge over Cameron St/Paxton Creek was rehabilitated 2014-2015 ($12.2M, before the window); no 2016-2026 work found and the ramp identity is unconfirmed.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Mulberry_Street_Bridge"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_122B512",
+    "name": "Talmadge Avenue bridge over Bound Brook / Raritan area, Bound Brook NJ",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Undated Wikipedia note says the replacement Talmadge Ave bridge is functionally complete, but the date is unknown and the NBI road name differs.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000005511570",
+    "name": "I-90 bridge over Cattaraugus Creek, near Silver Creek interchange (NY)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Found a $20.8M I-90 pavement rebuild near Silver Creek (exits 57A-58) and a rail bridge over Cattaraugus Creek, neither confirmed as this bridge.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000037108",
+    "name": "SR 29 (Bridge St) bridge over Susquehanna River, Tunkhannock, PA",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT's planned bearing, joint and concrete repairs are scheduled for spring-fall 2027, after the window; an earlier undated lane restriction for an expansion joint was also found.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/projects-near-you/district-4-projects/route-29-over-susquehanna-river-bridge-project"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000001039449",
+    "name": "NY Route 179 / Jefferson Ave bridge, Buffalo area (over Jeffery Blvd)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches returned Detroit's Jefferson Avenue and Missouri/Wisconsin Route 179 projects; no Buffalo-area NY 179 bridge work found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000005523630",
+    "name": "Barnhart Island Road bridge, St. Lawrence River/Seaway canal (Massena/Ogdensburg area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a CanalPlan waterways listing for Barnhart Island Road was found; no transportation project record.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002267718",
+    "name": "79th Street bridge/traffic circle over Amtrak, Riverside Park, Manhattan",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A 2019 DOT presentation planned rehab of the rotunda and bridge over Amtrak (last renovated 1975), and the Boat Basin reconstruction only reached environmental review in Oct 2026; no completed 2016-2026 work confirmed.",
+    "sources": [
+      "https://www.nyc.gov/assets/manhattancb7/downloads/pdf/CB7_Rotunda_%20Presentation_5_9_19.pdf",
+      "https://dec.ny.gov/news/environmental-notice-bulletin/2026-10-07/seqr/manhattan-79th-street-boat-basin-reconstruction-project"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000005512199",
+    "name": "I-190 bridge over US 62 / Norfolk Southern, Tonawanda (Buffalo area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Search returned PA Route 62 and I-290 Tonawanda bridge projects only, not this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001074112",
+    "name": "I-490 bridge over I-590, Rochester NY (Brighton/Perinton area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NYSDOT's $51.5M I-590 bridge repair/replacement (through Dec 2028, Monroe Ave and Allens Creek Rd) is a possible match but the crossing is not confirmed.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002229430",
+    "name": "Route 907V / Dyckman Street bridge over Harlem River (Amtrak), Manhattan",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No Dyckman St or Route 907V project found; the Harlem River lift-bridge rehab (2016) is a Metro-North structure at a different site.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000025763",
+    "name": "SR 79 bridge over Lake Wilhelm, New Vernon Twp., Mercer Co., PA",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No PA Route 79 Lake Wilhelm project found; results were Missouri/New York Route 79 and Route 98 projects.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000027775",
+    "name": "Egypt Road bridge over Perkiomen Creek, Oaks, PA",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No Egypt Road bridge project found; nearby Perkiomen Creek bridge replacements (Church Rd, Niantic Rd, Salford St) do not match.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001002440",
+    "name": "NY Route 5 bridge over West Canada Creek, Herkimer Co., NY",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Found a NYSDOT Route 5 replacement over East Canada Creek (Manheim-St. Johnsville, spring 2027), a different crossing; no West Canada Creek project.",
+    "sources": [],
+    "confidence": "low"
+  }
+]

@@ -1,0 +1,66 @@
+{
+ "inputs": "s2+ae+trk+naip+s1",
+ "auc": {
+  "all": {
+   "mean": 0.849,
+   "sd": 0.006
+  },
+  "matched on length + region": {
+   "mean": 0.79,
+   "sd": 0.007
+  },
+  "NY NJ CT PA": {
+   "mean": 0.683,
+   "sd": 0.013
+  },
+  "rest of US": {
+   "mean": 0.863,
+   "sd": 0.008
+  },
+  "over water": {
+   "mean": 0.793,
+   "sd": 0.016
+  },
+  "over land": {
+   "mean": 0.86,
+   "sd": 0.009
+  },
+  "pos = NBI new": {
+   "mean": 0.9,
+   "sd": 0.008
+  },
+  "pos = reconstr./web": {
+   "mean": 0.615,
+   "sd": 0.008
+  }
+ },
+ "ops": {
+  "prec@80rec_all": {
+   "mean": 0.794,
+   "sd": 0.011
+  },
+  "prec@80rec_tristate": {
+   "mean": 0.315,
+   "sd": 0.013
+  },
+  "rec@90prec_all": {
+   "mean": 0.616,
+   "sd": 0.019
+  }
+ },
+ "onset_within_1y": {
+  "mean": 0.468,
+  "sd": 0.014
+ },
+ "finish_within_1y": {
+  "mean": 0.598,
+  "sd": 0.023
+ },
+ "n_onset": 276,
+ "n_finish": 243,
+ "same_sites_as_rule": {
+  "n": 162,
+  "model": 0.494,
+  "rule": 0.444
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "encoder": "random init",
+ "iters": 4000,
+ "thr": 0.75,
+ "train": {
+  "f1": 0.6353,
+  "precision": 0.6509,
+  "recall": 0.6204,
+  "iou": 0.4655
+ },
+ "test": {
+  "f1": 0.5864,
+  "precision": 0.6616,
+  "recall": 0.5265,
+  "iou": 0.4148
+ },
+ "test_per_city": {
+  "brasilia": 0.5739,
+  "montpellier": 0.7514,
+  "norcia": 0.3023,
+  "rio": 0.487,
+  "saclay_w": 0.1337,
+  "valencia": 0.0025,
+  "dubai": 0.5129,
+  "lasvegas": 0.7612,
+  "milano": 0.3228,
+  "chongqing": 0.4249
+ }
+}

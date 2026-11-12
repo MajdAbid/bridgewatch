@@ -1,0 +1,555 @@
+[
+ {
+  "name": "US 60 Cumberland River bridge at Smithland (Jim R. Smith bridge replacement)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2022-05",
+  "end": null,
+  "evidence": "WKMS (2022-05-13): construction of the new U.S. 60 Cumberland River bridge at Smithland is ahead of schedule; a $63.6M replacement, completion date not stated in sources.",
+  "sources": [
+   "https://www.wkms.org/government-politics/2022-05-13/construction-of-new-u-s-60-cumberland-river-bridge-at-smithland-ahead-of-schedule",
+   "https://aashtojournal.transportation.org/?p=30092"
+  ],
+  "confidence": "medium",
+  "site": "nbi_KY_070B00086N"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found only a Norfolk Virginia Beach Boulevard bridge rehab over Broad Creek, not an I-264 bridge.",
+  "sources": [],
+  "confidence": "low",
+  "site": "nbi_VA_000000000020982"
+ },
+ {
+  "name": "LaGuardia Airport Terminal C outer roadway network (bridge identity unconfirmed)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2021-06-03",
+  "evidence": "Governor announces completion of LaGuardia Airport's new outer roadway network (politicsny, 2021-06-03); 26 new bridges/flyovers were part of the work.",
+  "sources": [
+   "https://politicsny.com/2021/06/03/governor-announces-completion-of-laguardia-airports-new-outer-roadway-network/"
+  ],
+  "confidence": "low",
+  "site": "nbi_NY_000000005525291"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search returned only a 2012 TxDOT notice for the US 83 La Joya Relief Route; no bridge project at La Joya Lake found.",
+  "sources": [
+   "https://ftp.txdot.gov/pub/txdot-info/phr/notices/us83-la-jolla-111512.pdf"
+  ],
+  "confidence": "low",
+  "site": "nbi_TX_211090003902467"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found no 2018 reconstruction record for the BW 8 bridge over Mykawa Road and BNSF; only unrelated Pearland Mykawa Road widening notes.",
+  "sources": [
+   "https://pearlandtx.gov/departments/engineering-and-public-works/projects-division/project-updates/mykawa-road-widening"
+  ],
+  "confidence": "low",
+  "site": "nbi_TX_121020325604294"
+ },
+ {
+  "name": "Commodore Schuyler F. Heim Bridge (SR 47 over Cerritos Channel)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2011",
+  "end": "2020-09",
+  "evidence": "Replacement of the 1948 lift bridge began in 2011 and the new bridge was completed in September 2020.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Commodore_Schuyler_F._Heim_Bridge"
+  ],
+  "confidence": "medium",
+  "site": "nbi_CA_533032"
+ },
+ {
+  "name": "Old River Road bridge over Sacramento Weir (Sacramento Bypass)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2023",
+  "end": "ongoing",
+  "evidence": "Granite won a ~$173M contract in May 2023 to widen the weir and build a new Old River Road bridge; construction began in 2023 and completion slipped to December 2027.",
+  "sources": [
+   "https://khl.com/news/granite-wins-173m-sacramento-river-weir-widening-contract/8028894.article",
+   "https://hoodline.com/2026/09/sunken-foundation-pushes-sacramento-weir-expansion-to-winter-2027/"
+  ],
+  "confidence": "medium",
+  "site": "nbi_CA_22C0152"
+ },
+ {
+  "name": null,
+  "status": "no_major_work_found",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "NCDOT's interim bridge over New Inlet on NC 12 was completed in 2017, before the window; no 2016-2026 work found at this crossing.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/New_Inlet"
+  ],
+  "confidence": "low",
+  "site": "nbi_NC_000000000550069"
+ },
+ {
+  "name": "I-610 South Loop eastbound to I-45 northbound direct connector (Houston)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2020-06",
+  "evidence": "TxDOT announced the I-610 South Loop eastbound to I-45 Gulf Freeway northbound direct connector was complete in June 2020, part of a $66.5M interchange project.",
+  "sources": [
+   "https://houston.culturemap.com/news/city-life/06-02-20-610-south-loop-45-gulf-freeway-interchange-connecter-eastbound-complete-txdot"
+  ],
+  "confidence": "medium",
+  "site": "nbi_TX_121020027116449"
+ },
+ {
+  "name": "High Bridge, Highbridge Park (identity to be confirmed)",
+  "status": "no_major_work_found",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "High Bridge $61M restoration broke ground January 2013, with completion targeted for December 2014; the 2015 city release reports restoration complete, before the window.",
+  "sources": [
+   "https://bronxboropres.nyc.gov/2015/06/09/nyc-parks-partners-with-nyc-department-of-design-and-construction-to-re-open-the-high-bridge-to-the-public/"
+  ],
+  "confidence": "low",
+  "site": "nbi_NY_000000002066919"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found no replacement of the Tolland Turnpike bridge over I-84; only expansion-joint work and unrelated Route 74 bridge work.",
+  "sources": [
+   "https://portal.ct.gov/dot/ctdot-construction-advisories/2015/replacement-of-expansion-joints-on-twelve-bridges-in-vernon-manchester-east-hartford-enfield-hartfor"
+  ],
+  "confidence": "low",
+  "site": "nbi_CT_05688"
+ },
+ {
+  "name": "Varina-Enon Bridge (I-295 over James River)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found no replacement project for the I-295 James River crossing in one search.",
+  "sources": [
+   "https://www.aaroads.com/interstate-guide/i-295-va/"
+  ],
+  "confidence": "low",
+  "site": "nbi_VA_000000000010007"
+ },
+ {
+  "name": "I-75 southbound to I-74 westbound ramp, Mill Creek Expressway Phase 5B (Cincinnati)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": null,
+  "evidence": "A 2023 ODOT/Hamilton County status report says Phase 5B builds a new ramp from I-75 southbound to I-74 westbound.",
+  "sources": [
+   "https://www.hamilton-co.org//Userfiles/DBFiles/server_3788196/202301/19290573/ham_co_tid_01_23_23.pdf"
+  ],
+  "confidence": "medium",
+  "site": "nbi_OH_3115838"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Searches found 2005-2008 ramp wall repair near 181st Street and a 2020 MTA roadway completion at the Henry Hudson Bridge, not a dated project at this ramp.",
+  "sources": [
+   "https://hudsonvalley.news12.com/construction-on-henry-hudson-done-more-work-ahead-34821838"
+  ],
+  "confidence": "low",
+  "site": "nbi_NY_00000000552250C"
+ },
+ {
+  "name": "SH 310 bridge over UPRR, 0.6 mi S of US 175 (Dallas)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2023",
+  "evidence": "Bridgelookup lists the SH 310 structure over UPRR 0.6 mi south of US 175 with a 2023 build year.",
+  "sources": [
+   "https://bridgelookup.com/bridge/sh-310-over-uprr-553092"
+  ],
+  "confidence": "medium",
+  "site": "nbi_TX_180570009201422"
+ },
+ {
+  "name": "Highway 367 White River bridge at Newport (over White River and RR)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2015",
+  "end": "2022-08",
+  "evidence": "ArDOT opened the new Highway 367 bridge to traffic in early August 2022, after construction began in 2015.",
+  "sources": [
+   "https://www.kait8.com/2022/08/06/newport-bridge-opens-after-years-development",
+   "https://bridgelookup.com/bridge/30321"
+  ],
+  "confidence": "medium",
+  "site": "nbi_AR_000000000007289"
+ },
+ {
+  "name": "Main Channel Bridge, Winona (MN 43 over Mississippi River)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2016",
+  "end": "2019-07-01",
+  "evidence": "Wikipedia lists the rehabilitated original cantilever bridge reopening July 1, 2019; the span had been closed since 2016 for renovations.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Main_Channel_Bridge_(Winona)",
+   "https://www.mprnews.org/story/2019/06/30/winona-celebrate-completion-bridge-project"
+  ],
+  "confidence": "medium",
+  "site": "nbi_MN_5900"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search returned only 2013-2014 Turnpike widening forum threads for Exits 6-8A, nothing at the Exit 4 U-turn bridge.",
+  "sources": [],
+  "confidence": "low",
+  "site": "nbi_NJ_M03702A"
+ },
+ {
+  "name": "Greenback Valley Road bridge over Tonto Creek (Gila County, AZ)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2022-09",
+  "end": "2024-06",
+  "evidence": "Construction of the Tonto Creek bridge began in September 2022 and the bridge opened to traffic on a Monday in June 2024.",
+  "sources": [
+   "https://www.kjzz.org/2023-12-11/content-1865364-new-bridge-over-tonto-creek-set-open-may-2024",
+   "https://www.kjzz.org/news/2024-06-21/tonto-creek-bridge-opens-to-traffic-ceremony-planned-saturday"
+  ],
+  "confidence": "high",
+  "site": "nbi_AZ_11167"
+ },
+ {
+  "name": "NH 119 Connecticut River bridge, Hinsdale-Brattleboro",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2021-09",
+  "end": "2024-12-04",
+  "evidence": "NHDOT/VTrans replaced the two Connecticut River crossings with one new bridge; work began September 2021 and the bridge opened to motor vehicles December 4, 2024.",
+  "sources": [
+   "https://ibrattleboro.com/?p=75758",
+   "https://dot.nh.gov/news-and-media/bridge-work-route-119-over-connecticut-river-hinsdale"
+  ],
+  "confidence": "high",
+  "site": "nbi_NH_012500430004400"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found no source on a Route 12 ramp at the Scotland Avenue / Heinz Field interchange.",
+  "sources": [],
+  "confidence": "low",
+  "site": "nbi_PA_000000000002924"
+ },
+ {
+  "name": "Marc Basnight Bridge (formerly Bonner Bridge), NC 12 over Oregon Inlet",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2016-03",
+  "end": "2019",
+  "evidence": "Construction of the replacement Oregon Inlet bridge began March 2016; NCDOT opened it to traffic in early 2019, with the old Bonner Bridge demolished afterward.",
+  "sources": [
+   "https://13newsnow.com/article/news/local/north-carolina/crews-open-new-oregon-inlet-bridge/291-1cc6c21c-1295-413e-910e-2910379b0f2b",
+   "https://www.equipmentworld.com/roadbuilding/article/14970741/north-carolina-bonner-bridge-replacement-could-get-new-name"
+  ],
+  "confidence": "medium",
+  "site": "nbi_NC_000000000550072"
+ },
+ {
+  "name": "I-35 / I-44 interchange bridge reconstruction (Oklahoma City)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": "2024-07",
+  "end": "2025",
+  "evidence": "ODOT started a bridge reconstruction project near I-35 and I-44 in July 2024, with work expected to last until 2025; ramp-level match not confirmed.",
+  "sources": [
+   "https://news9.com/story/668e795396e504585414cb8b/i-35-i-44-face-lane-narrowing-and-closures-as-extensive-bridge-reconstruction-project-begins"
+  ],
+  "confidence": "low",
+  "site": "nbi_OK_324000000000000"
+ },
+ {
+  "name": "Route C bridge over Truman Lake (St. Clair County, MO)",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": "2021-03",
+  "end": "2021-08-09",
+  "evidence": "MoDOT: contractor began replacing the bridge deck in early March 2021, and the Route C bridge at Truman Lake reopened August 9, 2021.",
+  "sources": [
+   "https://www.modot.org/node/23664",
+   "https://www.modot.org/projects/st-clair-county-routes-c-zz-bridge-rehabilitation-over-truman-lake-completed"
+  ],
+  "confidence": "high",
+  "site": "nbi_MO_3151"
+ },
+ {
+  "name": "SR 618 (Selmon Expressway) ramp over US 92 / Westshore / Manhattan Ave, Tampa",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2021-04-19",
+  "evidence": "The elevated Selmon Extension, which includes this ramp span over S Manhattan Avenue, opened to traffic April 19, 2021.",
+  "sources": [
+   "https://www.aaroads.com/guides/fl-618-east",
+   "https://bridgecondition.com/bridge/florida/fl-100852"
+  ],
+  "confidence": "medium",
+  "site": "nbi_FL_100852"
+ },
+ {
+  "name": "SR 135 bridge over Altamaha River (US 221 / SR 135, Hazlehurst)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2020",
+  "end": "2022-10",
+  "evidence": "GDOT design-build contract B1TIA1901936 for the SR 135 Altamaha bridge shows the October 2022 estimate at 100% time and 100% complete; no opening date found.",
+  "sources": [
+   "https://myfiles.dot.ga.gov/SmallEstimate/B1TIA1901936-0.0037.PDF",
+   "https://wiki.aaroads.com/wiki/US_221_(GA)"
+  ],
+  "confidence": "medium",
+  "site": "nbi_GA_000000016150260"
+ },
+ {
+  "name": "Sam Houston Tollway (BW 8) ship channel bridge replacement, southbound span",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2018-06",
+  "end": null,
+  "evidence": "HCTRA's $962M Beltway 8 ship channel bridge rebuild was underway in June 2018, with the southbound span scheduled for completion in 2021; no completion record found.",
+  "sources": [
+   "https://www.northchannelstar.com/2018/06/1-billion-dollar-new-beltway-8-bridge-underway/"
+  ],
+  "confidence": "low",
+  "site": "nbi_TX_121020050201439"
+ },
+ {
+  "name": "Coplay-Northampton Bridge over Lehigh River (Chestnut Street location not named in sources)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2017",
+  "end": "2019-12",
+  "evidence": "The old span closed May 2017; the new Coplay-Northampton Bridge opened in December 2019, about six months ahead of its June 2020 schedule.",
+  "sources": [
+   "https://www.lvpnews.com/20191217/opening-day/",
+   "https://www.lvpnews.com/20180418/making-progress/"
+  ],
+  "confidence": "medium",
+  "site": "nbi_PA_000000000056067"
+ },
+ {
+  "name": "Route 28 Highland Park Bridge interchange ramp (identity unconfirmed)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": "2020",
+  "end": "2023-09-27",
+  "evidence": "PennDOT's $47.31M Route 28 Highland Park Bridge interchange project began late 2020; ramps reopened September 27, 2023.",
+  "sources": [
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2023/highland-park-bridge-ramps-reopened-today-in-allegheny-county.html"
+  ],
+  "confidence": "low",
+  "site": "nbi_PA_000000000002848"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found I-10 East / I-410 direct-connector planning with a 2021-2025/26 timeline, but no confirmed record for this connector bridge.",
+  "sources": [
+   "https://www.txdot.gov/projects/projects-studies/san-antonio/i10east-i410-bexar-guadalupe.html"
+  ],
+  "confidence": "low",
+  "site": "nbi_TX_150150052106412"
+ },
+ {
+  "name": "Jerome Street Bridge, McKeesport (over CSX and Youghiogheny River)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2020-08",
+  "end": "2023-03",
+  "evidence": "PennDOT's $15.44M Jerome Street Bridge rehabilitation began August 2020; a project engineering firm reports it concluded in March 2023.",
+  "sources": [
+   "https://monvalleyindependent.com/2020/08/11/bridge-project-begins",
+   "https://www.hillintl.com/project/jerome-street-bridge-rehabilitation-project/"
+  ],
+  "confidence": "medium",
+  "site": "nbi_PA_000000000001651"
+ },
+ {
+  "name": "I-270 Mississippi River bridge (Chain of Rocks), Illinois-Missouri",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2022",
+  "end": null,
+  "evidence": "Construction on the new I-270 Mississippi River bridge began in late 2022 and was expected to finish in 2026; the replacement is built alongside the existing span.",
+  "sources": [
+   "https://www.equipmentworld.com/roadbuilding/article/15352372/work-begins-on-new-i270-mississippi-river-bridge"
+  ],
+  "confidence": "medium",
+  "site": "nbi_IL_060035000000000"
+ },
+ {
+  "name": "IH 410 north to SH 151 west connector (San Antonio)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2021-10-09",
+  "evidence": "The second flyover, linking IH 410 north with SH 151 west, opened to traffic October 9, 2021.",
+  "sources": [
+   "https://satxtoday.6amcity.com/3-major-road-construction-projects-in-san-antonio-tx?_amp=true"
+  ],
+  "confidence": "low",
+  "site": "nbi_TX_150150052104411"
+ },
+ {
+  "name": "I-480 ramp (I-29 / I-480 / West Broadway interchange, Council Bluffs) (identity unconfirmed)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2021-04",
+  "end": "2023",
+  "evidence": "Iowa DOT's I-29/I-480/West Broadway interchange rebuild began in 2021; the last of the new ramps opened in fall 2023.",
+  "sources": [
+   "https://councilbluffsinterstate.iowadot.gov/projects/west-broadway-interchange"
+  ],
+  "confidence": "low",
+  "site": "nbi_IA_000000000700985"
+ },
+ {
+  "name": "Vrooman Road bridge over Grand River (Lake County, OH)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2018",
+  "end": "2020-10-05",
+  "evidence": "Lake County announced the new Vrooman Road bridge over the Grand River would open to two-way traffic October 5, 2020; one source says construction began fall 2018.",
+  "sources": [
+   "https://www.lakecountyohio.gov/news/2020/09/09/ohio-department-of-transportation-construction-update/",
+   "https://www.roadsbridges.com/no-7-bridge-vrooman-road-bridge"
+  ],
+  "confidence": "high",
+  "site": "nbi_OH_4330000"
+ },
+ {
+  "name": "SH 146 Express bridge over Clear Creek (Kemah/Seabrook)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": null,
+  "evidence": "A January 2023 report said reconstruction of the FM 2094 and FM 518 intersections west of SH 146 was complete; sources expected SH 146 work to finish fall 2023.",
+  "sources": [
+   "https://communityimpact.com/houston/bay-area/transportation/2023/01/16/hwy-146-construction-expected-to-finish-in-fall-2023"
+  ],
+  "confidence": "medium",
+  "site": "nbi_TX_121020038905364"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found only a 2002-2006 northbound Flushing River bridge replacement on I-678, nothing dated 2016 or later at this crossing.",
+  "sources": [
+   "https://www.aaroads.com/guides/i-678-north-whitestone-ny"
+  ],
+  "confidence": "low",
+  "site": "nbi_NY_000000001079881"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found no 2021 PA 12 reconstruction over the Schuylkill; the Schuylkill crossing it found is US 422 with a 2030 letting date.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Warren_Street_Bypass"
+  ],
+  "confidence": "low",
+  "site": "nbi_PA_000000000004782"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found no Hi Line Drive / CD 366 bridge record for 2021; only unrelated IH 35E Dallas-area projects.",
+  "sources": [],
+  "confidence": "low",
+  "site": "nbi_TX_180570019603534"
+ },
+ {
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search found only older TxDOT SH 99 notices and a Goose Lake project, not a Cedar Bayou westbound bridge record.",
+  "sources": [
+   "https://www.txdot.gov/projects/hearings-meetings/houston/archive/sh99.html"
+  ],
+  "confidence": "low",
+  "site": "nbi_TX_121020318701002"
+ },
+ {
+  "name": "SR 60 Thornburg Bridge over Chartiers Creek (Allegheny County, PA)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2023",
+  "end": "2023",
+  "evidence": "PennDOT's Thornburg Bridge preservation project (deck overlay, parapet and sidewalk repairs, about $3.15M) was expected to conclude in fall 2023 per a later notice.",
+  "sources": [
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2023/thornburg-bridge-extended-closure-this-weekend-may-5-8-in-allegheny-county",
+   "https://www.unionprogress.com/2023/05/04/thornburg-bridge-has-extended-weekend-closure-starting-at-2-p-m-friday/"
+  ],
+  "confidence": "medium",
+  "site": "nbi_PA_000000000000768"
+ },
+ {
+  "name": "Murray Baker Bridge, I-74 over Illinois River (Peoria)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2020-03-29",
+  "end": "2020-10",
+  "evidence": "The I-74 Murray Baker Bridge was closed to all traffic March 29, 2020 for a $42.2M rehabilitation; IDOT's August 2020 update scheduled completion for end of October 2020.",
+  "sources": [
+   "https://www.illinois.gov/news/press-release.22013.html",
+   "https://en.wikipedia.org/wiki/Murray_Baker_Bridge"
+  ],
+  "confidence": "medium",
+  "site": "nbi_IL_090000100000000"
+ }
+]

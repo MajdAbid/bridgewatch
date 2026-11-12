@@ -1,0 +1,1 @@
+[{"train_sites": 25, "auc": 0.73, "sd": 0.025}, {"train_sites": 50, "auc": 0.781, "sd": 0.033}, {"train_sites": 100, "auc": 0.82, "sd": 0.005}, {"train_sites": 200, "auc": 0.849, "sd": 0.008}, {"train_sites": 400, "auc": 0.855, "sd": 0.005}, {"train_sites": 700, "auc": 0.87, "sd": 0.005}, {"train_sites": 1000, "auc": 0.869, "sd": 0.001}]

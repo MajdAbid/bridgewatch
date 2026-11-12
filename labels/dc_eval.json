@@ -1,0 +1,116 @@
+{
+ "n": {
+  "pos": 75,
+  "neg": 31,
+  "blocks": 24
+ },
+ "auc": {
+  "tracker": {
+   "mean": 0.973,
+   "sd": 0.0
+  },
+  "bridge model": {
+   "mean": 0.9,
+   "sd": 0.0
+  },
+  "dc only": {
+   "mean": 0.947,
+   "sd": 0.006
+  },
+  "bridges + dc": {
+   "mean": 0.956,
+   "sd": 0.008
+  }
+ },
+ "onset": {
+  "n": 75,
+  "with_onset": 75,
+  "within_dw_window": 52,
+  "osm_dated": [
+   {
+    "site": "dc_w435817145",
+    "onset": 2017,
+    "dw_year": 2019,
+    "osm": "2019"
+   },
+   {
+    "site": "dc_w596690175",
+    "onset": 2016,
+    "dw_year": 2019,
+    "osm": "2017"
+   },
+   {
+    "site": "dc_w649365751",
+    "onset": 2017,
+    "dw_year": 2019,
+    "osm": "2018"
+   },
+   {
+    "site": "dc_w701923204",
+    "onset": 2017,
+    "dw_year": 2019,
+    "osm": "2018"
+   },
+   {
+    "site": "dc_w701930929",
+    "onset": 2018,
+    "dw_year": 2019,
+    "osm": "2019"
+   },
+   {
+    "site": "dc_w708916484",
+    "onset": 2018,
+    "dw_year": 2019,
+    "osm": "2017"
+   },
+   {
+    "site": "dc_w793087858",
+    "onset": 2016,
+    "dw_year": 2019,
+    "osm": "2020"
+   },
+   {
+    "site": "dc_w793622740",
+    "onset": 2019,
+    "dw_year": 2019,
+    "osm": "2020"
+   },
+   {
+    "site": "dc_w796933516",
+    "onset": 2020,
+    "dw_year": 2022,
+    "osm": "2020"
+   },
+   {
+    "site": "dc_w930849744",
+    "onset": 2021,
+    "dw_year": 2022,
+    "osm": "2022"
+   },
+   {
+    "site": "dc_w984953813",
+    "onset": 2019,
+    "dw_year": 2022,
+    "osm": "2022"
+   },
+   {
+    "site": "dc_w990537857",
+    "onset": 2017,
+    "dw_year": 2019,
+    "osm": "2019"
+   },
+   {
+    "site": "dc_w1088203906",
+    "onset": 2022,
+    "dw_year": 2022,
+    "osm": "2022"
+   },
+   {
+    "site": "dc_w1088241977",
+    "onset": 2019,
+    "dw_year": 2022,
+    "osm": "2021"
+   }
+  ]
+ }
+}

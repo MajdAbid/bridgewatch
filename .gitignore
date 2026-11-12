@@ -1,0 +1,14 @@
+# downloaded imagery and per-site stacks (tens of GB); only the three feature files are kept
+bridges/*
+!bridges/site_feats.npz
+!bridges/naip_feats.npz
+!bridges/s1_feats.npz
+dashboard/proof/
+models/*.pt
+labels/oof_*.npy
+labels/*.npz
+settings/
+*.json.bak
+__pycache__/
+.venv/
+.DS_Store

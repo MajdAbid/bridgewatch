@@ -1,0 +1,464 @@
+[
+  {
+    "site": "nbi_PA_000000000037031",
+    "name": "SR 8007 over Sewickley Creek, New Stanton Borough",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source names SR 8007; the closest hit is an undated WPXI item on a Sewickley Creek bridge deck closure near I-70 in New Stanton, which may not be this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000003349250",
+    "name": "CR 20 bridges over Susquehanna River, Norfolk Southern and Main St (Kirkwood/Conklin)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2026-04",
+    "end": "2026-10",
+    "evidence": "Broome County DPW notices list three CR 20 bridges in Kirkwood (BINs 3349250, 3349370, 3349360) under rehabilitation, starting April 2026, with June-September 2026 closures and completion planned for October 2026; the planned end is not confirmed as finished.",
+    "sources": [
+      "https://www.broomecountyny.gov/cr20bridgerehab/april26",
+      "https://broomecountyny.gov/cr20bridgerehab/aug2026"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_PA_000000000010978",
+    "name": "Walls Memorial Bridge, SR 322 over Clarion River (Clarion)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2025-06",
+    "end": "2025-09",
+    "evidence": "PennDOT announced rehabilitation of the Clarion River arch bridge on SR 322 starting June 9, 2025, with completion anticipated September 2025; the release does not name the Walls Memorial Bridge, so the link is inferred. A 2021 deck repair on the Walls Memorial Bridge is outside the window.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-10/2025/rehabilitation-to-the-clarion-river-arch-bridge-on-route-322-beg"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000001054922",
+    "name": "NY 17 over Beaver Kill (Delaware County)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2016-2026 replacement found; bridge database records show the structure was reconstructed in 1993 and rated fair, with no replacement noted.",
+    "sources": [
+      "https://bridgelookup.com/bridge/rte-17-over-cr-17-beaver-kill-355894"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000004842",
+    "name": "SR 222 over Norfolk Southern, Wyomissing Hills",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for an SR 222 replacement over Norfolk Southern in Wyomissing Hills; results covered PA 183 (a different road) and US 222 maintenance in Wyomissing.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001070522",
+    "name": "Route 68 over Oswegatchie River pedestrian walkway, Ogdensburg",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Search was rate-limited and returned nothing; status not checked.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000027214",
+    "name": "Washington Lane viaduct over Glenside Ave, SEPTA and Tacony Creek (Cheltenham)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT and DVRPC list a Route 73 (Washington Lane) viaduct rehabilitation scheduled for August 2029 to November 2030, after the window; no 2016-2026 bridge work found. A 2026 pipe replacement on northbound Washington Lane is a separate item.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/projects-near-you/district-6-projects/route-73-washington-lane-bridge-rehabilitation-project",
+      "https://dvrpc.org/tip/pa/map/16483"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NJ_M07389A",
+    "name": "NJ Turnpike Interchange 8A ramp bridge (Middlesex side)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Interchange 8A reconstruction (contract W-4503, completed 1991) and 2011-2013 widening work predate the window; no 2016-2026 work on this ramp bridge found. Coverage was thin.",
+    "sources": [
+      "https://alpsroads.net/roads/nj/i-95/c4.html"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000040565",
+    "name": "Constitution Bridge, SR 150 over Susquehanna River (Water St)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for this bridge; results covered the Veterans Memorial Bridge in Sunbury (a different structure) with routine maintenance only.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000032803",
+    "name": "US 15 over Mill Creek, Tioga Dam",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Search was rate-limited and returned nothing; status not checked.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_N00353D",
+    "name": "NJ Turnpike Interchange 14A ramp over NJ 440 and Conrail (Bayonne)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2015",
+    "end": null,
+    "evidence": "NJTA Interchange 14A project (reported at about $310M, starting 2015) replaces the two-lane connector bridge from the toll plaza to Route 440; the NJTA Newark Bay Extension rebuild (construction from 2026) is nearby. The NBI structure is not named explicitly, so the link is inferred.",
+    "sources": [
+      "https://riverviewobserver.net/?p=8600"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000001073962",
+    "name": "I-88 over West Service Road and Chenango River junction with I-81 (Binghamton)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2016-2026 work on the I-88 structure found; the nearby Prospect Mountain I-81/NY 17 reconstruction (completed around 2020) is a different project. Structure opened 1988.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002232060",
+    "name": "NY 907L over service road, Avenue C (Brooklyn)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only the BQE Central plan was found (work planned from 2030); no 2016-2026 work on this structure identified. Link to BQE Central unconfirmed.",
+    "sources": [
+      "https://www.nyc.gov/mayors-office/news/2026/08/after-decades-of-delay--mayor-mamdani-moves-to-fix-the-city-owne"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_00665",
+    "name": "Route 12 over Pachaug River (Griswold)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No CTDOT project found for a Route 12 bridge over the Pachaug River; results covered other Pachaug River bridges in Voluntown and Griswold.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_M099100",
+    "name": "NJ Turnpike Interchange 13 over Central Railroad of NJ (Elizabeth)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NV5 Interchange 13 studies found (ramps and access work); no replacement of the bridge over Central Railroad identified in 2016-2026.",
+    "sources": [
+      "https://www.nv5.com/projects/new-jersey-turnpike-interchange-13-improvements/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000039183",
+    "name": "Ramp M over Packer Ave and 20th St (Philadelphia)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Found I-95 bridge repair contracts in South Philadelphia (27-bridge, $37.4M program running to about 2027 with Packer Ave lane closures), but nothing names Ramp M; not confirmed.",
+    "sources": [
+      "https://www.mychesco.com/a/news/regional/overnight-lane-closures-on-i-95-in-south-philadelphia-for-long-term-bridge-repair-work/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000035935",
+    "name": "SR 30 over Jacks Run and rail (Southwest Greensburg)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source names this structure; found unrelated Keystone Ave (2019) and Route 119 Zellers Run (2020) bridge projects.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001062101",
+    "name": "Route 17 over Susquehanna River (Broome/Tioga area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Nearest match is a 2026 NYSDOT approach-slab project on Route 17 bridges between exits 67 and 69 (Vestal/Union), but its location does not clearly match these coordinates.",
+    "sources": [
+      "https://www.wbng.com/2026/07/23/route-17-bridge-project-underway-broome-county-affecting-traffic-between-exits-67-69/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001092920",
+    "name": "Water Street over I-787 (Clinton/Orange, Albany)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source for a Water Street bridge replacement over I-787; the I-787 corridor work found is a planning/EIS effort.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002231359",
+    "name": "NY 907C over Shell Road (Brooklyn)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A 2026 NYSDOT solicitation covers rehabilitation of Route 907C (Owl's Head Viaduct) over 61st St; bid stage only and not clearly this crossing. No completed work confirmed.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0500009",
+    "name": "CR 601 (Avalon Blvd) over Leonards Thorofare (Cape May County)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results show CR 601 bridge work at Ingram's Thorofare (2021 bearing and deck work) and Avalon Canal (FY2009 rehab), but nothing names Leonards Thorofare.",
+    "sources": [
+      "https://middletownship.com/notice-of-lane-restriction-along-avalon-boulevard-cr-601-june-7th-through-june-17th/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_4500011",
+    "name": "NJ 90 (Betsy Ross Bridge) over Delaware River (Pennsauken)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2024",
+    "end": "2026",
+    "evidence": "NJDOT capital plans list blast cleaning, repainting and substructure steel repairs for the entire Betsy Ross Bridge, slated for 2024-2026. These are planned scopes; completion is not confirmed.",
+    "sources": [
+      "https://dot.nj.gov/transportation/capital/stip2433/sec8/pdf/ap_drpa.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_03368",
+    "name": "I-84 WB over New Park Ave, Amtrak and CT Fastrak (Hartford)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2018",
+    "end": "2021",
+    "evidence": "CTDOT rehabilitated bridges 03367 and 03368 carrying I-84 over New Park Ave and Amtrak (steel, concrete, deck and joint repairs). Contract awarded January 2018, scheduled to finish 2020, revised completion May 2021.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2018/rehabilitation-of-bridge-03367-and-bridge-03368--i84-over-new-park-ave-amtrak-ct-fastrak-and-sr-504",
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2021/ramp-closure-scheduled-for-i84-wb-exit-45-to-flatbush-avenue-starting-june-4-in-the-town-of-hartford"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NY_000000002245250",
+    "name": "West 158th Street over Riverside Dr and Amtrak (Manhattan)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NYC DOT Riverside Drive Viaduct rehabilitation (deck, steel, bearings; estimated 2019-2022) is in the area, but it carries Riverside Drive over W 158th, the reverse of this record; not confirmed.",
+    "sources": [
+      "https://www.judlau.com/projects/riverside-drive-viaduct-rehabilitation"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_3300140",
+    "name": "US 202 over Delaware River and canals (Lambertville/New Hope)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2025",
+    "end": "2027",
+    "evidence": "DRJTBC New Hope-Lambertville toll bridge rehabilitation: lane restrictions, a January 2025 closure to repair a pin, abutment repairs and toll plaza removal; completion expected late winter/early spring 2027.",
+    "sources": [
+      "https://www.wfmz.com/news/area/southeastern-pa/new-hope-lambertville-toll-bridge-to-see-changes-traffic-restrictions-as-toll-plaza-removal-set/article_009db3c2-c318-4f62-a650-c49091b05911.html",
+      "https://www.nbcphiladelphia.com/news/transportation-and-transit/lambertville-new-hope-bridge-closure/4076126/?amp=1"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NY_000000001033442",
+    "name": "I-87 over Hudson River (north of Exit 17)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only the Exit 17 project found (repair or replace US 9 over I-87 in Moreau), which does not cross the Hudson; no Hudson River crossing work found.",
+    "sources": [
+      "https://agftc.org/exit-17-bridge-project/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000027445",
+    "name": "Pottstown Expressway EB over Perkiomen Creek (Oaks)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for this structure; results covered other Perkiomen Creek bridges in Montgomery County.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001070622",
+    "name": "I-88 over Smith Road and Schoharie Creek (Route 145)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for this crossing; Schoharie Creek bridge results concern the Bridge Street bridge in the village of Schoharie.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000036798",
+    "name": "PA Turnpike PA 66 over SR 4004 and Norfolk Southern (Hempfield Twp)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No replacement found; the only PA Turnpike PA 66 bridge in Hempfield found is over SR 136 (built 1991, good condition), which may not be this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_3300120",
+    "name": "Bridge St over Delaware River (NJ)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results cover the Riegelsville suspension bridge (opened 1904, deck replaced 2001, outside window), not confirmed as this record.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_00064",
+    "name": "I-95 over Route 136 (Saugatuck Ave) and Saugatuck River (Westport)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2023",
+    "end": "2023",
+    "evidence": "Two I-95 bridges over Saugatuck Avenue near Exit 17 were replaced with accelerated weekend construction as part of the $104M Norwalk/Westport project; all lanes reopened November 2023. The NBI shows a 1994 reconstruction, so the match is probable, not certain.",
+    "sources": [
+      "https://westportjournal.com/government/transportation/exit-17-nb-on-ramp-closed-through-oct-31/",
+      "https://portal.ct.gov/dot/ctdot-press-releases/2023/governor-lamont-and-ctdot-highlight-successful-bridge-replacement-project-on-i-95"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000002262070",
+    "name": "NY 129 over New Croton Reservoir (Croton-on-Hudson)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No replacement project, schedule or contract found; the only nearby bridge work found concerns US 9.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002268497",
+    "name": "I-278 over Furman Street (Brooklyn Heights)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "2026 city announcement of BQE Central rehabilitation (including the triple cantilever over Furman St), with work planned to begin 2030; no 2016-2026 construction on this structure identified.",
+    "sources": [
+      "https://www.nyc.gov/mayors-office/news/2026/08/after-decades-of-delay--mayor-mamdani-moves-to-fix-the-city-owne",
+      "https://www.nyc.gov/html/dot/downloads/pdf/bqe-central-why-rehabilitation.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NJ_1817180",
+    "name": "I-78 WB over Plainfield Ave and Green Brook",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for this structure; results covered I-78 WB over Quarry Road (Union County) and Diamond Hill Road work.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001061302",
+    "name": "I-86 over Chemung River (Route 17 area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only an SR 427 bridge replacement over the Chemung River was found; its route and location do not match this record.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000036288",
+    "name": "SR 981 over Youghiogheny River (Smithton Low-Level Bridge)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Structure identified as the Smithton Low-Level Bridge (opened 1986); no replacement, schedule or funding found in 2016-2026. Treated as a coverage gap.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Smithton_Low-Level_Bridge"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001013182",
+    "name": "I-86 over CR 28 and Occanum Creek (Chenango/Broome)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for this crossing; the NY 79 Chenango River and I-86 Apalachin Creek projects found are different structures.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000014938",
+    "name": "I-95 SB over Bartram Ave and Conrail (Philadelphia)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only the Route 291 Industrial Highway bridge replacement over Conrail (Tinicum Twp) and a 2023 I-95 rehab in Delaware County were found; neither is confirmed for this structure.",
+    "sources": [],
+    "confidence": "low"
+  }
+]

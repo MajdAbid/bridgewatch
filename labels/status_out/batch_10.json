@@ -1,0 +1,541 @@
+[
+  {
+    "site": "nbi_KS_999907001053401",
+    "name": "Lewis and Clark Viaduct (I-70 WB, Kansas River)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2018",
+    "end": "2024-12",
+    "evidence": "Westbound I-70 Lewis and Clark Viaduct replacement opened Jan. 23 2021 after a project that began in 2018; eastbound lanes reopened Dec 2024.",
+    "sources": [
+      "https://www.ksdot.gov/Assets/wwwksdotorg/bureaus/offTransInfo/TRANSLIN/TransExpress/2021/Translines_Feb_3_2021.pdf",
+      "https://www.kctv5.com/2024/12/20/i-70-east-kansas-river-reopens-traffic-ahead-schedule",
+      "https://ingrams.com/article/65m-bridge-project-along-westbound-1-70-completes/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NY_000000001013331",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches found no project record for the Route 17 bridge over Laurel Bank Ave / West Branch Delaware River; only other Route 17 projects in Tioga and Delaware counties.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IL_081017700000000",
+    "name": "I-74 Mississippi River bridge, Moline (7th Avenue) approach",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2017",
+    "end": "2021",
+    "evidence": "Construction on the $1.2B I-74 span began in July 2017 and continued through 2021; the 7th Avenue approach viaduct was built from 2017.",
+    "sources": [
+      "https://www.aaroads.com/guides/i-074-west-quad-cities-il",
+      "https://www.constructionequipmentguide.com/quad-cities-see-12b-span-over-mississippi/36707"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_181750128901090",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Search returned no FM 1126 / Chambers Creek bridge project; only unrelated FM 1126 seal coat and FM 2930 pavement work.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_142270015106508",
+    "name": "US 183 bridge over Colorado River (candidate, Levander/Bergstrom area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Reports describe CTRMA demolishing and rebuilding the US 183 Colorado River bridge (about one year), but the articles seen are undated and may not be this NBI structure.",
+    "sources": [
+      "https://www.fox7austin.com/news/us-183-bridge-demolition-to-close-access-into-austin",
+      "https://www.kvue.com/article/news/traffic-shifts-on-us-183-near-airport-starting-tonight/269-28fe794f-c641-450c-a50a-c99f36add6de"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MO_36773",
+    "name": "Lance Corporal Leon Deraps Missouri River (Rocheport) Bridge, I-70",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2022-07-12",
+    "end": "2024-12-10",
+    "evidence": "Old I-70 Rocheport bridge replaced by two side-by-side bridges; Katy Trail closed July 12 2022 for shaft work; completion celebration held Dec 10 2024.",
+    "sources": [
+      "https://www.modot.org/projects/boonebridge",
+      "https://www.komu.com/news/midmissourinews/part-of-katy-trail-to-temporarily-close-for-construction-of-rocheport-bridge-replacement/article_62e75812-ff03-11ec-9f07-37ab3b7373d3.html"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_090140001514696",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searched IH 35 Waco work; results (Craven Rd to 12th St, 2022; 2025-2028 widening) do not mention the BNSF bridge south of SH 53.",
+    "sources": [
+      "https://www.enr.com/articles/24234-88-million-ih-35-project-in-waco-moves-with-bridge-demolition"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_GA_000000012153990",
+    "name": "SR 400 SB to I-285 EB flyover (Transform 285/400), Sandy Springs",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2017",
+    "end": "2020-10-05",
+    "evidence": "GDOT Transform 285/400 update: SR 400 southbound to I-285 eastbound flyover ramp opened October 5 (Q3 2020); interchange bridges built 2017 onward.",
+    "sources": [
+      "https://perimeterconnects.com/?p=7325",
+      "https://myfiles.dot.ga.gov/SpecialProjects/I285SR400/285_400%20FAQ.pdf"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_MS_210005106927840",
+    "name": "US 51 bridge over Coldwater River (DeSoto/Tate county line)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": null,
+    "end": "2018-03",
+    "evidence": "MDOT closed the 1935 US 51 Coldwater River bridge in March 2016 after flood damage; the replacement reopened around March 2018.",
+    "sources": [
+      "https://www.desototimes.com/news/coldwater-river-bridge-now-open-to-traffic/article_c55e4b72-175e-11e8-bd0b-3f4c8ba038e5.html",
+      "https://informedinfrastructure.com/post/mississippi-opens-new-coldwater-river-bridge-to-replace-one-closed-by-2016-flood"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_DC_3300016P0000000",
+    "name": "Arlington Memorial Bridge (Memorial Avenue over GW Parkway and Potomac River)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2018",
+    "end": "2020-12",
+    "evidence": "NPS says the full rehabilitation began in spring 2018 and ended when the bridge reopened in December 2020; work included deck replacement and a new bascule span.",
+    "sources": [
+      "https://www.nps.gov/gwmp/learn/news/national-park-service-completes-arlington-memorial-bridge-emergency-repair-project.htm",
+      "https://www.kiewit.com/projects/arlington-memorial-bridge-rehab/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_SC_000000000010538",
+    "name": "US 21 (Sea Island Parkway) bridge over Harbor River",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": null,
+    "end": "2021-04-25",
+    "evidence": "SCDOT's replacement of the 82-year-old swing-span US 21 bridge over the Harbor River opened in April 2021 (ribbon cutting scheduled April 26).",
+    "sources": [
+      "https://www.scdot.org/inside/SCDOTPress/2021/Post3120.html",
+      "https://www.live5news.com/2021/04/26/dept-transportation-opens-new-bridge-beaufort-co/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NY_000000005521258",
+    "name": "Henry Hudson Bridge (NY 9A over Spuyten Duyvil Creek)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2020 NYSDOT reconstruction of this bridge was found; a Wikipedia entry says the Henry Hudson Bridge is operated by MTA Bridges and Tunnels.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Henry_Hudson_Bridge"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CO_K-18-FO",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Nearest found project is CDOT's I-25/US 50 Belmont interchange in Pueblo (creek bridges replaced, construction began late 2024, finish mid-2027), but no source ties it to the SH 47 bridge over Fountain Creek.",
+    "sources": [
+      "https://krdo.com/news/top-stories/2024/12/16/cdot-breaks-ground-monday-on-114-million-project-at-interstate-25-east-us-50-interchange/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_HI_003000H10200922",
+    "name": "H-1 Freeway Pearl City Viaduct",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2024-05-14",
+    "end": null,
+    "evidence": "HDOT's H-1 Improvements Project began May 14 2024 and includes concrete repairs and a polymer overlay on the Pearl City Viaduct; no end date seen.",
+    "sources": [
+      "https://hidot.hawaii.gov/highways/?p=24826"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000018676",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches found no 2018 replacement record for the PA 747 Juniata River bridge at Mifflin County line; only unrelated Juniata bridge projects.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_180610019602509",
+    "name": "SH 121 / IH 35E interchange bridges (Lewisville)",
+    "status": "construction_in_window",
+    "work_type": "other",
+    "start": null,
+    "end": "2017-11",
+    "evidence": "TxDOT's IH 35E design-build corridor project completed or expanded the SH 121 interchange; substantial completion listed as November 2017. Later SH 121 Business work is a different interchange.",
+    "sources": [
+      "https://www.txdot.gov/content/dam/docs/ald/cutsheets/ih35e-txdot-adp-dal-district-project-sheet.pdf",
+      "https://communityimpact.com/lewisville-flower-mound-highland-village/transportation/lewisville-to-see-beginnings-of-i-35e-interchange-expansions/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IA_000000000047291",
+    "name": "I-74 Mississippi River bridges, Bettendorf-Moline (eastbound/Iowa-bound span)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2017-07",
+    "end": "2021-12",
+    "evidence": "Iowa DOT history: construction began July 2017 and the new bridge fully opened to traffic in December 2021; the old span was demolished June 2023.",
+    "sources": [
+      "https://iowadot.gov/i74riverbridge/About/History",
+      "https://roadsbridges.com/iowa-bound-i-74-mississippi-river-bridge-open-end-month"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000035962",
+    "name": "PA 30 (Lincoln Highway) bridge over Loyalhanna Creek, Ligonier Township",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2025-04",
+    "end": "2025-09",
+    "evidence": "PennDOT District 12 announced eastbound PA 30 bridge over Loyalhanna Creek work, planned April through early September 2025 ($2.1M): joint replacement, latex overlay, pier encasement.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-12/2025/route-30-lincoln-highway-bridge-improvement-begins-next-week.html"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_IL_082014400000000",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Search found no project record for the I-55/64 CD 'D' ramp over UPRR and 8th-10th Streets (St. Louis area); only unrelated ramp closures and painting work.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_2009151",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for Sen. J. Suliga Way or a bridge over Conrail in Elizabeth; only a 2021 NJDOT Route 27 over Conrail meeting.",
+    "sources": [
+      "https://dot.nj.gov/transportation/uploads/comm/pubmeet/details/Handbook_20210603_125132_2021-06-11Route27bridgesPIC-Handout-Finaledits.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NE_S68001343L",
+    "name": "I-680 Missouri River bridge (Mormon Bridge), Omaha",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2020 reconstruction source found; the documented rebuild was after the 2011 flood on I-680 east of the Mormon Bridge, and 2026 work is on the Pacific Street bridge over I-680.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Interstate_680_(Nebraska%E2%80%93Iowa)"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_WA_0018811C0000000",
+    "name": "I-405/SR 167 Direct Connector flyover, Renton",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2016",
+    "end": "2019",
+    "evidence": "The I-405/SR 167 direct connector flyover was built in Renton from fall 2016 groundbreaking; reporting describes construction 2016 to 2019 and the ramp opening ahead of schedule.",
+    "sources": [
+      "https://kentreporter.com/news/making-connections-wsdot-awards-contract-for-improvements-at-i-405sr-167-interchange",
+      "https://www.roadsbridges.com/roadsbridges-flyover-project-connect-high-occupancy-toll-lanes-seattle-area"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_101080069702194",
+    "name": "SH 334 bridges over Cedar Creek Reservoir",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2019-03",
+    "end": "2021-01-07",
+    "evidence": "SH 334 Cedar Creek Lake project: work started March 2019 building two new bridges; traffic was scheduled to shift to them on Jan. 7 2021. Source places site in Henderson County.",
+    "sources": [
+      "https://halff.com/?p=621",
+      "https://digital-release.ketk.com/news/local-news/traffic-to-begin-using-new-bridges-on-texas-334-at-cedar-creek-lake-this-week/amp/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_010750117501002",
+    "name": "FM 897 bridge over Lower Bois d'Arc Creek Reservoir (Bois d'Arc Lake), Fannin County",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2019",
+    "end": "2020-08",
+    "evidence": "FM 897 bridge across the new Bois d'Arc Lake was built 2019-2020; a June 2020 project report said bridge concrete was complete, and a contractor brief says it opened August 2020 (single source).",
+    "sources": [
+      "https://www.cityofmesquite.com/DocumentCenter/View/16446/06-20-BDL-Monthly-Report-June-2020",
+      "https://www.ntmwd.com/event/lower-bois-darc-creek-reservoir-fm-897-county-road-improvements-projects/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_201810002809505",
+    "name": "IH 10 bridge over Neches River, Beaumont",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A contractor page describes TxDOT's twin IH 10 Neches River spans but gives no construction year; recent TxDOT Beaumont updates do not mention it.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0909157",
+    "name": "NJ Route 7 Wittpenn Bridge replacement over Hackensack River (candidate match)",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2011-11",
+    "end": "2021-10-29",
+    "evidence": "NJDOT Route 7 Wittpenn Bridge replacement began November 2011; the new western approach opened Oct 2 2021 and an eastbound ramp opened Oct 29 2021. Match to this NBI record is not confirmed.",
+    "sources": [
+      "https://www.constructionequipmentguide.com/new-jerseys-route-7wittpenn-bridge-could-be-open-in-2021/49074?markdown=1",
+      "https://dot.nj.gov/transportation/commuter/roads/rt7wittpenn/pdf/2021_10_27.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000055688",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "An undated article describes a contractor building a 523-foot Pine Hill bridge on the four-lane US 219 project; no date for this Casselman crossing was found.",
+    "sources": [
+      "https://www.constructionequipmentguide.com/after-funding-delays-work-on-us-219-begins/23720?markdown=1"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CA_533000",
+    "name": "Gerald Desmond Bridge replacement (Long Beach International Gateway), SR 710",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2013",
+    "end": "2020-10-05",
+    "evidence": "FHWA profile: the six-lane replacement bridge opened October 5 2020 after construction began in 2013.",
+    "sources": [
+      "https://www.fhwa.dot.gov/ipd/project_profiles/ca_port_long_beach_gerald_desmond_bridge_project.aspx",
+      "https://www.transportation.gov/buildamerica/projects/gerald-desmond-bridge-replacement"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_NY_000000004051180",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The Route 51 Ilion bridge over Steele Creek found in search is a ~54 ft span, far shorter than this 212 m structure; no match found for the Empire State Trail crossing.",
+    "sources": [
+      "https://dec.ny.gov/news/environmental-notice-bulletin/2021-09-01/completed-application/steele-creek-rte-51-bridge"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0904152",
+    "name": "Route 139 upper level (Pulaski Skyway Contract 2 / Hoboken Viaduct), Jersey City",
+    "status": "construction_in_window",
+    "work_type": "deck_replacement",
+    "start": "2013",
+    "end": "2018-08",
+    "evidence": "NJDOT Pulaski Skyway Contract 2: Route 139 upper-level eastbound deck (Hoboken Viaduct) replaced; construction began 2013 and completion of Summit Ave bridge was expected late summer 2018.",
+    "sources": [
+      "https://www.nj.gov/transportation/about/press/2016/042216.shtm",
+      "https://nj.gov/transportation/about/press/2014/100314b.shtm"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_161780007406121",
+    "name": "I-37 Nueces River bridges, Corpus Christi",
+    "status": "construction_in_window",
+    "work_type": "widening",
+    "start": null,
+    "end": "2025",
+    "evidence": "TxDOT $85.7M I-37 project widens mainlanes and raises Nueces River bridges; in Sept 2024 the final phase began and summer 2025 completion was expected (not confirmed).",
+    "sources": [
+      "https://kiiitv.com/article/news/local/nueces-river-bridge-construction-enters-final-phase/503-790e1960-fc91-4033-93ed-b495083f90c2",
+      "https://www.txdot.gov/projects/projects-studies/corpus-christi/i37-redbird-us77-nueces-river.html"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_CA_53C0931",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Search found no 2016-2026 project record for the 10th Street off-ramp over the 710 Freeway; results covered the 710 Gerald Desmond replacement and routine paving.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IA_000000000700720",
+    "name": "I-80 / I-380 interchange (Cedar Rapids), I-80 EB to I-380 NB ramp",
+    "status": "construction_in_window",
+    "work_type": "other",
+    "start": null,
+    "end": "2023-08",
+    "evidence": "Iowa DOT: the I-80/I-380 interchange reconstruction reached substantial completion when the last ramps reopened at the end of August 2023; the project was described as six years and $387M.",
+    "sources": [
+      "https://iowadot.gov/I80-I380",
+      "https://www.thegazette.com/news/work-on-interstate-80-380-interchange-nears-completion/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_OK_317510000000000",
+    "name": "Willis Bridge (SH-99 / US-377 over Lake Texoma)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2019",
+    "end": null,
+    "evidence": "ODOT awarded a $43M replacement contract in Nov 2018 with work expected to start early 2019 and take about two and a half years; completion not confirmed in sources seen.",
+    "sources": [
+      "https://oklahoma.gov/odot/about-us/newsroom/2018/november/willis-bridge-over-lake-texoma-scheduled-for-replacement-in2019.html",
+      "https://www.constructionequipmentguide.com/otc-awards-willis-bridge-contract/42942"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000055816",
+    "name": "County Line Expressway (US 422) bridge over Schuylkill River and rail, Betzwood",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A Drexel design report describes a new 745-ft five-span bridge over the Schuylkill and Norfolk Southern with Trooper Road widening, but its date is not shown; Sullivan's Bridge (2016) is a separate trail bridge.",
+    "sources": [
+      "https://researchdiscovery.drexel.edu/esploro/outputs/report/Final-roadway--bridge-design-for/991014632290104721"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_LA_022600000022613",
+    "name": "I-10 / Loyola Drive interchange flyovers, Kenner",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2019",
+    "end": "2023-10-13",
+    "evidence": "I-10/Loyola Drive interchange project ($125.6M) broke ground late 2019; the second eastbound flyover opened October 13 2023, with full completion expected in 2024.",
+    "sources": [
+      "https://www.fox8live.com/2023/10/13/i-10-flyover-ramp-opens-connecting-msy-directly-nola-further-eastbound-travel/",
+      "https://www.roadsbridges.com/bridge-construction/news/33012438/louisiana-gov-announces-new-addition-to-i10loyola-drive-interchange-project"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_OH_1812522",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2020 construction source found for the I-480 bridge over the Cuyahoga; results covered older Innerbelt and Hope Memorial bridges and an unrelated I-77 repair.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000028757",
+    "name": null,
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for a PA 3005 bridge over the Lehigh River Canal in Bethlehem/Freemansburg; results were other Lehigh Valley projects.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NC_000000000550071",
+    "name": "Marc Basnight Bridge (Bonner Bridge replacement), NC 12 over Oregon Inlet / Pamlico Sound",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2011-08-29",
+    "end": "2022-06-01",
+    "evidence": "NCDOT Bonner Bridge replacement: construction start 8/29/11 and target completion 6/1/22 per a JLTOC presentation; sources conflict on cost and the Pea Island bridge is a separate structure.",
+    "sources": [
+      "https://hdrinc.com/node/2392",
+      "https://roadsbridges.com/ncs-bonner-bridge-project-enters-final-phase",
+      "https://webservices.ncleg.gov/ViewDocSiteFile/105285"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_180570000911507",
+    "name": "I-30 frontage road bridges over Lake Ray Hubbard (Segments 2-3, Rockwall)",
+    "status": "construction_in_window",
+    "work_type": "new_bridge",
+    "start": "2023-03",
+    "end": "ongoing",
+    "evidence": "TxDOT I-30 expansion: Segment 2 construction began March 2023 with estimated completion in 2027; frontage road bridge deck pours ongoing per summer 2025 fact sheet.",
+    "sources": [
+      "https://www.txdot.gov/content/dam/docs/district/dal/fact-sheets/ih-30-expansion-fact-sheet.pdf",
+      "https://www.constructionequipmentguide.com/txdots-802m-i-30-project-in-dallas-area-makes-strides/66715?markdown=1"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_AL_016482",
+    "name": "New Oakman Highway bridge over Lost Creek, Parrish",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No news or project announcement found; only bridge-inventory listings (built 1994, good condition).",
+    "sources": [],
+    "confidence": "low"
+  }
+]

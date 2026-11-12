@@ -1,0 +1,1737 @@
+site,score,score_kind,band,thr_likely,thr_watch,detector,activity,status,s1_recent
+nbi_NY_000000001065318,0.238,full_model,quiet,0.533,0.3254,-5.403,0.049,quiet,1.174
+nbi_NY_000000005516342,0.453,out_of_fold,watch,0.533,0.3254,-1.436,0.665,completed,0.639
+nbi_NY_000000005521889,0.3223,full_model,quiet,0.533,0.3254,-4.227,0.352,quiet,1.167
+nbi_NY_000000001055789,0.0987,full_model,quiet,0.533,0.3254,-9.987,0.0,quiet,1.094
+nbi_NY_000000005521218,0.1805,full_model,quiet,0.533,0.3254,-5.884,0.0,quiet,1.122
+nbi_NY_000000005060381,0.1274,out_of_fold,quiet,0.533,0.3254,-8.423,0.001,quiet,0.68
+nbi_NY_000000005523230,0.3318,out_of_fold,watch,0.533,0.3254,-2.862,0.025,quiet,0.923
+nbi_NY_000000001001579,0.4256,full_model,watch,0.533,0.3254,-1.373,0.266,quiet,1.104
+nbi_PA_000000000020997,0.0932,full_model,quiet,0.533,0.3254,-10.374,0.0,quiet,0.921
+nbi_NJ_1508154,0.296,full_model,quiet,0.533,0.3254,-3.041,0.001,quiet,0.848
+nbi_NJ_1508150,0.2726,out_of_fold,quiet,0.533,0.3254,-4.949,0.188,quiet,0.932
+nbi_PA_000000000056914,0.9549,out_of_fold,likely,0.533,0.3254,30.788,1.0,completed,0.638
+nbi_NY_000000005516290,0.4272,full_model,watch,0.533,0.3254,0.766,0.001,quiet,0.826
+nbi_NJ_360280N,0.2349,out_of_fold,quiet,0.533,0.3254,-7.127,0.417,quiet,0.603
+nbi_NJ_0704150,0.3264,full_model,watch,0.533,0.3254,-2.985,0.016,quiet,0.888
+nbi_NJ_N000750,0.647,full_model,likely,0.533,0.3254,9.202,0.198,quiet,1.172
+nbi_NJ_0904152,0.3072,out_of_fold,quiet,0.533,0.3254,-2.763,0.001,started recently,1.319
+nbi_CT_06000A,0.3249,full_model,quiet,0.533,0.3254,-2.018,0.0,quiet,0.738
+nbi_NJ_0909157,0.5899,out_of_fold,likely,0.533,0.3254,4.747,0.389,quiet,1.036
+nbi_NY_000000001240090,0.4673,full_model,watch,0.533,0.3254,1.296,0.01,quiet,0.916
+nbi_CT_03160A,0.5108,out_of_fold,watch,0.533,0.3254,3.295,0.013,quiet,0.733
+nbi_NY_00000000109299A,0.5934,full_model,likely,0.533,0.3254,3.088,0.883,completed,0.834
+nbi_NY_000000001054939,0.1807,full_model,quiet,0.533,0.3254,-5.99,0.0,quiet,0.779
+nbi_PA_000000000038326,0.3098,full_model,quiet,0.533,0.3254,-2.392,0.0,quiet,1.055
+nbi_PA_000000000055031,0.6043,out_of_fold,likely,0.533,0.3254,2.528,0.999,completed,0.839
+nbi_NY_000000005521258,0.1607,full_model,quiet,0.533,0.3254,-6.577,0.0,quiet,0.824
+nbi_PA_000000000038987,0.5725,full_model,likely,0.533,0.3254,3.943,0.361,quiet,0.887
+nbi_NY_000000001070869,0.1719,full_model,quiet,0.533,0.3254,-6.67,0.001,quiet,0.726
+nbi_PA_000000000001030,0.1101,out_of_fold,quiet,0.533,0.3254,-8.888,0.0,quiet,0.973
+nbi_NJ_M03702A,0.2945,full_model,quiet,0.533,0.3254,-4.863,0.34,quiet,0.944
+nbi_PA_000000000001966,0.4839,out_of_fold,watch,0.533,0.3254,3.69,0.0,quiet,1.006
+nbi_NJ_3300081,0.8924,out_of_fold,likely,0.533,0.3254,20.204,1.0,completed,0.57
+nbi_PA_000000000034011,0.0846,out_of_fold,quiet,0.533,0.3254,-10.919,0.0,quiet,1.113
+nbi_NY_000000002066919,0.1401,full_model,quiet,0.533,0.3254,-7.953,0.001,quiet,1.028
+nbi_NY_000000001054581,0.2252,full_model,quiet,0.533,0.3254,-5.87,0.047,quiet,1.156
+nbi_PA_000000000014763,0.3231,full_model,quiet,0.533,0.3254,-1.976,0.0,quiet,0.767
+nbi_NJ_0500004,0.301,out_of_fold,quiet,0.533,0.3254,-3.363,0.006,quiet,1.047
+nbi_CT_00571A,0.3768,out_of_fold,watch,0.533,0.3254,-1.989,0.114,quiet,0.825
+nbi_NY_000000001012739,0.084,full_model,quiet,0.533,0.3254,-11.029,0.0,quiet,0.753
+nbi_PA_000000000000712,0.6094,out_of_fold,likely,0.533,0.3254,3.221,0.995,active now,0.835
+nbi_PA_000000000040477,0.7931,full_model,likely,0.533,0.3254,12.064,1.0,completed,0.995
+nbi_PA_000000000057314,0.7952,out_of_fold,likely,0.533,0.3254,13.947,0.998,completed,0.908
+nbi_PA_000000000057492,0.5991,out_of_fold,likely,0.533,0.3254,7.01,0.118,quiet,0.951
+nbi_PA_000000000031430,0.081,full_model,quiet,0.533,0.3254,-12.023,0.0,quiet,0.928
+nbi_PA_000000000005611,0.3171,full_model,quiet,0.533,0.3254,-2.319,0.0,quiet,0.969
+nbi_PA_000000000023217,0.2901,out_of_fold,quiet,0.533,0.3254,-6.072,0.796,completed,0.918
+nbi_NJ_3100003,0.5996,full_model,likely,0.533,0.3254,2.373,0.999,active now,0.703
+nbi_CT_01469A,0.335,out_of_fold,watch,0.533,0.3254,-1.885,0.0,quiet,0.898
+nbi_NY_00000000552250C,0.4405,full_model,watch,0.533,0.3254,1.358,0.0,quiet,1.081
+nbi_PA_000000000057032,0.8111,out_of_fold,likely,0.533,0.3254,16.771,0.876,completed,0.841
+nbi_PA_000000000068210,0.951,out_of_fold,likely,0.533,0.3254,29.485,1.0,completed,0.736
+nbi_NY_000000005200050,0.2236,full_model,quiet,0.533,0.3254,-4.765,0.0,quiet,0.947
+nbi_PA_000000000001742,0.4935,out_of_fold,watch,0.533,0.3254,1.146,0.194,quiet,0.968
+nbi_PA_000000000056807,0.8503,out_of_fold,likely,0.533,0.3254,18.264,0.999,active now,1.359
+nbi_PA_000000000002924,0.3236,full_model,quiet,0.533,0.3254,-2.247,0.001,quiet,1.132
+nbi_NY_000000001079881,0.5772,out_of_fold,likely,0.533,0.3254,5.142,0.199,quiet,0.844
+nbi_NY_000000001079602,0.1827,out_of_fold,quiet,0.533,0.3254,-6.055,0.0,quiet,0.948
+nbi_PA_000000000023878,0.0742,full_model,quiet,0.533,0.3254,-12.892,0.0,quiet,0.931
+nbi_PA_000000000056067,0.6248,out_of_fold,likely,0.533,0.3254,3.543,0.999,completed,0.913
+nbi_PA_000000000055692,0.5293,out_of_fold,watch,0.533,0.3254,3.247,0.14,quiet,0.736
+nbi_PA_000000000005221,0.7285,out_of_fold,likely,0.533,0.3254,7.864,1.0,completed,0.879
+nbi_NY_000000001007350,0.6756,out_of_fold,likely,0.533,0.3254,7.588,0.836,completed,1.025
+nbi_PA_000000000041004,0.399,full_model,watch,0.533,0.3254,-0.246,0.0,quiet,0.895
+nbi_NY_000000001079622,0.5782,out_of_fold,likely,0.533,0.3254,3.749,0.48,quiet,0.949
+nbi_NY_000000002233052,0.3196,out_of_fold,quiet,0.533,0.3254,-1.823,0.0,started recently,1.226
+nbi_CT_00163A,0.3976,out_of_fold,watch,0.533,0.3254,0.432,0.0,quiet,0.815
+nbi_NJ_N00028A,0.1879,full_model,quiet,0.533,0.3254,-6.514,0.003,quiet,1.053
+nbi_NY_000000001019700,0.6951,out_of_fold,likely,0.533,0.3254,15.163,0.003,quiet,0.87
+nbi_NY_000000002254510,0.0983,full_model,quiet,0.533,0.3254,-8.942,0.0,quiet,0.831
+nbi_PA_000000000029463,0.3542,full_model,watch,0.533,0.3254,-2.257,0.029,quiet,0.943
+nbi_NJ_361582T,0.2906,out_of_fold,quiet,0.533,0.3254,-3.393,0.002,started recently,1.346
+nbi_NY_000000004425059,0.6254,full_model,likely,0.533,0.3254,6.28,0.546,completed,0.915
+nbi_NY_000000006600159,0.0497,full_model,quiet,0.533,0.3254,-14.039,0.0,quiet,0.991
+nbi_CT_00059,0.1765,full_model,quiet,0.533,0.3254,-5.564,0.0,quiet,0.778
+nbi_CT_01343,0.1353,out_of_fold,quiet,0.533,0.3254,-7.204,0.0,quiet,0.754
+nbi_PA_000000000022248,0.0537,full_model,quiet,0.533,0.3254,-13.495,0.0,quiet,0.86
+nbi_NY_000000001024009,0.4738,out_of_fold,watch,0.533,0.3254,0.719,0.139,quiet,0.833
+nbi_PA_000000000020986,0.0693,full_model,quiet,0.533,0.3254,-11.456,0.0,quiet,0.791
+nbi_NY_000000001075819,0.4873,full_model,watch,0.533,0.3254,-0.307,0.581,completed,0.933
+nbi_NJ_3800099,0.565,out_of_fold,likely,0.533,0.3254,2.787,0.613,completed,0.862
+nbi_PA_000000000056011,0.4585,out_of_fold,watch,0.533,0.3254,0.614,0.038,quiet,0.854
+nbi_PA_000000000002848,0.3385,full_model,watch,0.533,0.3254,-1.934,0.001,quiet,0.866
+nbi_NJ_0909153,0.6659,out_of_fold,likely,0.533,0.3254,6.84,0.924,completed,0.932
+nbi_PA_000000000002168,0.3402,out_of_fold,watch,0.533,0.3254,-3.334,0.202,quiet,0.845
+nbi_NY_000000001091290,0.6939,out_of_fold,likely,0.533,0.3254,7.766,0.993,completed,0.688
+nbi_NY_000000001022500,0.3707,out_of_fold,watch,0.533,0.3254,-0.442,0.0,quiet,0.583
+nbi_CT_01218,0.5233,full_model,watch,0.533,0.3254,0.028,0.927,completed,0.738
+nbi_PA_000000000055816,0.8229,out_of_fold,likely,0.533,0.3254,16.3,0.995,completed,0.754
+nbi_PA_000000000004782,0.4576,full_model,watch,0.533,0.3254,0.949,0.012,quiet,1.003
+nbi_NY_000000001061200,0.4114,full_model,watch,0.533,0.3254,1.053,0.0,quiet,0.904
+nbi_PA_000000000001651,0.4007,out_of_fold,watch,0.533,0.3254,-1.935,0.288,quiet,1.174
+nbi_NY_000000005525291,0.7218,out_of_fold,likely,0.533,0.3254,12.49,0.436,quiet,0.912
+nbi_NJ_3800072,0.4427,out_of_fold,watch,0.533,0.3254,0.341,0.012,quiet,0.879
+nbi_PA_000000000018676,0.1999,full_model,quiet,0.533,0.3254,-4.868,0.0,quiet,0.944
+nbi_NY_000000004051180,0.0833,full_model,quiet,0.533,0.3254,-9.916,0.0,quiet,0.769
+nbi_PA_000000000000768,0.2127,out_of_fold,quiet,0.533,0.3254,-4.629,0.0,quiet,1.032
+nbi_NY_000000001091660,0.2212,full_model,quiet,0.533,0.3254,-4.402,0.0,quiet,0.982
+nbi_NJ_1607171,0.6143,out_of_fold,likely,0.533,0.3254,5.761,0.498,quiet,0.783
+nbi_NJ_1234167,0.7957,out_of_fold,likely,0.533,0.3254,17.001,0.652,completed,1.092
+nbi_PA_000000000057287,0.5622,out_of_fold,likely,0.533,0.3254,4.505,0.171,quiet,0.879
+nbi_PA_000000000003925,0.5099,full_model,watch,0.533,0.3254,2.248,0.146,quiet,0.988
+nbi_NY_000000001056769,0.3324,full_model,watch,0.533,0.3254,-4.389,0.551,completed,0.994
+nbi_PA_000000000010113,0.2689,full_model,quiet,0.533,0.3254,-7.721,0.995,completed,0.878
+nbi_PA_000000000032183,0.1219,full_model,quiet,0.533,0.3254,-8.936,0.001,quiet,1.079
+nbi_NY_000000001012150,0.4571,out_of_fold,watch,0.533,0.3254,-0.665,0.304,quiet,0.844
+nbi_NY_00000000106666J,0.3239,out_of_fold,quiet,0.533,0.3254,-2.496,0.002,quiet,0.946
+nbi_NY_000000004050330,0.2545,out_of_fold,quiet,0.533,0.3254,-5.139,0.103,quiet,0.69
+nbi_PA_000000000038380,0.3559,out_of_fold,watch,0.533,0.3254,-2.169,0.025,quiet,0.946
+nbi_NY_000000002203080,0.0618,full_model,quiet,0.533,0.3254,-12.88,0.0,quiet,0.799
+nbi_PA_000000000015901,0.1643,out_of_fold,quiet,0.533,0.3254,-7.669,0.008,quiet,0.822
+nbi_NY_000000001013331,0.1857,full_model,quiet,0.533,0.3254,-6.135,0.001,quiet,0.977
+nbi_PA_000000000000836,0.1039,full_model,quiet,0.533,0.3254,-8.98,0.0,quiet,1.015
+nbi_CT_03912,0.1931,full_model,quiet,0.533,0.3254,-5.232,0.0,quiet,0.699
+nbi_NY_000000003349960,0.1111,full_model,quiet,0.533,0.3254,-8.543,0.0,quiet,0.91
+nbi_PA_000000000001109,0.5664,full_model,likely,0.533,0.3254,4.022,0.273,quiet,0.952
+nbi_NY_000000001054972,0.1827,full_model,quiet,0.533,0.3254,-5.58,0.0,quiet,0.753
+nbi_NJ_N00680E,0.4244,full_model,watch,0.533,0.3254,0.55,0.001,quiet,1.046
+nbi_PA_000000000014351,0.1094,full_model,quiet,0.533,0.3254,-8.76,0.0,quiet,0.846
+nbi_PA_000000000067580,0.7957,out_of_fold,likely,0.533,0.3254,12.216,1.0,completed,0.932
+nbi_PA_000000000012276,0.2572,full_model,quiet,0.533,0.3254,-3.68,0.0,quiet,1.102
+nbi_PA_000000000001278,0.1167,full_model,quiet,0.533,0.3254,-10.098,0.002,quiet,0.935
+nbi_NY_000000002218090,0.1303,full_model,quiet,0.533,0.3254,-7.572,0.0,quiet,0.768
+nbi_PA_000000000002868,0.3942,full_model,watch,0.533,0.3254,0.008,0.0,quiet,1.032
+nbi_NY_000000001054952,0.185,full_model,quiet,0.533,0.3254,-5.463,0.0,quiet,0.87
+nbi_PA_000000000039074,0.0514,out_of_fold,quiet,0.533,0.3254,-14.156,0.0,quiet,1.048
+nbi_CT_00596,0.3101,out_of_fold,quiet,0.533,0.3254,-4.099,0.191,quiet,0.799
+nbi_NY_000000005520030,0.6977,out_of_fold,likely,0.533,0.3254,6.399,1.0,active now,0.755
+nbi_PA_000000000005556,0.066,out_of_fold,quiet,0.533,0.3254,-11.943,0.0,quiet,0.97
+nbi_NY_000000003300010,0.2146,out_of_fold,quiet,0.533,0.3254,-4.68,0.0,quiet,1.045
+nbi_PA_000000000057353,0.8578,out_of_fold,likely,0.533,0.3254,16.864,1.0,completed,1.035
+nbi_NY_000000001080390,0.6483,out_of_fold,likely,0.533,0.3254,4.606,0.999,completed,0.679
+nbi_NY_000000003327260,0.2258,full_model,quiet,0.533,0.3254,-4.804,0.001,quiet,1.104
+nbi_PA_000000000055688,0.2759,out_of_fold,quiet,0.533,0.3254,-4.295,0.017,quiet,0.837
+nbi_CT_01686B,0.2673,out_of_fold,quiet,0.533,0.3254,-3.282,0.0,quiet,0.676
+nbi_PA_000000000023887,0.1146,full_model,quiet,0.533,0.3254,-9.135,0.001,quiet,0.878
+nbi_CT_03093,0.3432,out_of_fold,watch,0.533,0.3254,-1.407,0.0,quiet,0.77
+nbi_NY_000000001023380,0.7464,out_of_fold,likely,0.533,0.3254,8.982,1.0,completed,0.807
+nbi_NY_000000005228710,0.5156,out_of_fold,watch,0.533,0.3254,3.736,0.007,quiet,0.734
+nbi_PA_000000000031411,0.2801,full_model,quiet,0.533,0.3254,-3.034,0.0,quiet,0.809
+nbi_PA_000000000018578,0.1148,full_model,quiet,0.533,0.3254,-10.207,0.002,quiet,1.049
+nbi_NJ_2009151,0.4486,out_of_fold,watch,0.533,0.3254,-1.92,0.877,completed,0.963
+nbi_CT_02295,0.4667,out_of_fold,watch,0.533,0.3254,1.01,0.03,quiet,0.959
+nbi_NY_000000001007670,0.6176,out_of_fold,likely,0.533,0.3254,10.881,0.001,quiet,0.547
+nbi_NJ_4700003,0.4473,out_of_fold,watch,0.533,0.3254,0.094,0.057,quiet,0.724
+nbi_PA_000000000002135,0.0903,out_of_fold,quiet,0.533,0.3254,-10.856,0.0,quiet,1.083
+nbi_PA_000000000001321,0.663,out_of_fold,likely,0.533,0.3254,7.898,0.6,completed,0.632
+nbi_NJ_361558T,0.3082,out_of_fold,quiet,0.533,0.3254,-3.124,0.003,quiet,0.925
+nbi_PA_000000000028757,0.1203,out_of_fold,quiet,0.533,0.3254,-7.908,0.0,quiet,1.021
+nbi_NY_000000002232179,0.3242,out_of_fold,quiet,0.533,0.3254,-1.827,0.0,quiet,1.123
+nbi_NJ_1300O29,0.1602,out_of_fold,quiet,0.533,0.3254,-6.377,0.0,started recently,1.204
+nbi_NY_000000001008530,0.2945,out_of_fold,quiet,0.533,0.3254,-2.565,0.0,quiet,0.95
+nbi_NY_000000001061351,0.0634,out_of_fold,quiet,0.533,0.3254,-12.321,0.0,quiet,0.869
+nbi_PA_000000000002855,0.2182,out_of_fold,quiet,0.533,0.3254,-4.643,0.0,quiet,0.995
+nbi_NJ_0828187,0.152,out_of_fold,quiet,0.533,0.3254,-7.976,0.004,quiet,0.918
+nbi_NY_000000002240120,0.3805,out_of_fold,watch,0.533,0.3254,-3.22,0.629,completed,0.843
+nbi_PA_000000000026715,0.0542,out_of_fold,quiet,0.533,0.3254,-13.68,0.0,quiet,0.912
+nbi_NY_000000005513199,0.0965,out_of_fold,quiet,0.533,0.3254,-9.527,0.0,quiet,0.751
+nbi_PA_000000000007978,0.1901,out_of_fold,quiet,0.533,0.3254,-5.395,0.0,quiet,1.038
+nbi_NY_000000004437290,0.1921,out_of_fold,quiet,0.533,0.3254,-5.323,0.0,quiet,0.819
+nbi_NY_000000004070542,0.6287,out_of_fold,likely,0.533,0.3254,6.273,0.6,completed,0.942
+nbi_NJ_1329165,0.079,out_of_fold,quiet,0.533,0.3254,-11.197,0.0,quiet,1.068
+nbi_CT_03177,0.1927,out_of_fold,quiet,0.533,0.3254,-7.529,0.116,quiet,0.737
+nbi_NY_000000001014680,0.2676,out_of_fold,quiet,0.533,0.3254,-4.398,0.009,quiet,0.993
+nbi_PA_000000000015054,0.1457,out_of_fold,quiet,0.533,0.3254,-8.275,0.004,quiet,1.041
+nbi_NJ_1405156,0.1686,out_of_fold,quiet,0.533,0.3254,-8.932,0.149,quiet,1.14
+nbi_NJ_0418161,0.084,out_of_fold,quiet,0.533,0.3254,-10.734,0.0,quiet,0.987
+nbi_NY_000000004020700,0.2654,out_of_fold,quiet,0.533,0.3254,-4.113,0.002,quiet,0.705
+nbi_NJ_361174U,0.2043,out_of_fold,quiet,0.533,0.3254,-5.013,0.0,quiet,0.947
+nbi_NY_000000001047940,0.0646,out_of_fold,quiet,0.533,0.3254,-12.518,0.0,quiet,0.959
+nbi_NY_000000005027611,0.1471,out_of_fold,quiet,0.533,0.3254,-7.815,0.002,quiet,0.737
+nbi_NY_000000001007160,0.1223,out_of_fold,quiet,0.533,0.3254,-7.856,0.0,quiet,0.762
+nbi_CT_03015A,0.0664,out_of_fold,quiet,0.533,0.3254,-12.159,0.0,quiet,0.737
+nbi_PA_000000000039141,0.339,out_of_fold,watch,0.533,0.3254,-4.649,0.793,completed,0.923
+nbi_NY_000000001071922,0.4746,out_of_fold,watch,0.533,0.3254,0.939,0.099,quiet,0.967
+nbi_NY_000000001031569,0.2902,out_of_fold,quiet,0.533,0.3254,-5.269,0.516,completed,0.82
+nbi_NJ_W112670,0.4633,out_of_fold,watch,0.533,0.3254,-1.587,0.854,started recently,1.496
+nbi_CT_05688,0.1476,out_of_fold,quiet,0.533,0.3254,-6.803,0.0,quiet,0.688
+nbi_NJ_M10341A,0.2409,out_of_fold,quiet,0.533,0.3254,-3.973,0.0,quiet,1.052
+nbi_PA_000000000039221,0.0935,out_of_fold,quiet,0.533,0.3254,-9.073,0.0,quiet,0.889
+nbi_NY_000000001067099,0.2751,out_of_fold,quiet,0.533,0.3254,-6.888,0.864,started recently,1.156
+nbi_PA_000000000041983,0.3167,out_of_fold,quiet,0.533,0.3254,-1.836,0.0,quiet,0.999
+nbi_CT_06200B,0.4122,out_of_fold,watch,0.533,0.3254,-0.026,0.001,quiet,0.752
+nbi_NY_000000004310090,0.0986,out_of_fold,quiet,0.533,0.3254,-8.809,0.0,quiet,0.983
+nbi_NY_000000005040010,0.4777,out_of_fold,watch,0.533,0.3254,1.018,0.1,quiet,0.733
+nbi_NY_000000005523220,0.5582,out_of_fold,likely,0.533,0.3254,6.507,0.003,quiet,0.892
+nbi_NJ_1218411,0.1621,out_of_fold,quiet,0.533,0.3254,-6.026,0.0,quiet,0.948
+nbi_NY_000000005512099,0.5177,out_of_fold,watch,0.533,0.3254,4.431,0.002,quiet,0.991
+nbi_CT_05514,0.1892,out_of_fold,quiet,0.533,0.3254,-5.118,0.0,quiet,0.733
+nbi_PA_000000000032752,0.0993,out_of_fold,quiet,0.533,0.3254,-11.064,0.001,quiet,0.78
+nbi_NY_000000001020230,0.502,out_of_fold,watch,0.533,0.3254,5.55,0.0,quiet,1.009
+nbi_PA_000000000014531,0.2324,out_of_fold,quiet,0.533,0.3254,-4.211,0.0,quiet,0.922
+nbi_PA_000000000036081,0.0896,out_of_fold,quiet,0.533,0.3254,-9.774,0.0,quiet,0.881
+nbi_NJ_3300300,0.1379,out_of_fold,quiet,0.533,0.3254,-7.171,0.0,quiet,0.958
+nbi_NY_000000001052841,0.2212,out_of_fold,quiet,0.533,0.3254,-4.517,0.0,quiet,0.751
+nbi_PA_000000000014275,0.1422,out_of_fold,quiet,0.533,0.3254,-6.948,0.0,quiet,0.856
+nbi_PA_000000000037346,0.0729,out_of_fold,quiet,0.533,0.3254,-11.112,0.0,quiet,0.871
+nbi_PA_000000000001380,0.3416,out_of_fold,watch,0.533,0.3254,-3.705,0.357,quiet,1.022
+nbi_PA_000000000002419,0.1715,out_of_fold,quiet,0.533,0.3254,-6.107,0.0,quiet,1.059
+nbi_PA_000000000038999,0.5586,out_of_fold,likely,0.533,0.3254,1.847,0.8,completed,0.956
+nbi_PA_000000000037277,0.4267,out_of_fold,watch,0.533,0.3254,-1.767,0.485,quiet,0.864
+nbi_PA_000000000001241,0.5003,out_of_fold,watch,0.533,0.3254,1.455,0.198,quiet,0.951
+nbi_NY_000000004426331,0.1254,out_of_fold,quiet,0.533,0.3254,-7.563,0.0,quiet,0.883
+nbi_NY_000000001065149,0.2821,out_of_fold,quiet,0.533,0.3254,-2.857,0.0,started recently,1.951
+nbi_NJ_0433155,0.0437,out_of_fold,quiet,0.533,0.3254,-15.941,0.0,quiet,0.914
+nbi_NY_000000004045180,0.147,out_of_fold,quiet,0.533,0.3254,-6.811,0.0,quiet,1.024
+nbi_NJ_0327168,0.0728,out_of_fold,quiet,0.533,0.3254,-11.91,0.0,quiet,0.801
+nbi_NJ_0723162,0.0735,out_of_fold,quiet,0.533,0.3254,-11.95,0.0,quiet,1.065
+nbi_CT_03191E,0.4967,out_of_fold,watch,0.533,0.3254,-1.411,0.999,completed,0.691
+nbi_NJ_1313161,0.219,out_of_fold,quiet,0.533,0.3254,-4.911,0.0,quiet,0.924
+nbi_PA_000000000038714,0.2865,out_of_fold,quiet,0.533,0.3254,-3.617,0.003,quiet,0.854
+nbi_PA_000000000035962,0.0749,out_of_fold,quiet,0.533,0.3254,-12.638,0.0,quiet,0.95
+nbi_NY_00000000105578G,0.148,out_of_fold,quiet,0.533,0.3254,-7.382,0.0,quiet,1.102
+nbi_NY_000000002246550,0.2896,out_of_fold,quiet,0.533,0.3254,-5.158,0.44,started recently,1.363
+nbi_NJ_0316152,0.3915,out_of_fold,watch,0.533,0.3254,-0.479,0.0,quiet,0.894
+nbi_NY_000000001072550,0.0993,out_of_fold,quiet,0.533,0.3254,-10.06,0.0,quiet,0.866
+nbi_PA_000000000000786,0.3229,out_of_fold,quiet,0.533,0.3254,-2.19,0.0,quiet,0.788
+nbi_PA_000000000000631,0.2875,out_of_fold,quiet,0.533,0.3254,-5.596,0.636,completed,0.98
+nbi_NY_000000001073792,0.2695,out_of_fold,quiet,0.533,0.3254,-5.177,0.223,quiet,1.03
+nbi_PA_000000000023645,0.2382,out_of_fold,quiet,0.533,0.3254,-6.615,0.296,started recently,1.446
+nbi_NJ_0115150,0.3496,out_of_fold,watch,0.533,0.3254,-1.596,0.0,quiet,0.815
+nbi_NY_000000004001020,0.2745,out_of_fold,quiet,0.533,0.3254,-4.065,0.003,quiet,0.777
+nbi_NJ_0914162,0.4099,out_of_fold,watch,0.533,0.3254,-2.513,0.684,active now,1.055
+nbi_NY_000000002258340,0.233,out_of_fold,quiet,0.533,0.3254,-4.583,0.0,quiet,1.059
+nbi_NY_00000000109544A,0.166,out_of_fold,quiet,0.533,0.3254,-9.623,0.197,quiet,0.831
+nbi_PA_000000000038542,0.352,out_of_fold,watch,0.533,0.3254,-2.253,0.024,started recently,1.341
+nbi_NY_000000001066529,0.0974,out_of_fold,quiet,0.533,0.3254,-10.334,0.0,quiet,0.86
+nbi_NY_000000007712790,0.4981,out_of_fold,watch,0.533,0.3254,0.652,0.383,quiet,0.917
+nbi_NJ_0225159,0.1666,out_of_fold,quiet,0.533,0.3254,-9.523,0.195,quiet,0.899
+nbi_NJ_1610174,0.1542,out_of_fold,quiet,0.533,0.3254,-11.583,0.3,quiet,0.92
+nbi_NY_000000004434190,0.653,out_of_fold,likely,0.533,0.3254,7.686,0.543,completed,1.077
+nbi_PA_000000000026431,0.1589,out_of_fold,quiet,0.533,0.3254,-9.755,0.155,quiet,0.984
+nbi_NY_000000005521190,0.2464,out_of_fold,quiet,0.533,0.3254,-4.119,0.0,quiet,0.817
+nbi_NY_000000002224410,0.271,out_of_fold,quiet,0.533,0.3254,-5.836,0.468,quiet,0.631
+nbi_NY_00000000222933B,0.4974,out_of_fold,watch,0.533,0.3254,1.136,0.215,quiet,0.911
+nbi_NY_00000000224004C,0.4673,out_of_fold,watch,0.533,0.3254,0.272,0.182,started recently,1.211
+nbi_NJ_0749160,0.1318,out_of_fold,quiet,0.533,0.3254,-8.581,0.001,quiet,0.986
+nbi_PA_000000000036137,0.533,out_of_fold,likely,0.533,0.3254,1.747,0.476,quiet,0.912
+nbi_PA_000000000038641,0.2906,out_of_fold,quiet,0.533,0.3254,-3.555,0.003,quiet,0.865
+nbi_PA_000000000039320,0.3385,out_of_fold,watch,0.533,0.3254,-2.753,0.03,quiet,1.148
+nbi_PA_000000000039622,0.0778,out_of_fold,quiet,0.533,0.3254,-11.471,0.0,quiet,1.088
+nbi_NJ_W115360,0.3991,out_of_fold,watch,0.533,0.3254,0.099,0.0,quiet,1.125
+nbi_NJ_E11295A,0.1666,out_of_fold,quiet,0.533,0.3254,-8.634,0.102,quiet,1.082
+nbi_PA_000000000003085,0.587,out_of_fold,likely,0.533,0.3254,0.79,1.0,active now,1.473
+nbi_NJ_M10103S,0.2924,out_of_fold,quiet,0.533,0.3254,-2.852,0.0,quiet,1.114
+nbi_NY_000000001013021,0.2991,out_of_fold,quiet,0.533,0.3254,-3.903,0.036,quiet,0.959
+nbi_NY_00000000552306B,0.6048,out_of_fold,likely,0.533,0.3254,5.711,0.387,quiet,0.874
+nbi_PA_000000000012150,0.0902,out_of_fold,quiet,0.533,0.3254,-10.563,0.0,quiet,1.032
+nbi_NY_000000001065609,0.5553,out_of_fold,likely,0.533,0.3254,2.658,0.517,completed,1.049
+nbi_PA_000000000002394,0.3689,out_of_fold,watch,0.533,0.3254,-1.381,0.001,quiet,1.147
+nbi_PA_000000000026564,0.1463,out_of_fold,quiet,0.533,0.3254,-7.356,0.0,quiet,0.933
+nbi_NJ_3300275,0.0839,out_of_fold,quiet,0.533,0.3254,-11.397,0.0,quiet,1.025
+nbi_NY_000000003347900,0.6932,out_of_fold,likely,0.533,0.3254,9.344,0.713,active now,0.979
+nbi_PA_000000000020941,0.288,out_of_fold,quiet,0.533,0.3254,-3.422,0.002,quiet,0.952
+nbi_PA_000000000015040,0.2114,out_of_fold,quiet,0.533,0.3254,-5.355,0.001,quiet,1.101
+nbi_NY_000000004051012,0.2914,out_of_fold,quiet,0.533,0.3254,-3.018,0.0,quiet,0.886
+nbi_PA_000000000034031,0.1288,out_of_fold,quiet,0.533,0.3254,-7.951,0.0,quiet,1.07
+nbi_PA_000000000033753,0.3184,out_of_fold,quiet,0.533,0.3254,-2.659,0.002,quiet,0.883
+nbi_NY_000000005502200,0.3249,out_of_fold,quiet,0.533,0.3254,-3.399,0.126,quiet,0.954
+nbi_NY_000000005514539,0.2327,out_of_fold,quiet,0.533,0.3254,-5.049,0.003,quiet,1.08
+nbi_PA_000000000015027,0.2405,out_of_fold,quiet,0.533,0.3254,-4.321,0.0,quiet,0.95
+nbi_CT_06074,0.5695,out_of_fold,likely,0.533,0.3254,5.733,0.059,quiet,0.736
+nbi_NJ_3000002,0.3756,out_of_fold,watch,0.533,0.3254,-0.753,0.0,quiet,0.781
+nbi_CT_05843,0.0829,out_of_fold,quiet,0.533,0.3254,-11.362,0.0,quiet,0.709
+nbi_PA_000000000041142,0.1246,out_of_fold,quiet,0.533,0.3254,-10.869,0.023,quiet,0.957
+nbi_NY_000000002263200,0.1841,out_of_fold,quiet,0.533,0.3254,-7.79,0.123,quiet,0.947
+nbi_PA_000000000008053,0.4026,out_of_fold,watch,0.533,0.3254,-0.341,0.001,started recently,1.202
+nbi_PA_000000000039280,0.5245,out_of_fold,watch,0.533,0.3254,3.941,0.014,started recently,1.239
+nbi_PA_000000000026744,0.05,out_of_fold,quiet,0.533,0.3254,-13.089,0.0,quiet,0.957
+nbi_PA_000000000012226,0.0579,out_of_fold,quiet,0.533,0.3254,-11.859,0.0,quiet,0.829
+nbi_NJ_4500008,0.3219,out_of_fold,quiet,0.533,0.3254,-1.108,0.0,quiet,0.857
+nbi_PA_000000000024569,0.1648,out_of_fold,quiet,0.533,0.3254,-5.101,0.0,quiet,1.027
+nbi_PA_000000000004854,0.085,out_of_fold,quiet,0.533,0.3254,-14.208,0.003,quiet,0.976
+nbi_NY_000000001042640,0.4084,out_of_fold,watch,0.533,0.3254,-0.812,0.015,started recently,1.288
+nbi_PA_000000000014146,0.4924,out_of_fold,watch,0.533,0.3254,-0.396,0.676,completed,0.806
+nbi_PA_000000000025768,0.1415,out_of_fold,quiet,0.533,0.3254,-8.061,0.002,quiet,0.901
+nbi_PA_000000000034467,0.0272,out_of_fold,quiet,0.533,0.3254,-12.705,0.0,quiet,1.063
+nbi_NY_000000002267250,0.2017,out_of_fold,quiet,0.533,0.3254,-4.204,0.0,quiet,1.161
+nbi_PA_000000000001137,0.3908,out_of_fold,watch,0.533,0.3254,-2.24,0.3,quiet,0.858
+nbi_NY_000000001010950,0.0419,out_of_fold,quiet,0.533,0.3254,-11.193,0.0,quiet,0.848
+nbi_PA_000000000008782,0.3193,out_of_fold,quiet,0.533,0.3254,-1.18,0.0,quiet,0.789
+nbi_CT_01266A,0.1097,out_of_fold,quiet,0.533,0.3254,-10.219,0.001,quiet,0.724
+nbi_CT_00560,0.4161,out_of_fold,watch,0.533,0.3254,-1.092,0.1,quiet,0.754
+nbi_NY_000000003358690,0.3271,out_of_fold,watch,0.533,0.3254,-2.659,0.004,quiet,0.995
+nbi_PA_000000000024077,0.0287,out_of_fold,quiet,0.533,0.3254,-12.343,0.0,quiet,0.939
+nbi_PA_000000000041242,0.131,out_of_fold,quiet,0.533,0.3254,-6.123,0.0,quiet,0.963
+nbi_PA_000000000020777,0.1421,out_of_fold,quiet,0.533,0.3254,-11.511,0.196,quiet,0.973
+nbi_NJ_W116100,0.2824,out_of_fold,quiet,0.533,0.3254,-1.968,0.0,quiet,0.904
+nbi_NY_000000001061361,0.099,out_of_fold,quiet,0.533,0.3254,-7.403,0.0,quiet,0.787
+nbi_NY_000000001031639,0.0768,out_of_fold,quiet,0.533,0.3254,-8.311,0.0,quiet,0.923
+nbi_PA_000000000037443,0.1081,out_of_fold,quiet,0.533,0.3254,-10.45,0.001,started recently,1.632
+nbi_NY_000000002260640,0.1448,out_of_fold,quiet,0.533,0.3254,-13.444,0.34,quiet,0.829
+nbi_PA_000000000013752,0.0775,out_of_fold,quiet,0.533,0.3254,-8.265,0.0,quiet,0.883
+nbi_OK_332450000000000,0.2563,out_of_fold,quiet,0.533,0.3254,-2.7,0.0,quiet,0.834
+nbi_FL_480289,0.8037,out_of_fold,likely,0.533,0.3254,12.695,1.0,active now,0.446
+nbi_NC_000000000550072,0.6986,out_of_fold,likely,0.533,0.3254,9.797,0.704,active now,0.697
+nbi_NC_000000000550071,0.9612,out_of_fold,likely,0.533,0.3254,32.903,1.0,completed,0.75
+nbi_KS_999913500872901,0.4147,full_model,watch,0.533,0.3254,-0.704,0.02,quiet,0.963
+nbi_TX_121020027114696,0.4693,out_of_fold,watch,0.533,0.3254,-0.904,0.599,completed,0.889
+nbi_MD_300000CHZ301010,0.638,out_of_fold,likely,0.533,0.3254,4.548,0.991,completed,0.903
+nbi_TX_121020027116449,0.683,out_of_fold,likely,0.533,0.3254,5.381,1.0,completed,0.843
+nbi_CA_533000,0.7994,out_of_fold,likely,0.533,0.3254,17.921,0.551,completed,0.964
+nbi_MI_000000000011716,0.5885,out_of_fold,likely,0.533,0.3254,0.804,1.0,completed,0.982
+nbi_FL_100852,0.6012,out_of_fold,likely,0.533,0.3254,6.917,0.159,quiet,0.978
+nbi_TX_180610019602478,0.3898,out_of_fold,watch,0.533,0.3254,-1.816,0.144,quiet,0.852
+nbi_FL_871181,0.8281,out_of_fold,likely,0.533,0.3254,14.281,1.0,active now,1.602
+nbi_TX_190190006201053,0.7689,out_of_fold,likely,0.533,0.3254,10.636,1.0,active now,1.19
+nbi_TX_121020059801481,0.8762,out_of_fold,likely,0.533,0.3254,18.376,1.0,completed,0.575
+nbi_TX_121020038905364,0.5439,out_of_fold,likely,0.533,0.3254,-0.679,1.0,active now,0.858
+nbi_TX_010750117501002,0.9686,out_of_fold,likely,0.533,0.3254,45.447,1.0,completed,0.666
+nbi_TX_121020017809449,0.4477,full_model,watch,0.533,0.3254,3.984,0.0,quiet,0.977
+nbi_AL_021226,0.8073,out_of_fold,likely,0.533,0.3254,13.131,1.0,completed,0.962
+nbi_TX_121020027117758,0.4928,out_of_fold,watch,0.533,0.3254,3.27,0.001,quiet,0.766
+nbi_TX_201460351007333,0.9398,out_of_fold,likely,0.533,0.3254,27.731,1.0,completed,0.734
+nbi_TX_240720255204327,0.6118,out_of_fold,likely,0.533,0.3254,5.952,0.4,started recently,1.194
+nbi_IN_080777,0.7488,out_of_fold,likely,0.533,0.3254,13.003,0.713,completed,0.828
+nbi_FL_920214,0.7251,out_of_fold,likely,0.533,0.3254,9.37,0.997,completed,0.931
+nbi_WA_0019015B0000000,0.6575,out_of_fold,likely,0.533,0.3254,7.843,0.554,completed,0.539
+nbi_VA_000000000030831,0.901,out_of_fold,likely,0.533,0.3254,21.61,1.0,completed,1.045
+nbi_HI_003000H10200922,0.0491,out_of_fold,quiet,0.533,0.3254,-10.653,0.0,quiet,0.673
+nbi_TX_010750017403178,0.9496,out_of_fold,likely,0.533,0.3254,29.786,1.0,active now,1.381
+nbi_TX_180570000911507,0.8252,out_of_fold,likely,0.533,0.3254,17.803,0.893,completed,0.825
+nbi_TX_180570000911498,0.7878,out_of_fold,likely,0.533,0.3254,15.42,0.788,completed,0.693
+nbi_TX_142270011402491,0.7768,out_of_fold,likely,0.533,0.3254,11.273,1.0,completed,0.906
+nbi_TX_022200000813530,0.6465,out_of_fold,likely,0.533,0.3254,6.872,0.678,completed,0.929
+nbi_TX_180570009214407,0.7604,out_of_fold,likely,0.533,0.3254,13.6,0.734,completed,1.104
+nbi_TX_010920008110365,0.7696,out_of_fold,likely,0.533,0.3254,10.723,1.0,completed,0.788
+nbi_OK_317510000000000,0.746,out_of_fold,likely,0.533,0.3254,9.126,1.0,completed,0.725
+nbi_IL_060035000000000,0.7494,out_of_fold,likely,0.533,0.3254,11.475,0.989,active now,1.741
+nbi_TX_121020351006338,0.8533,out_of_fold,likely,0.533,0.3254,16.747,1.0,completed,1.133
+nbi_IL_016195900000000,0.3692,out_of_fold,watch,0.533,0.3254,-1.782,0.014,quiet,0.0
+nbi_TX_121700353801391,0.7836,out_of_fold,likely,0.533,0.3254,13.488,0.99,completed,0.793
+nbi_FL_580206,0.8837,out_of_fold,likely,0.533,0.3254,19.752,1.0,completed,0.778
+nbi_TX_180570009214406,0.7965,out_of_fold,likely,0.533,0.3254,12.417,1.0,completed,0.831
+nbi_FL_871182,0.3451,out_of_fold,watch,0.533,0.3254,-4.211,0.658,active now,2.06
+nbi_SC_000000000010604,0.9294,out_of_fold,likely,0.533,0.3254,25.064,1.0,active now,6.271
+nbi_IL_082014400000000,0.6784,full_model,likely,0.533,0.3254,9.468,0.475,quiet,1.038
+nbi_TX_150150002407321,0.8867,out_of_fold,likely,0.533,0.3254,19.949,1.0,active now,1.963
+nbi_TX_150150002408323,0.8968,out_of_fold,likely,0.533,0.3254,20.654,1.0,completed,1.073
+nbi_DE_000000001495034,0.5816,full_model,likely,0.533,0.3254,5.694,0.184,quiet,0.929
+nbi_NC_000000000811127,0.8179,out_of_fold,likely,0.533,0.3254,13.86,1.0,completed,0.757
+nbi_IL_081010600000000,0.6736,out_of_fold,likely,0.533,0.3254,9.99,0.316,quiet,0.79
+nbi_OH_1812522,0.5883,out_of_fold,likely,0.533,0.3254,3.893,0.6,completed,0.803
+nbi_CA_533032,0.5706,out_of_fold,likely,0.533,0.3254,4.713,0.2,quiet,0.869
+nbi_GA_000000000150570,0.7778,out_of_fold,likely,0.533,0.3254,13.885,0.915,completed,0.858
+nbi_FL_150290,0.7095,out_of_fold,likely,0.533,0.3254,6.996,1.0,completed,1.043
+nbi_FL_944019,0.9082,out_of_fold,likely,0.533,0.3254,22.065,1.0,completed,0.784
+nbi_FL_703009,0.7683,out_of_fold,likely,0.533,0.3254,10.354,1.0,completed,1.186
+nbi_TX_121020005008476,0.7291,out_of_fold,likely,0.533,0.3254,10.012,0.987,completed,0.93
+nbi_OK_040850000000000,0.6612,out_of_fold,likely,0.533,0.3254,9.086,0.349,quiet,0.832
+nbi_TX_142270011308497,0.861,out_of_fold,likely,0.533,0.3254,19.965,0.997,active now,2.028
+nbi_TX_222400008614190,0.8117,out_of_fold,likely,0.533,0.3254,13.086,1.0,active now,1.242
+nbi_TX_142270001513716,0.7491,out_of_fold,likely,0.533,0.3254,14.26,0.458,quiet,0.875
+nbi_TX_201810002809505,0.6889,out_of_fold,likely,0.533,0.3254,8.438,0.817,completed,0.893
+nbi_FL_110110,0.8901,out_of_fold,likely,0.533,0.3254,19.936,1.0,completed,0.838
+nbi_TX_121020002713583,0.8536,out_of_fold,likely,0.533,0.3254,16.072,1.0,completed,0.989
+nbi_KY_111B00068N,0.7716,out_of_fold,likely,0.533,0.3254,14.398,0.743,completed,0.773
+nbi_TX_150150052104399,0.7657,out_of_fold,likely,0.533,0.3254,11.909,0.998,completed,0.933
+nbi_TX_180430013511254,0.9488,out_of_fold,likely,0.533,0.3254,27.812,1.0,completed,0.888
+nbi_NC_000000001410016,0.5846,out_of_fold,likely,0.533,0.3254,4.086,0.469,quiet,0.92
+nbi_TX_121020050801478,0.5742,out_of_fold,likely,0.533,0.3254,5.2,0.177,quiet,1.041
+nbi_TX_180610019602509,0.3431,out_of_fold,watch,0.533,0.3254,-4.203,0.613,completed,0.928
+nbi_OK_314710000000000,0.4941,out_of_fold,watch,0.533,0.3254,0.665,0.312,quiet,0.941
+nbi_TX_240720212102222,0.2994,full_model,quiet,0.533,0.3254,-4.341,0.189,quiet,1.111
+nbi_TX_180570051802007,0.6909,out_of_fold,likely,0.533,0.3254,5.676,1.0,active now,0.911
+nbi_TX_162050010104113,0.7559,out_of_fold,likely,0.533,0.3254,12.673,0.85,completed,1.082
+nbi_MO_552,0.5115,out_of_fold,watch,0.533,0.3254,2.264,0.154,quiet,0.876
+nbi_TX_121020318701002,0.5768,out_of_fold,likely,0.533,0.3254,4.21,0.32,quiet,0.704
+nbi_TX_211090003902467,0.9669,out_of_fold,likely,0.533,0.3254,33.376,1.0,completed,0.775
+nbi_TX_150150052104411,0.6924,out_of_fold,likely,0.533,0.3254,10.259,0.512,completed,1.142
+nbi_MO_37426,0.7561,out_of_fold,likely,0.533,0.3254,11.872,0.981,started recently,1.291
+nbi_WI_B70006100000000,0.6108,full_model,likely,0.533,0.3254,7.727,0.11,quiet,1.069
+nbi_KS_999963501050401,0.4509,out_of_fold,watch,0.533,0.3254,1.438,0.001,quiet,1.03
+nbi_LA_023800000023801,0.6919,out_of_fold,likely,0.533,0.3254,10.0,0.554,active now,1.646
+nbi_IA_000000000047291,0.9445,out_of_fold,likely,0.533,0.3254,26.78,1.0,active now,0.413
+nbi_NC_000000000310029,0.8029,out_of_fold,likely,0.533,0.3254,12.367,1.0,completed,1.116
+nbi_FL_130157,0.5785,out_of_fold,likely,0.533,0.3254,4.841,0.234,quiet,1.123
+nbi_AR_0000000000B7490,0.6867,out_of_fold,likely,0.533,0.3254,6.929,0.999,completed,0.992
+nbi_SC_000000000010538,0.8099,out_of_fold,likely,0.533,0.3254,12.803,1.0,completed,1.05
+nbi_IA_000000000700400,0.9628,out_of_fold,likely,0.533,0.3254,31.486,1.0,completed,0.728
+nbi_MS_210027805404440,0.9073,out_of_fold,likely,0.533,0.3254,20.788,1.0,completed,0.793
+nbi_LA_040900000040337,0.7555,out_of_fold,likely,0.533,0.3254,12.106,0.955,completed,0.935
+nbi_TX_150150052106412,0.921,out_of_fold,likely,0.533,0.3254,22.914,1.0,completed,0.965
+nbi_FL_110098,0.738,out_of_fold,likely,0.533,0.3254,10.806,0.981,completed,0.877
+nbi_TX_211090025508323,0.838,out_of_fold,likely,0.533,0.3254,19.348,0.913,active now,1.716
+nbi_TX_161780007406121,0.8163,out_of_fold,likely,0.533,0.3254,17.543,0.803,active now,1.284
+nbi_IL_090000100000000,0.5751,out_of_fold,likely,0.533,0.3254,3.25,0.637,completed,1.047
+nbi_TX_180570009407321,0.8537,out_of_fold,likely,0.533,0.3254,15.966,1.0,completed,0.761
+nbi_AR_0000000000A6362,0.5143,out_of_fold,watch,0.533,0.3254,-0.306,0.916,completed,0.99
+nbi_NC_000000000310119,0.715,out_of_fold,likely,0.533,0.3254,9.478,0.946,completed,0.882
+nbi_TX_181300009503418,0.8128,out_of_fold,likely,0.533,0.3254,12.983,1.0,active now,1.777
+nbi_MD_300000BCY102010,0.4679,out_of_fold,watch,0.533,0.3254,-0.55,0.397,quiet,1.01
+nbi_FL_750751,0.7741,out_of_fold,likely,0.533,0.3254,10.515,1.0,completed,0.558
+nbi_OK_258710000000000,0.8408,out_of_fold,likely,0.533,0.3254,14.86,1.0,active now,1.201
+nbi_MO_36773,0.8707,out_of_fold,likely,0.533,0.3254,17.318,1.0,active now,1.525
+nbi_TX_101080064605311,0.6522,out_of_fold,likely,0.533,0.3254,5.963,0.931,completed,0.951
+nbi_FL_871199,0.738,out_of_fold,likely,0.533,0.3254,10.601,0.993,active now,1.194
+nbi_AR_000000000005275,0.3189,out_of_fold,quiet,0.533,0.3254,-3.363,0.051,quiet,0.897
+nbi_IL_078000100000000,0.3104,full_model,quiet,0.533,0.3254,-4.68,0.418,quiet,0.932
+nbi_TX_022200106802569,0.5395,out_of_fold,likely,0.533,0.3254,3.28,0.196,quiet,0.825
+nbi_KS_999907001053401,0.6756,out_of_fold,likely,0.533,0.3254,8.669,0.626,completed,0.788
+nbi_LA_022600000022613,0.6682,out_of_fold,likely,0.533,0.3254,8.024,0.665,completed,1.074
+nbi_TX_142270011402492,0.6179,out_of_fold,likely,0.533,0.3254,3.814,0.976,completed,0.692
+nbi_VA_000000000031297,0.6148,out_of_fold,likely,0.533,0.3254,5.04,0.672,completed,0.958
+nbi_IN_042190,0.3327,full_model,watch,0.533,0.3254,-0.531,0.0,quiet,1.133
+nbi_NC_000000000510443,0.9578,out_of_fold,likely,0.533,0.3254,29.452,1.0,completed,0.737
+nbi_MO_37434,0.7679,out_of_fold,likely,0.533,0.3254,10.112,1.0,active now,1.502
+nbi_TX_180570000911518,0.771,out_of_fold,likely,0.533,0.3254,12.863,0.985,active now,2.507
+nbi_FL_760065,0.8256,out_of_fold,likely,0.533,0.3254,13.905,1.0,completed,0.881
+nbi_TX_180570019603534,0.5549,out_of_fold,likely,0.533,0.3254,-0.536,1.0,completed,0.981
+nbi_AL_021222,0.8435,out_of_fold,likely,0.533,0.3254,18.319,0.993,completed,0.666
+nbi_ME_3641,0.7256,out_of_fold,likely,0.533,0.3254,13.269,0.335,quiet,0.557
+nbi_TN_94SR3970019,0.9399,out_of_fold,likely,0.533,0.3254,25.553,1.0,completed,0.905
+nbi_IA_000000000700720,0.82,out_of_fold,likely,0.533,0.3254,17.674,0.828,completed,0.657
+nbi_TX_200360351010483,0.7022,out_of_fold,likely,0.533,0.3254,9.272,0.83,completed,0.787
+nbi_CA_53C2329,0.6748,out_of_fold,likely,0.533,0.3254,6.432,0.999,active now,0.762
+nbi_MN_62090,0.4807,out_of_fold,watch,0.533,0.3254,-0.391,0.499,quiet,0.839
+nbi_FL_724445,0.255,full_model,quiet,0.533,0.3254,-5.086,0.073,started recently,1.532
+nbi_TX_130620014308181,0.7921,out_of_fold,likely,0.533,0.3254,11.842,1.0,completed,0.913
+nbi_CA_560896E,0.5248,out_of_fold,watch,0.533,0.3254,4.909,0.001,quiet,0.621
+nbi_TX_180570019603500,0.8239,out_of_fold,likely,0.533,0.3254,20.922,0.464,started recently,1.495
+nbi_TX_161780007406220,0.7983,out_of_fold,likely,0.533,0.3254,12.259,1.0,completed,1.032
+nbi_AZ_20140,0.9553,out_of_fold,likely,0.533,0.3254,30.13,1.0,completed,0.847
+nbi_GA_000000005151340,0.8418,out_of_fold,likely,0.533,0.3254,15.276,1.0,active now,1.207
+nbi_NV_I3020,0.4366,out_of_fold,watch,0.533,0.3254,-1.064,0.235,quiet,0.553
+nbi_AR_000000000007289,0.4333,out_of_fold,watch,0.533,0.3254,-0.651,0.11,quiet,1.074
+nbi_NV_H3055,0.5687,out_of_fold,likely,0.533,0.3254,3.955,0.312,started recently,1.296
+nbi_NC_000000001430008,0.7659,out_of_fold,likely,0.533,0.3254,12.925,0.945,completed,0.843
+nbi_FL_150307,0.781,out_of_fold,likely,0.533,0.3254,11.133,1.0,completed,0.784
+nbi_GA_000000016150260,0.7872,out_of_fold,likely,0.533,0.3254,11.603,1.0,completed,1.148
+nbi_TX_101080069702194,0.5653,out_of_fold,likely,0.533,0.3254,1.934,0.824,completed,0.777
+nbi_TX_022200001416628,0.5254,out_of_fold,watch,0.533,0.3254,-1.284,1.0,completed,0.996
+nbi_FL_871093,0.6007,out_of_fold,likely,0.533,0.3254,5.841,0.292,quiet,0.701
+nbi_FL_750868,0.9703,out_of_fold,likely,0.533,0.3254,41.162,1.0,completed,0.889
+nbi_TX_141060041702003,0.9692,out_of_fold,likely,0.533,0.3254,39.506,1.0,completed,0.784
+nbi_FL_720629,0.5365,full_model,likely,0.533,0.3254,1.458,0.601,completed,0.868
+nbi_IL_016210100000000,0.3536,out_of_fold,watch,0.533,0.3254,-4.306,0.798,completed,0.844
+nbi_AL_019726,0.7526,out_of_fold,likely,0.533,0.3254,18.38,0.04,quiet,0.874
+nbi_TX_110030020002313,0.9308,out_of_fold,likely,0.533,0.3254,24.583,1.0,completed,1.003
+nbi_TX_120800002712569,0.9003,out_of_fold,likely,0.533,0.3254,20.564,1.0,completed,0.815
+nbi_GA_000000012153990,0.8741,out_of_fold,likely,0.533,0.3254,17.924,1.0,completed,0.645
+nbi_TX_010920004702686,0.917,out_of_fold,likely,0.533,0.3254,22.633,1.0,completed,0.862
+nbi_WI_B40085400000000,0.6839,out_of_fold,likely,0.533,0.3254,8.118,0.816,completed,0.848
+nbi_SC_000000000010667,0.786,out_of_fold,likely,0.533,0.3254,14.125,0.961,completed,1.143
+nbi_IL_008005200000000,0.812,out_of_fold,likely,0.533,0.3254,29.69,0.004,quiet,0.76
+nbi_OK_305360000000000,0.5494,out_of_fold,likely,0.533,0.3254,3.761,0.189,quiet,0.787
+nbi_IN_014560,0.1524,full_model,quiet,0.533,0.3254,-5.225,0.0,quiet,0.927
+nbi_VA_000000000028988,0.8121,out_of_fold,likely,0.533,0.3254,14.854,0.999,completed,0.74
+nbi_IA_000000000700870,0.1873,out_of_fold,quiet,0.533,0.3254,-7.985,0.196,quiet,0.846
+nbi_MD_300000B-Y059010,0.0343,out_of_fold,quiet,0.533,0.3254,-11.437,0.0,quiet,0.786
+nbi_TX_210310AA0223002,0.9729,out_of_fold,likely,0.533,0.3254,43.482,1.0,active now,1.474
+nbi_TX_150150025304266,0.7924,out_of_fold,likely,0.533,0.3254,14.399,0.978,completed,0.892
+nbi_TX_131580060501080,0.6484,out_of_fold,likely,0.533,0.3254,3.35,1.0,active now,0.734
+nbi_TX_180610008109332,0.9347,out_of_fold,likely,0.533,0.3254,26.527,1.0,completed,0.904
+nbi_TX_022200008112360,0.4955,out_of_fold,watch,0.533,0.3254,3.529,0.001,quiet,0.972
+nbi_NC_000000000550069,0.4772,out_of_fold,watch,0.533,0.3254,1.91,0.01,quiet,1.057
+nbi_GA_000000005151140,0.5958,out_of_fold,likely,0.533,0.3254,3.414,0.803,active now,1.265
+nbi_TX_022200000813534,0.8507,out_of_fold,likely,0.533,0.3254,16.583,1.0,completed,0.94
+nbi_TX_101080069702195,0.7562,out_of_fold,likely,0.533,0.3254,11.923,0.978,completed,0.73
+nbi_TX_010750027902192,0.8385,out_of_fold,likely,0.533,0.3254,15.433,1.0,completed,0.931
+nbi_MN_5900,0.2915,out_of_fold,quiet,0.533,0.3254,-3.785,0.01,quiet,0.734
+nbi_TX_121020050201439,0.6624,out_of_fold,likely,0.533,0.3254,5.407,0.999,active now,1.242
+nbi_NC_000000000970599,0.7854,out_of_fold,likely,0.533,0.3254,12.153,1.0,completed,0.859
+nbi_IL_075991100000000,0.9336,out_of_fold,likely,0.533,0.3254,28.029,1.0,completed,0.776
+nbi_TX_142270026501134,0.865,out_of_fold,likely,0.533,0.3254,18.606,1.0,completed,0.793
+nbi_TX_121020050003463,0.7026,out_of_fold,likely,0.533,0.3254,7.128,1.0,completed,0.99
+nbi_MI_000000000004764,0.5421,out_of_fold,likely,0.533,0.3254,1.617,0.645,active now,1.198
+nbi_FL_150299,0.6925,out_of_fold,likely,0.533,0.3254,9.283,0.72,completed,0.9
+nbi_FL_130112,0.645,out_of_fold,likely,0.533,0.3254,5.698,0.914,completed,1.028
+nbi_WI_B70040500000000,0.8212,out_of_fold,likely,0.533,0.3254,14.734,1.0,completed,0.87
+nbi_GA_000000026150620,0.788,out_of_fold,likely,0.533,0.3254,12.418,1.0,completed,0.911
+nbi_TX_121020050003540,0.6298,out_of_fold,likely,0.533,0.3254,5.625,0.779,completed,1.085
+nbi_WI_B53030400000000,0.9395,out_of_fold,likely,0.533,0.3254,29.384,1.0,completed,0.0
+nbi_TX_201460017703555,0.9111,out_of_fold,likely,0.533,0.3254,23.759,1.0,completed,0.726
+nbi_TX_170940363502053,0.9545,out_of_fold,likely,0.533,0.3254,36.862,1.0,completed,0.874
+nbi_OK_315250000000000,0.5354,out_of_fold,likely,0.533,0.3254,1.201,0.658,completed,0.948
+nbi_TX_121020325604503,0.7399,out_of_fold,likely,0.533,0.3254,9.908,0.999,completed,0.748
+nbi_OK_324250000000000,0.9229,out_of_fold,likely,0.533,0.3254,35.276,0.931,completed,0.988
+nbi_DC_3300016P0000000,0.7834,out_of_fold,likely,0.533,0.3254,12.091,1.0,completed,0.736
+nbi_TX_180570019603495,0.713,out_of_fold,likely,0.533,0.3254,10.677,0.715,started recently,1.078
+nbi_TX_121020168503454,0.8,out_of_fold,likely,0.533,0.3254,13.103,1.0,active now,0.953
+nbi_OK_318850000000000,0.8228,out_of_fold,likely,0.533,0.3254,19.498,0.696,active now,1.384
+nbi_FL_750905,0.736,out_of_fold,likely,0.533,0.3254,14.588,0.238,quiet,0.781
+nbi_NE_S07705335A,0.8256,out_of_fold,likely,0.533,0.3254,14.924,1.0,active now,1.338
+nbi_MA_B160094F0DOTNBI,0.5729,full_model,likely,0.533,0.3254,6.93,0.007,quiet,0.682
+nbi_TX_170940363502051,0.9524,out_of_fold,likely,0.533,0.3254,34.575,1.0,completed,0.748
+nbi_IL_069052500000000,0.416,out_of_fold,watch,0.533,0.3254,-0.844,0.038,quiet,0.869
+nbi_IN_022620,0.8435,full_model,likely,0.533,0.3254,17.332,0.999,completed,1.013
+nbi_IA_000000000700985,0.9107,out_of_fold,likely,0.533,0.3254,23.731,1.0,completed,0.858
+nbi_CA_190152R,0.4856,full_model,watch,0.533,0.3254,2.24,0.011,quiet,0.691
+nbi_TX_142460001509682,0.6885,out_of_fold,likely,0.533,0.3254,11.703,0.221,quiet,0.994
+nbi_FL_110118,0.8896,out_of_fold,likely,0.533,0.3254,20.764,1.0,completed,0.761
+nbi_TX_121020005008107,0.5206,full_model,watch,0.533,0.3254,3.133,0.082,quiet,0.914
+nbi_TX_180610019603507,0.8474,out_of_fold,likely,0.533,0.3254,20.998,0.789,completed,1.102
+nbi_LA_040900000040909,0.8124,out_of_fold,likely,0.533,0.3254,13.942,1.0,completed,1.116
+nbi_OK_306460000000000,0.5271,out_of_fold,watch,0.533,0.3254,0.129,0.918,completed,1.096
+nbi_UT_035252F,0.8431,out_of_fold,likely,0.533,0.3254,16.643,1.0,active now,1.147
+nbi_MD_100000200034010,0.2405,out_of_fold,quiet,0.533,0.3254,-5.194,0.029,quiet,1.009
+nbi_MO_32717,0.7488,full_model,likely,0.533,0.3254,11.184,0.995,completed,0.982
+nbi_KS_999916901052871,0.3522,full_model,watch,0.533,0.3254,-2.438,0.046,quiet,1.098
+nbi_OH_4803795,0.5934,out_of_fold,likely,0.533,0.3254,7.602,0.017,quiet,0.67
+nbi_TX_181750128901090,0.9465,out_of_fold,likely,0.533,0.3254,31.193,1.0,completed,1.033
+nbi_TX_210310AA0223001,0.9549,out_of_fold,likely,0.533,0.3254,40.678,1.0,active now,1.65
+nbi_OK_258730000000000,0.8803,out_of_fold,likely,0.533,0.3254,20.178,1.0,completed,0.784
+nbi_AR_000000000007378,0.6329,out_of_fold,likely,0.533,0.3254,4.447,0.984,completed,1.067
+nbi_SC_000000000010808,0.5009,full_model,watch,0.533,0.3254,2.537,0.028,quiet,1.129
+nbi_AZ_11167,0.7667,out_of_fold,likely,0.533,0.3254,12.316,0.994,completed,0.841
+nbi_FL_750648,0.6801,out_of_fold,likely,0.533,0.3254,7.517,0.927,completed,0.708
+nbi_OK_296210000000000,0.8794,out_of_fold,likely,0.533,0.3254,20.286,1.0,completed,0.913
+nbi_SC_000000000010416,0.8878,out_of_fold,likely,0.533,0.3254,21.141,1.0,completed,0.71
+nbi_TX_240720255204320,0.5651,out_of_fold,likely,0.533,0.3254,5.069,0.116,started recently,1.477
+nbi_OH_4802765,0.7385,out_of_fold,likely,0.533,0.3254,11.328,0.91,completed,0.833
+nbi_MS_210005106927840,0.6671,out_of_fold,likely,0.533,0.3254,6.45,0.99,completed,0.741
+nbi_IL_081017700000000,0.7707,out_of_fold,likely,0.533,0.3254,11.612,1.0,completed,0.62
+nbi_IL_016171500000000,0.4455,out_of_fold,watch,0.533,0.3254,-0.228,0.111,quiet,0.621
+nbi_TX_181750016211391,0.9468,out_of_fold,likely,0.533,0.3254,32.955,1.0,completed,0.85
+nbi_KY_070B00086N,0.8653,out_of_fold,likely,0.533,0.3254,19.106,1.0,completed,0.807
+nbi_NH_012500430004400,0.8159,out_of_fold,likely,0.533,0.3254,15.969,0.991,completed,0.759
+nbi_TX_180570009201422,0.7431,out_of_fold,likely,0.533,0.3254,13.233,0.577,completed,1.031
+nbi_GA_000000005151230,0.8434,out_of_fold,likely,0.533,0.3254,16.824,1.0,active now,1.448
+nbi_MN_2440,0.6843,out_of_fold,likely,0.533,0.3254,8.505,0.787,completed,0.774
+nbi_FL_794198,0.6905,out_of_fold,likely,0.533,0.3254,7.859,0.968,completed,0.791
+nbi_FL_750611,0.8937,out_of_fold,likely,0.533,0.3254,21.89,1.0,completed,0.874
+nbi_TX_161780010216221,0.8646,out_of_fold,likely,0.533,0.3254,22.952,0.801,completed,0.834
+nbi_CA_18C0142,0.8635,out_of_fold,likely,0.533,0.3254,18.626,1.0,completed,0.562
+nbi_TX_212530003804095,0.798,out_of_fold,likely,0.533,0.3254,13.908,0.999,completed,0.723
+nbi_OH_4802944,0.7173,out_of_fold,likely,0.533,0.3254,8.607,0.999,completed,0.927
+nbi_TX_201810AA0118001,0.7202,out_of_fold,likely,0.533,0.3254,8.182,1.0,completed,0.901
+nbi_MO_36834,0.8107,out_of_fold,likely,0.533,0.3254,14.009,1.0,active now,1.338
+nbi_MT_000000201908003,0.8702,out_of_fold,likely,0.533,0.3254,20.632,0.998,active now,1.301
+nbi_MS_11000200250450B,0.8726,out_of_fold,likely,0.533,0.3254,19.729,1.0,completed,0.785
+nbi_WV_00000000005A088,0.7932,out_of_fold,likely,0.533,0.3254,14.882,0.922,completed,0.601
+nbi_AL_018828,0.7539,out_of_fold,likely,0.533,0.3254,11.853,0.976,completed,0.719
+nbi_WA_0018811C0000000,0.9207,out_of_fold,likely,0.533,0.3254,25.183,1.0,completed,0.598
+nbi_TX_121700363501038,0.9494,out_of_fold,likely,0.533,0.3254,33.601,1.0,completed,0.879
+nbi_FL_110105,0.9271,out_of_fold,likely,0.533,0.3254,26.796,1.0,completed,0.759
+nbi_ME_2399,0.7921,out_of_fold,likely,0.533,0.3254,17.382,0.511,active now,1.292
+nbi_OH_3115838,0.5424,out_of_fold,likely,0.533,0.3254,1.948,0.53,active now,1.292
+nbi_TX_180570237403309,0.6347,out_of_fold,likely,0.533,0.3254,8.855,0.144,quiet,1.095
+nbi_AZ_20200,0.8754,out_of_fold,likely,0.533,0.3254,19.934,1.0,completed,0.843
+nbi_NV_I3248,0.6488,out_of_fold,likely,0.533,0.3254,4.668,0.999,completed,0.926
+nbi_OK_324000000000000,0.8707,out_of_fold,likely,0.533,0.3254,22.246,0.941,active now,1.547
+nbi_TX_121020AA0759008,0.8069,out_of_fold,likely,0.533,0.3254,13.788,1.0,completed,0.845
+nbi_MO_36753,0.9179,out_of_fold,likely,0.533,0.3254,24.353,1.0,active now,2.842
+nbi_MO_3151,0.8138,out_of_fold,likely,0.533,0.3254,19.202,0.625,active now,1.308
+nbi_OH_4330000,0.5183,out_of_fold,watch,0.533,0.3254,0.121,0.805,completed,0.708
+nbi_MN_27C01,0.8471,out_of_fold,likely,0.533,0.3254,17.652,0.999,completed,0.834
+nbi_CA_440032R,0.5921,full_model,likely,0.533,0.3254,4.441,0.499,quiet,0.778
+nbi_DC_0233,0.5353,out_of_fold,likely,0.533,0.3254,2.692,0.254,quiet,0.892
+nbi_TX_240720212102352,0.4764,out_of_fold,watch,0.533,0.3254,1.815,0.011,started recently,1.334
+nbi_TX_170210031505080,0.8401,out_of_fold,likely,0.533,0.3254,15.843,1.0,completed,0.799
+nbi_TX_121020325604294,0.4019,full_model,watch,0.533,0.3254,0.925,0.0,quiet,0.853
+nbi_IL_078004700000000,0.8248,out_of_fold,likely,0.533,0.3254,16.893,0.989,completed,0.871
+nbi_TX_150150025304276,0.8843,out_of_fold,likely,0.533,0.3254,20.284,1.0,completed,0.734
+nbi_OK_321790000000000,0.9347,out_of_fold,likely,0.533,0.3254,26.991,1.0,completed,0.699
+nbi_TX_102120TL0049062,0.8683,out_of_fold,likely,0.533,0.3254,18.361,1.0,completed,0.879
+nbi_KS_999906800300731,0.2911,full_model,quiet,0.533,0.3254,-2.422,0.0,quiet,1.14
+nbi_MS_SA1700000000120,0.897,out_of_fold,likely,0.533,0.3254,21.435,1.0,completed,0.836
+nbi_VA_000000000030718,0.6896,out_of_fold,likely,0.533,0.3254,10.981,0.344,quiet,0.826
+nbi_TX_142270044006103,0.7337,full_model,likely,0.533,0.3254,8.533,1.0,completed,0.902
+nbi_TX_090140001514696,0.761,out_of_fold,likely,0.533,0.3254,13.523,0.768,completed,0.784
+nbi_TX_180570237401407,0.4117,full_model,watch,0.533,0.3254,-2.065,0.493,quiet,1.0
+nbi_KS_999923500878201,0.7086,out_of_fold,likely,0.533,0.3254,8.034,0.999,completed,0.746
+nbi_TX_240720255204304,0.4725,out_of_fold,watch,0.533,0.3254,0.609,0.164,quiet,0.966
+nbi_MO_3214,0.8762,out_of_fold,likely,0.533,0.3254,24.344,0.803,completed,1.015
+nbi_AL_018683,0.2477,full_model,quiet,0.533,0.3254,-4.593,0.002,quiet,0.928
+nbi_MS_310001801501930,0.8566,out_of_fold,likely,0.533,0.3254,17.245,1.0,completed,0.813
+nbi_NE_S68001343L,0.4501,full_model,watch,0.533,0.3254,1.583,0.001,quiet,1.098
+nbi_TX_121700351007325,0.9065,out_of_fold,likely,0.533,0.3254,22.311,1.0,completed,0.641
+nbi_TX_022200237405726,0.8111,out_of_fold,likely,0.533,0.3254,17.006,0.816,active now,1.494
+nbi_IA_000000000700825,0.6775,out_of_fold,likely,0.533,0.3254,7.812,0.811,completed,0.853
+nbi_TX_142270015106508,0.8575,out_of_fold,likely,0.533,0.3254,23.15,0.704,active now,3.235
+nbi_TX_240720212102328,0.6965,out_of_fold,likely,0.533,0.3254,6.515,1.0,completed,1.053
+nbi_TX_120200252402004,0.9254,out_of_fold,likely,0.533,0.3254,24.924,1.0,completed,0.86
+nbi_SD_000000033100118,0.5677,out_of_fold,likely,0.533,0.3254,4.128,0.251,started recently,1.68
+nbi_VA_000000000029354,0.7612,out_of_fold,likely,0.533,0.3254,16.241,0.303,quiet,0.688
+nbi_MO_2600,0.183,out_of_fold,quiet,0.533,0.3254,-5.155,0.0,quiet,1.063
+nbi_TX_200360050802484,0.8334,out_of_fold,likely,0.533,0.3254,15.168,1.0,completed,0.857
+nbi_WV_00000000010A020,0.4731,full_model,watch,0.533,0.3254,-0.434,0.401,quiet,1.108
+nbi_FL_110103,0.8643,out_of_fold,likely,0.533,0.3254,17.845,1.0,completed,1.11
+nbi_TX_121020059801501,0.6692,out_of_fold,likely,0.533,0.3254,9.357,0.389,quiet,1.003
+nbi_MS_18000200250316C,0.8027,out_of_fold,likely,0.533,0.3254,18.532,0.518,completed,0.686
+nbi_OK_311270000000000,0.912,out_of_fold,likely,0.533,0.3254,23.063,1.0,completed,0.934
+nbi_NH_006502010002400,0.3254,out_of_fold,watch,0.533,0.3254,-1.562,0.0,started recently,1.661
+nbi_MN_25033,0.6539,out_of_fold,likely,0.533,0.3254,9.399,0.21,quiet,0.95
+nbi_UT_1C1074,0.9052,out_of_fold,likely,0.533,0.3254,22.154,1.0,completed,0.861
+nbi_FL_870941,0.7032,out_of_fold,likely,0.533,0.3254,10.556,0.638,completed,0.754
+nbi_CA_533045,0.5019,out_of_fold,watch,0.533,0.3254,0.087,0.639,completed,0.732
+nbi_TX_121700072002400,0.9187,out_of_fold,likely,0.533,0.3254,23.795,1.0,completed,0.954
+nbi_AR_000000000007316,0.1323,out_of_fold,quiet,0.533,0.3254,-6.954,0.0,quiet,1.047
+nbi_SC_000000000010325,0.867,out_of_fold,likely,0.533,0.3254,17.977,1.0,completed,0.861
+nbi_TX_121700363501025,0.9026,out_of_fold,likely,0.533,0.3254,23.862,0.999,completed,0.959
+nbi_WI_B29014100000000,0.8386,out_of_fold,likely,0.533,0.3254,15.467,1.0,completed,0.961
+nbi_SC_000000000009402,0.1653,out_of_fold,quiet,0.533,0.3254,-5.611,0.0,quiet,1.088
+nbi_CA_530527L,0.4584,out_of_fold,watch,0.533,0.3254,-0.852,0.419,quiet,0.764
+nbi_TX_121020072003054,0.1731,out_of_fold,quiet,0.533,0.3254,-7.517,0.012,quiet,1.027
+nbi_CA_220021,0.4725,out_of_fold,watch,0.533,0.3254,0.333,0.199,quiet,0.733
+nbi_CA_532329G,0.3045,out_of_fold,quiet,0.533,0.3254,-4.83,0.44,quiet,0.766
+nbi_CO_K-18-FO,0.3863,out_of_fold,watch,0.533,0.3254,-1.662,0.058,quiet,0.693
+nbi_IL_084020500000000,0.1643,out_of_fold,quiet,0.533,0.3254,-5.489,0.0,quiet,0.935
+nbi_KY_056B00161N,0.4303,out_of_fold,watch,0.533,0.3254,-0.851,0.157,quiet,0.994
+nbi_TX_180430C02795019,0.3638,out_of_fold,watch,0.533,0.3254,-2.738,0.203,quiet,0.932
+nbi_OR_0451701WX00511,0.4432,out_of_fold,watch,0.533,0.3254,-1.33,0.459,quiet,0.701
+nbi_WY_FEM,0.6169,out_of_fold,likely,0.533,0.3254,6.594,0.33,quiet,0.936
+nbi_WA_002003640000000,0.3954,out_of_fold,watch,0.533,0.3254,1.032,0.0,quiet,0.787
+nbi_HI_003000H10202514,0.1687,out_of_fold,quiet,0.533,0.3254,-6.676,0.001,quiet,0.764
+nbi_LA_022604300100182,0.1782,out_of_fold,quiet,0.533,0.3254,-5.007,0.0,quiet,0.892
+nbi_WA_085762000000000,0.1055,out_of_fold,quiet,0.533,0.3254,-7.564,0.0,quiet,0.581
+nbi_VA_000000000000992,0.203,out_of_fold,quiet,0.533,0.3254,-4.428,0.0,quiet,0.814
+nbi_CA_570481S,0.189,out_of_fold,quiet,0.533,0.3254,-4.734,0.0,quiet,0.771
+nbi_MT_P00026001+02341,0.2179,out_of_fold,quiet,0.533,0.3254,-4.073,0.0,started recently,1.325
+nbi_VA_000000000022040,0.2653,out_of_fold,quiet,0.533,0.3254,-2.752,0.0,started recently,1.31
+nbi_FL_870470,0.6539,out_of_fold,likely,0.533,0.3254,6.537,0.812,started recently,1.759
+nbi_IL_101612600000000,0.3141,out_of_fold,quiet,0.533,0.3254,-2.861,0.002,quiet,0.973
+nbi_WI_B53013300000000,0.3755,out_of_fold,watch,0.533,0.3254,-1.531,0.008,quiet,0.957
+nbi_CA_530622L,0.6314,out_of_fold,likely,0.533,0.3254,7.22,0.362,quiet,0.743
+nbi_TX_071640003505021,0.2393,out_of_fold,quiet,0.533,0.3254,-4.82,0.003,quiet,1.117
+nbi_CA_532004G,0.5731,out_of_fold,likely,0.533,0.3254,2.764,0.735,completed,0.718
+nbi_VA_000000000020982,0.1853,out_of_fold,quiet,0.533,0.3254,-4.799,0.0,quiet,0.877
+nbi_WV_00000000020A410,0.3425,out_of_fold,watch,0.533,0.3254,-0.747,0.0,quiet,1.051
+nbi_MN_27047,0.3112,out_of_fold,quiet,0.533,0.3254,-1.57,0.0,quiet,0.836
+nbi_AL_016482,0.1356,out_of_fold,quiet,0.533,0.3254,-6.35,0.0,quiet,0.822
+nbi_OK_173590000000000,0.2898,out_of_fold,quiet,0.533,0.3254,-3.537,0.003,quiet,0.974
+nbi_TX_191830024701019,0.2599,out_of_fold,quiet,0.533,0.3254,-4.46,0.004,quiet,1.037
+nbi_HI_007005600500593,0.1285,out_of_fold,quiet,0.533,0.3254,-6.629,0.0,quiet,0.849
+nbi_SD_000000052824300,0.5578,out_of_fold,likely,0.533,0.3254,2.159,0.709,started recently,1.056
+nbi_VA_000000000013273,0.1533,out_of_fold,quiet,0.533,0.3254,-5.592,0.0,quiet,0.864
+nbi_NC_000000001270322,0.4692,out_of_fold,watch,0.533,0.3254,-0.731,0.518,completed,1.025
+nbi_CA_24C0107R,0.1461,out_of_fold,quiet,0.533,0.3254,-5.88,0.0,quiet,0.677
+nbi_IA_000000000029651,0.088,out_of_fold,quiet,0.533,0.3254,-8.137,0.0,quiet,1.163
+nbi_OK_236380000000000,0.3291,out_of_fold,watch,0.533,0.3254,-1.107,0.0,quiet,0.769
+nbi_MO_11997,0.218,out_of_fold,quiet,0.533,0.3254,-6.15,0.053,quiet,1.172
+nbi_TX_180710004805145,0.0991,out_of_fold,quiet,0.533,0.3254,-10.668,0.001,quiet,1.136
+nbi_TN_79SR0140005,0.2499,out_of_fold,quiet,0.533,0.3254,-3.094,0.0,quiet,1.006
+nbi_MD_200000BC4255020,0.3282,out_of_fold,watch,0.533,0.3254,-3.312,0.112,quiet,0.908
+nbi_IL_045001200000000,0.5602,out_of_fold,likely,0.533,0.3254,2.29,0.678,completed,0.0
+nbi_LA_614708470206501,0.1859,out_of_fold,quiet,0.533,0.3254,-4.756,0.0,quiet,0.774
+nbi_LA_035104240533606,0.3042,out_of_fold,quiet,0.533,0.3254,-1.689,0.0,quiet,1.017
+nbi_MS_11000590340886A,0.4622,out_of_fold,watch,0.533,0.3254,4.161,0.0,quiet,0.837
+nbi_LA_612404500712132,0.1003,out_of_fold,quiet,0.533,0.3254,-7.615,0.0,quiet,1.004
+nbi_CA_53C0289,0.1036,out_of_fold,quiet,0.533,0.3254,-7.531,0.0,quiet,0.744
+nbi_TX_152470036609055,0.0905,out_of_fold,quiet,0.533,0.3254,-7.971,0.0,quiet,0.929
+nbi_OH_4701496,0.3385,out_of_fold,watch,0.533,0.3254,-2.132,0.002,quiet,0.936
+nbi_FL_860476,0.2598,out_of_fold,quiet,0.533,0.3254,-2.961,0.0,quiet,0.936
+nbi_MD_100000070025010,0.27,out_of_fold,quiet,0.533,0.3254,-2.6,0.0,started recently,2.014
+nbi_TX_180570009403013,0.3055,out_of_fold,quiet,0.533,0.3254,-3.462,0.021,quiet,0.832
+nbi_AL_007374,0.2045,out_of_fold,quiet,0.533,0.3254,-7.535,0.203,quiet,1.052
+nbi_CO_E-17-OO,0.2058,out_of_fold,quiet,0.533,0.3254,-4.392,0.0,quiet,0.849
+nbi_VA_000000000010007,0.1768,out_of_fold,quiet,0.533,0.3254,-6.537,0.001,quiet,1.083
+nbi_SD_000000024329064,0.2259,out_of_fold,quiet,0.533,0.3254,-4.011,0.0,quiet,0.894
+nbi_FL_010064,0.3084,out_of_fold,quiet,0.533,0.3254,-3.848,0.093,started recently,1.2
+nbi_MS_SA6500000000053,0.204,out_of_fold,quiet,0.533,0.3254,-9.167,0.597,completed,0.754
+nbi_CA_532030R,0.8012,out_of_fold,likely,0.533,0.3254,19.807,0.349,quiet,0.716
+nbi_FL_860539,0.6885,out_of_fold,likely,0.533,0.3254,10.603,0.401,quiet,0.892
+nbi_NE_S03901830,0.6754,out_of_fold,likely,0.533,0.3254,12.675,0.024,quiet,0.869
+nbi_TX_022200036401076,0.3481,out_of_fold,watch,0.533,0.3254,-1.757,0.001,quiet,0.847
+nbi_AR_000000000004686,0.3692,out_of_fold,watch,0.533,0.3254,-0.064,0.0,quiet,1.065
+nbi_LA_040904550806112,0.3963,out_of_fold,watch,0.533,0.3254,-1.826,0.2,quiet,1.032
+nbi_LA_082201510200001,0.5813,out_of_fold,likely,0.533,0.3254,4.453,0.343,quiet,0.914
+nbi_KY_026B00082N,0.1288,out_of_fold,quiet,0.533,0.3254,-6.837,0.0,quiet,1.031
+nbi_MO_1872,0.5207,out_of_fold,watch,0.533,0.3254,7.185,0.0,quiet,1.099
+nbi_LA_034900080400001,0.1134,out_of_fold,quiet,0.533,0.3254,-7.426,0.0,quiet,1.012
+nbi_TX_021840031302029,0.2308,out_of_fold,quiet,0.533,0.3254,-3.802,0.0,quiet,0.715
+nbi_SC_000000000008004,0.2337,out_of_fold,quiet,0.533,0.3254,-3.679,0.0,quiet,1.016
+nbi_NE_S03037773R,0.6764,out_of_fold,likely,0.533,0.3254,7.904,0.788,active now,1.306
+nbi_OH_1813374,0.5984,out_of_fold,likely,0.533,0.3254,3.909,0.73,completed,0.95
+nbi_LA_625302610406561,0.415,out_of_fold,watch,0.533,0.3254,1.786,0.0,quiet,0.989
+nbi_TX_022200017206073,0.4889,out_of_fold,watch,0.533,0.3254,-1.903,1.0,completed,1.04
+nbi_TX_121020005009146,0.471,full_model,watch,0.533,0.3254,0.652,0.136,quiet,1.067
+nbi_TX_180430013503119,0.62,out_of_fold,likely,0.533,0.3254,8.361,0.098,quiet,0.918
+nbi_CA_53C1964,0.2937,out_of_fold,quiet,0.533,0.3254,-4.447,0.173,quiet,0.932
+nbi_CA_53C0931,0.5568,out_of_fold,likely,0.533,0.3254,3.073,0.405,quiet,1.037
+nbi_MS_310001402607300,0.198,out_of_fold,quiet,0.533,0.3254,-6.256,0.006,quiet,0.881
+nbi_AR_000000000006467,0.4999,out_of_fold,watch,0.533,0.3254,-1.714,1.0,completed,0.773
+nbi_AL_012494,0.0653,out_of_fold,quiet,0.533,0.3254,-10.205,0.0,quiet,0.875
+nbi_UT_4C848,0.4101,out_of_fold,watch,0.533,0.3254,-1.571,0.203,started recently,1.231
+nbi_TX_181300019704099,0.5085,out_of_fold,watch,0.533,0.3254,1.056,0.352,quiet,1.103
+nbi_MO_3729,0.4869,out_of_fold,watch,0.533,0.3254,0.552,0.284,started recently,1.536
+nbi_TX_121020017711165,0.4318,out_of_fold,watch,0.533,0.3254,-1.243,0.281,quiet,0.967
+nbi_TX_250970031102016,0.3153,out_of_fold,quiet,0.533,0.3254,-5.147,0.792,completed,0.878
+nbi_WA_0012992D0000000,0.4555,full_model,watch,0.533,0.3254,3.685,0.0,quiet,0.685
+nbi_NE_C007704325P,0.468,out_of_fold,watch,0.533,0.3254,0.022,0.232,quiet,1.189
+nbi_AR_0000000000A5985,0.481,out_of_fold,watch,0.533,0.3254,-0.957,0.79,completed,0.764
+nbi_MD_100000060002010,0.2978,out_of_fold,quiet,0.533,0.3254,-1.919,0.0,quiet,1.027
+nbi_MO_13133,0.6262,out_of_fold,likely,0.533,0.3254,4.826,0.83,completed,1.123
+nbi_AZ_02107,0.6354,out_of_fold,likely,0.533,0.3254,6.577,0.589,completed,0.877
+nbi_LA_023602830801291,0.4066,out_of_fold,watch,0.533,0.3254,-1.188,0.053,quiet,1.092
+nbi_AZ_07817,0.4081,out_of_fold,watch,0.533,0.3254,-0.87,0.017,started recently,1.335
+nbi_WA_0008226E0000000,0.6115,full_model,likely,0.533,0.3254,2.222,1.0,completed,0.667
+nbi_CA_22C0152,0.3611,out_of_fold,watch,0.533,0.3254,-1.834,0.008,quiet,0.682
+nbi_AL_011610,0.151,out_of_fold,quiet,0.533,0.3254,-5.792,0.0,quiet,0.842
+nbi_IA_000000000303610,0.1199,out_of_fold,quiet,0.533,0.3254,-6.793,0.0,quiet,1.075
+nbi_OR_0815614002346,0.282,out_of_fold,quiet,0.533,0.3254,-2.728,0.0,quiet,0.734
+nbi_NY_000000001073010,0.2736,out_of_fold,quiet,0.533,0.3254,-2.523,0.0,started recently,1.386
+nbi_PA_000000000040929,0.1916,out_of_fold,quiet,0.533,0.3254,-4.721,0.0,quiet,0.94
+nbi_NY_000000006041450,0.069,out_of_fold,quiet,0.533,0.3254,-9.838,0.0,quiet,1.08
+nbi_NY_000000002247300,0.5318,out_of_fold,watch,0.533,0.3254,1.464,0.539,started recently,1.098
+nbi_NY_000000002240027,0.4938,out_of_fold,watch,0.533,0.3254,0.189,0.452,quiet,0.926
+nbi_CT_00286,0.0706,out_of_fold,quiet,0.533,0.3254,-13.988,0.001,quiet,0.749
+nbi_NJ_3200004,0.1804,out_of_fold,quiet,0.533,0.3254,-4.968,0.0,started recently,1.599
+nbi_PA_000000000033932,0.6834,out_of_fold,likely,0.533,0.3254,7.122,0.994,active now,0.922
+nbi_PA_000000000009013,0.067,out_of_fold,quiet,0.533,0.3254,-10.019,0.0,quiet,0.938
+nbi_NJ_0226164,0.2363,out_of_fold,quiet,0.533,0.3254,-8.128,0.797,completed,0.919
+nbi_NY_000000005513219,0.0955,out_of_fold,quiet,0.533,0.3254,-10.843,0.001,started recently,1.21
+nbi_PA_000000000028933,0.1782,out_of_fold,quiet,0.533,0.3254,-5.064,0.0,quiet,0.795
+nbi_PA_000000000012217,0.0725,out_of_fold,quiet,0.533,0.3254,-9.651,0.0,quiet,1.107
+nbi_NJ_1321150,0.2563,out_of_fold,quiet,0.533,0.3254,-4.573,0.004,quiet,1.139
+nbi_NY_000000001095000,0.0442,out_of_fold,quiet,0.533,0.3254,-12.133,0.0,quiet,0.82
+nbi_NY_000000004050290,0.4439,out_of_fold,watch,0.533,0.3254,0.325,0.017,quiet,0.87
+nbi_NJ_4100001,0.0764,out_of_fold,quiet,0.533,0.3254,-9.242,0.0,quiet,0.86
+nbi_NY_000000004423081,0.1885,out_of_fold,quiet,0.533,0.3254,-4.811,0.0,quiet,0.814
+nbi_NY_000000004434120,0.1389,out_of_fold,quiet,0.533,0.3254,-6.407,0.0,quiet,0.887
+nbi_PA_000000000020944,0.072,out_of_fold,quiet,0.533,0.3254,-9.764,0.0,quiet,1.063
+nbi_PA_000000000002811,0.3772,out_of_fold,watch,0.533,0.3254,-1.434,0.005,quiet,1.052
+nbi_NY_000000005002419,0.0447,out_of_fold,quiet,0.533,0.3254,-12.143,0.0,quiet,0.835
+nbi_NJ_M09132A,0.151,out_of_fold,quiet,0.533,0.3254,-10.364,0.168,quiet,0.843
+nbi_NY_000000005501163,0.1058,out_of_fold,quiet,0.533,0.3254,-7.695,0.0,quiet,0.97
+nbi_NJ_E10620A,0.4222,out_of_fold,watch,0.533,0.3254,0.127,0.002,started recently,1.221
+nbi_PA_000000000014743,0.272,out_of_fold,quiet,0.533,0.3254,-4.618,0.041,started recently,1.419
+nbi_NJ_122B512,0.078,out_of_fold,quiet,0.533,0.3254,-9.3,0.0,quiet,0.99
+nbi_NY_000000005511570,0.1977,out_of_fold,quiet,0.533,0.3254,-7.719,0.201,quiet,0.932
+nbi_PA_000000000037108,0.186,out_of_fold,quiet,0.533,0.3254,-7.632,0.099,quiet,0.996
+nbi_NY_000000001039449,0.1121,out_of_fold,quiet,0.533,0.3254,-12.556,0.036,quiet,0.919
+nbi_NY_000000005523630,0.3225,out_of_fold,quiet,0.533,0.3254,-1.449,0.0,quiet,0.888
+nbi_NY_000000002267718,0.1601,out_of_fold,quiet,0.533,0.3254,-5.35,0.0,quiet,1.067
+nbi_NY_000000005512199,0.3573,out_of_fold,watch,0.533,0.3254,-0.249,0.0,quiet,0.974
+nbi_NY_000000001074112,0.1579,out_of_fold,quiet,0.533,0.3254,-7.189,0.001,quiet,0.749
+nbi_NY_000000002229430,0.2493,out_of_fold,quiet,0.533,0.3254,-6.539,0.397,quiet,1.061
+nbi_PA_000000000025763,0.0269,out_of_fold,quiet,0.533,0.3254,-14.179,0.0,quiet,0.953
+nbi_PA_000000000027775,0.0566,out_of_fold,quiet,0.533,0.3254,-10.577,0.0,quiet,0.831
+nbi_NY_000000001002440,0.2042,out_of_fold,quiet,0.533,0.3254,-6.612,0.031,quiet,0.842
+nbi_PA_000000000037031,0.0246,out_of_fold,quiet,0.533,0.3254,-15.033,0.0,quiet,1.028
+nbi_NY_000000003349250,0.1307,out_of_fold,quiet,0.533,0.3254,-6.6,0.0,quiet,0.994
+nbi_PA_000000000010978,0.0814,out_of_fold,quiet,0.533,0.3254,-8.811,0.0,quiet,0.944
+nbi_NY_000000001054922,0.0758,out_of_fold,quiet,0.533,0.3254,-9.638,0.0,quiet,0.878
+nbi_PA_000000000004842,0.238,out_of_fold,quiet,0.533,0.3254,-4.911,0.003,quiet,0.863
+nbi_NY_000000001070522,0.1347,out_of_fold,quiet,0.533,0.3254,-6.654,0.0,quiet,0.983
+nbi_PA_000000000027214,0.1052,out_of_fold,quiet,0.533,0.3254,-7.955,0.0,quiet,0.951
+nbi_NJ_M07389A,0.1244,out_of_fold,quiet,0.533,0.3254,-7.263,0.0,quiet,0.893
+nbi_PA_000000000040565,0.3246,out_of_fold,quiet,0.533,0.3254,-3.387,0.115,quiet,1.08
+nbi_PA_000000000032803,0.3055,out_of_fold,quiet,0.533,0.3254,-4.138,0.174,quiet,0.784
+nbi_NJ_N00353D,0.3144,out_of_fold,quiet,0.533,0.3254,-3.384,0.034,quiet,1.005
+nbi_NY_000000001073962,0.0726,out_of_fold,quiet,0.533,0.3254,-10.213,0.0,quiet,1.028
+nbi_NY_000000002232060,0.4785,out_of_fold,watch,0.533,0.3254,-0.965,0.765,active now,1.21
+nbi_CT_00665,0.047,out_of_fold,quiet,0.533,0.3254,-12.888,0.0,quiet,0.773
+nbi_NJ_M099100,0.6598,out_of_fold,likely,0.533,0.3254,8.104,0.528,started recently,1.446
+nbi_PA_000000000039183,0.579,out_of_fold,likely,0.533,0.3254,3.209,0.707,active now,1.121
+nbi_PA_000000000035935,0.3209,out_of_fold,quiet,0.533,0.3254,-3.187,0.026,quiet,0.957
+nbi_NY_000000001062101,0.0879,out_of_fold,quiet,0.533,0.3254,-9.063,0.0,quiet,0.88
+nbi_NY_000000001092920,0.2614,out_of_fold,quiet,0.533,0.3254,-3.174,0.0,quiet,0.98
+nbi_NY_000000002231359,0.1363,out_of_fold,quiet,0.533,0.3254,-9.764,0.016,started recently,1.229
+nbi_NJ_0500009,0.4353,out_of_fold,watch,0.533,0.3254,-1.033,0.219,quiet,0.841
+nbi_NJ_4500011,0.5621,full_model,likely,0.533,0.3254,2.79,0.57,active now,1.408
+nbi_CT_03368,0.1625,out_of_fold,quiet,0.533,0.3254,-5.732,0.0,quiet,0.739
+nbi_NY_000000002245250,0.3429,out_of_fold,watch,0.533,0.3254,-3.947,0.438,quiet,0.981
+nbi_NJ_3300140,0.1108,out_of_fold,quiet,0.533,0.3254,-7.756,0.0,quiet,1.031
+nbi_NY_000000001033442,0.2179,out_of_fold,quiet,0.533,0.3254,-4.386,0.0,quiet,0.822
+nbi_PA_000000000027445,0.2431,out_of_fold,quiet,0.533,0.3254,-3.626,0.0,quiet,0.864
+nbi_NY_000000001070622,0.1304,out_of_fold,quiet,0.533,0.3254,-7.054,0.0,quiet,0.909
+nbi_PA_000000000036798,0.2673,out_of_fold,quiet,0.533,0.3254,-3.968,0.001,quiet,0.882
+nbi_NJ_3300120,0.3437,out_of_fold,watch,0.533,0.3254,-2.484,0.018,quiet,1.104
+nbi_CT_00064,0.3186,out_of_fold,quiet,0.533,0.3254,-3.226,0.026,quiet,0.76
+nbi_NY_000000002262070,0.2439,out_of_fold,quiet,0.533,0.3254,-5.121,0.027,quiet,0.944
+nbi_NY_000000002268497,0.2334,out_of_fold,quiet,0.533,0.3254,-5.34,0.023,quiet,1.007
+nbi_NJ_1817180,0.0607,out_of_fold,quiet,0.533,0.3254,-11.76,0.0,quiet,0.924
+nbi_NY_000000001061302,0.064,out_of_fold,quiet,0.533,0.3254,-11.219,0.0,quiet,0.853
+nbi_PA_000000000036288,0.1597,out_of_fold,quiet,0.533,0.3254,-5.96,0.0,quiet,0.921
+nbi_NY_000000001013182,0.3759,out_of_fold,watch,0.533,0.3254,-0.189,0.0,quiet,0.846
+nbi_PA_000000000014938,0.2006,out_of_fold,quiet,0.533,0.3254,-4.781,0.0,quiet,0.937
+nbi_NY_000000001061342,0.3006,full_model,quiet,0.533,0.3254,-2.118,0.0,quiet,0.82
+nbi_NJ_0225165,0.0889,out_of_fold,quiet,0.533,0.3254,-9.078,0.0,quiet,0.914
+nbi_PA_000000000029810,0.2676,out_of_fold,quiet,0.533,0.3254,-3.087,0.0,started recently,1.307
+nbi_PA_000000000002398,0.1148,out_of_fold,quiet,0.533,0.3254,-9.336,0.001,quiet,0.906
+nbi_CT_03513,0.2202,out_of_fold,quiet,0.533,0.3254,-7.536,0.37,quiet,0.712
+nbi_NJ_2053162,0.0914,out_of_fold,quiet,0.533,0.3254,-9.042,0.0,started recently,1.225
+nbi_PA_000000000002937,0.172,out_of_fold,quiet,0.533,0.3254,-7.0,0.002,quiet,1.007
+nbi_PA_000000000008972,0.6537,out_of_fold,likely,0.533,0.3254,7.644,0.556,started recently,1.47
+nbi_PA_000000000018672,0.0487,out_of_fold,quiet,0.533,0.3254,-13.406,0.0,quiet,0.856
+nbi_NJ_361491A,0.1159,out_of_fold,quiet,0.533,0.3254,-7.687,0.0,quiet,1.053
+nbi_CT_03317,0.2061,out_of_fold,quiet,0.533,0.3254,-4.716,0.0,quiet,0.709
+nbi_NY_000000001019730,0.3173,out_of_fold,quiet,0.533,0.3254,-1.785,0.0,quiet,1.043
+nbi_NJ_0500016,0.3073,out_of_fold,quiet,0.533,0.3254,-1.906,0.0,quiet,0.785
+nbi_NY_000000006041460,0.3035,out_of_fold,quiet,0.533,0.3254,-5.135,0.621,completed,1.074
+nbi_PA_000000000019158,0.0849,out_of_fold,quiet,0.533,0.3254,-9.13,0.0,quiet,0.854
+nbi_PA_000000000027241,0.0769,out_of_fold,quiet,0.533,0.3254,-9.853,0.0,quiet,0.91
+nbi_CT_06584,0.1986,out_of_fold,quiet,0.533,0.3254,-4.667,0.0,quiet,0.806
+nbi_NY_000000002270030,0.5892,out_of_fold,likely,0.533,0.3254,3.263,0.799,completed,0.945
+nbi_NY_000000004023370,0.3308,out_of_fold,watch,0.533,0.3254,-2.706,0.01,started recently,1.296
+nbi_NY_000000002268361,0.165,out_of_fold,quiet,0.533,0.3254,-5.468,0.0,started recently,1.294
+nbi_NY_000000001058811,0.2731,out_of_fold,quiet,0.533,0.3254,-4.518,0.033,quiet,0.994
+nbi_PA_000000000041904,0.0311,out_of_fold,quiet,0.533,0.3254,-15.205,0.0,quiet,0.868
+nbi_NJ_1300N16,0.103,out_of_fold,quiet,0.533,0.3254,-7.837,0.0,started recently,1.203
+nbi_PA_000000000024641,0.2346,out_of_fold,quiet,0.533,0.3254,-3.708,0.0,quiet,0.912
+nbi_NY_000000001093280,0.2007,out_of_fold,quiet,0.533,0.3254,-6.44,0.013,quiet,0.953
+nbi_NY_000000001063161,0.2153,out_of_fold,quiet,0.533,0.3254,-4.28,0.0,quiet,0.971
+nbi_NY_000000006600179,0.4584,out_of_fold,watch,0.533,0.3254,-0.023,0.187,quiet,1.078
+nbi_NJ_0232158,0.1108,out_of_fold,quiet,0.533,0.3254,-7.604,0.0,quiet,0.926
+nbi_NY_000000001049670,0.1814,out_of_fold,quiet,0.533,0.3254,-5.091,0.0,quiet,0.83
+nbi_PA_000000000038590,0.2654,out_of_fold,quiet,0.533,0.3254,-2.991,0.0,quiet,0.963
+nbi_PA_000000000002094,0.0537,out_of_fold,quiet,0.533,0.3254,-11.534,0.0,quiet,0.88
+nbi_PA_000000000006149,0.2867,out_of_fold,quiet,0.533,0.3254,-4.952,0.296,quiet,0.938
+nbi_NY_DAPUSMWPT000036,0.4326,out_of_fold,watch,0.533,0.3254,-1.52,0.417,quiet,1.184
+nbi_NJ_0418156,0.0301,out_of_fold,quiet,0.533,0.3254,-18.667,0.0,quiet,0.951
+nbi_NY_000000002240200,0.3036,out_of_fold,quiet,0.533,0.3254,-4.077,0.125,quiet,0.987
+nbi_NJ_M083420,0.0968,out_of_fold,quiet,0.533,0.3254,-8.179,0.0,quiet,0.926
+nbi_NY_000000002215810,0.0524,out_of_fold,quiet,0.533,0.3254,-11.868,0.0,quiet,0.894
+nbi_PA_000000000006854,0.4769,out_of_fold,watch,0.533,0.3254,1.115,0.067,quiet,0.906
+nbi_CT_03432,0.05,out_of_fold,quiet,0.533,0.3254,-12.036,0.0,quiet,0.734
+nbi_CT_03426,0.4353,out_of_fold,watch,0.533,0.3254,2.493,0.0,quiet,0.879
+nbi_PA_000000000034057,0.2383,out_of_fold,quiet,0.533,0.3254,-4.648,0.001,quiet,0.937
+nbi_PA_000000000040253,0.0317,out_of_fold,quiet,0.533,0.3254,-17.5,0.0,quiet,0.926
+nbi_PA_000000000007943,0.38,out_of_fold,watch,0.533,0.3254,-0.967,0.001,quiet,0.998
+nbi_CT_00115A,0.3699,out_of_fold,watch,0.533,0.3254,-1.469,0.002,quiet,0.756
+nbi_PA_000000000038555,0.3519,out_of_fold,watch,0.533,0.3254,-1.934,0.003,quiet,1.02
+nbi_CT_02368C,0.0422,out_of_fold,quiet,0.533,0.3254,-13.414,0.0,quiet,0.656
+nbi_NJ_1136177,0.0618,out_of_fold,quiet,0.533,0.3254,-11.004,0.0,quiet,0.867
+nbi_NY_000000001077069,0.4076,out_of_fold,watch,0.533,0.3254,-1.507,0.187,started recently,1.231
+nbi_NY_000000001091310,0.3762,out_of_fold,watch,0.533,0.3254,0.057,0.0,quiet,0.918
+nbi_PA_000000000014371,0.4268,out_of_fold,watch,0.533,0.3254,0.592,0.001,quiet,1.037
+nbi_PA_000000000039469,0.1356,out_of_fold,quiet,0.533,0.3254,-6.721,0.0,quiet,0.889
+nbi_CT_06226,0.0393,out_of_fold,quiet,0.533,0.3254,-13.965,0.0,quiet,0.788
+nbi_NY_000000001053882,0.2439,out_of_fold,quiet,0.533,0.3254,-3.518,0.0,quiet,1.087
+nbi_PA_000000000028758,0.1941,out_of_fold,quiet,0.533,0.3254,-7.011,0.037,quiet,0.959
+nbi_CT_03492,0.2818,out_of_fold,quiet,0.533,0.3254,-4.657,0.145,quiet,0.744
+nbi_PA_000000000004610,0.085,out_of_fold,quiet,0.533,0.3254,-9.067,0.0,quiet,0.946
+nbi_NJ_3000001,0.5594,out_of_fold,likely,0.533,0.3254,1.706,0.819,completed,0.787
+nbi_PA_000000000002831,0.3667,out_of_fold,watch,0.533,0.3254,-1.266,0.001,quiet,0.968
+nbi_NY_000000001072520,0.234,out_of_fold,quiet,0.533,0.3254,-4.93,0.002,quiet,0.758
+nbi_CT_01431,0.4808,out_of_fold,watch,0.533,0.3254,0.759,0.194,quiet,0.758
+nbi_NY_000000003305510,0.3808,out_of_fold,watch,0.533,0.3254,0.132,0.0,quiet,0.663
+nbi_PA_000000000003895,0.1519,out_of_fold,quiet,0.533,0.3254,-6.114,0.0,quiet,1.015
+nbi_PA_000000000007646,0.2298,out_of_fold,quiet,0.533,0.3254,-4.047,0.0,quiet,0.978
+nbi_NJ_M07946I,0.0406,out_of_fold,quiet,0.533,0.3254,-13.847,0.0,quiet,0.935
+nbi_PA_000000000034010,0.0537,out_of_fold,quiet,0.533,0.3254,-11.91,0.0,quiet,0.885
+nbi_PA_000000000002027,0.2827,out_of_fold,quiet,0.533,0.3254,-4.418,0.062,quiet,0.942
+nbi_NY_000000002247640,0.337,out_of_fold,watch,0.533,0.3254,-3.056,0.093,quiet,1.117
+nbi_NY_00000000109254A,0.0357,out_of_fold,quiet,0.533,0.3254,-14.621,0.0,quiet,0.747
+nbi_PA_000000000038651,0.3419,out_of_fold,watch,0.533,0.3254,-0.699,0.0,quiet,1.138
+nbi_PA_000000000036017,0.2134,out_of_fold,quiet,0.533,0.3254,-4.086,0.0,quiet,0.939
+nbi_PA_000000000017042,0.4537,out_of_fold,watch,0.533,0.3254,0.474,0.037,started recently,1.266
+nbi_PA_000000000029048,0.1043,full_model,quiet,0.533,0.3254,-7.448,0.0,quiet,0.9
+nbi_CT_06026,0.4333,out_of_fold,watch,0.533,0.3254,3.397,0.0,quiet,0.869
+nbi_NJ_0716158,0.6908,out_of_fold,likely,0.533,0.3254,11.737,0.227,quiet,0.999
+nbi_FL_150289,0.495,out_of_fold,watch,0.533,0.3254,2.514,0.015,quiet,0.947
+nbi_NC_000000000510371,0.7481,out_of_fold,likely,0.533,0.3254,12.453,0.801,completed,0.909
+nbi_NC_000000000811139,0.7205,out_of_fold,likely,0.533,0.3254,10.955,0.778,completed,0.793
+nbi_NE_S48000310R,0.6657,out_of_fold,likely,0.533,0.3254,7.476,0.791,active now,1.255
+nbi_TX_022200001416578,0.6437,full_model,likely,0.533,0.3254,4.509,0.998,completed,0.855
+nbi_VA_000000000030154,0.5448,out_of_fold,likely,0.533,0.3254,3.302,0.214,quiet,0.718
+nbi_WA_0019157A0000000,0.5058,out_of_fold,watch,0.533,0.3254,0.062,0.696,completed,0.748
+nbi_OK_300160000000000,0.8169,out_of_fold,likely,0.533,0.3254,23.335,0.2,quiet,0.704
+nbi_TX_180570019602520,0.4499,out_of_fold,watch,0.533,0.3254,0.84,0.006,quiet,1.086
+nbi_FL_150266,0.6795,out_of_fold,likely,0.533,0.3254,8.456,0.711,completed,1.129
+nbi_FL_130102,0.3981,out_of_fold,watch,0.533,0.3254,-1.579,0.132,quiet,0.931
+nbi_AZ_20116,0.5262,out_of_fold,watch,0.533,0.3254,8.729,0.0,quiet,1.092
+nbi_VA_000000000031017,0.7535,out_of_fold,likely,0.533,0.3254,9.908,1.0,completed,0.8
+nbi_OK_313020000000000,0.599,out_of_fold,likely,0.533,0.3254,6.217,0.234,quiet,1.103
+nbi_TX_022200036401704,0.4448,out_of_fold,watch,0.533,0.3254,0.192,0.024,started recently,1.206
+nbi_AL_020105,0.9463,out_of_fold,likely,0.533,0.3254,30.65,1.0,completed,0.849
+nbi_AL_020249,0.1813,out_of_fold,quiet,0.533,0.3254,-7.236,0.015,quiet,0.789
+nbi_IL_047317500000000,0.8976,out_of_fold,likely,0.533,0.3254,21.792,1.0,completed,0.0
+nbi_TX_141060001609442,0.319,out_of_fold,quiet,0.533,0.3254,-3.406,0.082,quiet,0.885
+nbi_TX_180570B08946004,0.8765,out_of_fold,likely,0.533,0.3254,19.671,1.0,completed,0.906
+nbi_OK_325320000000000,0.5941,out_of_fold,likely,0.533,0.3254,5.682,0.282,started recently,1.81
+nbi_TX_142460D01701002,0.9359,out_of_fold,likely,0.533,0.3254,27.817,1.0,completed,0.982
+nbi_TX_180430013511246,0.8043,out_of_fold,likely,0.533,0.3254,15.738,0.918,completed,0.932
+nbi_TX_120800008909228,0.9326,out_of_fold,likely,0.533,0.3254,32.615,0.998,completed,0.773
+nbi_GA_000000012100100,0.5892,out_of_fold,likely,0.533,0.3254,5.49,0.249,started recently,1.378
+nbi_TX_121700140004020,0.9318,out_of_fold,likely,0.533,0.3254,28.293,1.0,completed,0.905
+nbi_IN_035300,0.8223,full_model,likely,0.533,0.3254,14.555,1.0,completed,1.059
+nbi_MA_S2406110KDOTNBI,0.6281,out_of_fold,likely,0.533,0.3254,7.828,0.212,quiet,0.701
+nbi_TX_022200001310332,0.4844,out_of_fold,watch,0.533,0.3254,0.52,0.271,quiet,0.784
+nbi_NC_000000000811239,0.8274,out_of_fold,likely,0.533,0.3254,17.892,0.918,completed,0.637
+nbi_TX_142270AA1742501,0.9331,out_of_fold,likely,0.533,0.3254,27.235,1.0,completed,0.843
+nbi_OK_305350000000000,0.9022,out_of_fold,likely,0.533,0.3254,22.164,1.0,completed,0.793
+nbi_FL_134130,0.8919,out_of_fold,likely,0.533,0.3254,23.625,0.997,completed,1.0
+nbi_OK_309190000000000,0.8327,out_of_fold,likely,0.533,0.3254,15.355,1.0,completed,0.821
+nbi_TX_212140110304027,0.5281,out_of_fold,watch,0.533,0.3254,2.26,0.285,quiet,0.804
+nbi_TX_081770000602348,0.7304,out_of_fold,likely,0.533,0.3254,13.037,0.44,quiet,0.843
+nbi_KS_999963501051521,0.2986,out_of_fold,quiet,0.533,0.3254,-1.483,0.0,quiet,1.023
+nbi_SC_000000000010326,0.7512,out_of_fold,likely,0.533,0.3254,9.81,1.0,completed,0.871
+nbi_WY_1570076P0000000,0.3814,out_of_fold,watch,0.533,0.3254,-2.547,0.335,quiet,0.858
+nbi_MO_31423,0.7461,full_model,likely,0.533,0.3254,9.444,1.0,completed,1.043
+nbi_FL_755967,0.9222,out_of_fold,likely,0.533,0.3254,24.821,1.0,completed,0.384
+nbi_WV_00000000040A189,0.7879,out_of_fold,likely,0.533,0.3254,12.178,1.0,completed,0.764
+nbi_LA_023600000020550,0.7138,out_of_fold,likely,0.533,0.3254,9.113,0.984,completed,1.064
+nbi_DC_1450,0.7656,out_of_fold,likely,0.533,0.3254,13.196,0.847,completed,0.702
+nbi_TX_120200059802471,0.7501,out_of_fold,likely,0.533,0.3254,13.181,0.679,completed,1.153
+nbi_AZ_11665,0.8689,out_of_fold,likely,0.533,0.3254,18.598,1.0,active now,1.156
+nbi_TX_142270120006134,0.6105,out_of_fold,likely,0.533,0.3254,5.138,0.586,completed,0.829
+nbi_TX_022200001416629,0.6043,out_of_fold,likely,0.533,0.3254,2.548,0.999,completed,0.734
+nbi_CA_51C0381,0.6043,out_of_fold,likely,0.533,0.3254,6.729,0.2,quiet,0.895
+nbi_GA_000000011750610,0.786,out_of_fold,likely,0.533,0.3254,12.064,1.0,completed,0.705
+nbi_KS_999913500870121,0.2922,full_model,quiet,0.533,0.3254,-1.606,0.0,quiet,1.029
+nbi_GA_000000006753690,0.9016,out_of_fold,likely,0.533,0.3254,21.987,1.0,completed,1.113
+nbi_AZ_20206,0.4803,out_of_fold,watch,0.533,0.3254,-0.229,0.438,quiet,0.787
+nbi_TX_181750016211392,0.7496,out_of_fold,likely,0.533,0.3254,14.867,0.353,quiet,0.993
+nbi_VA_000000000030097,0.5647,out_of_fold,likely,0.533,0.3254,2.173,0.797,completed,0.8
+nbi_MA_Q010015WJDOTNBI,0.8012,out_of_fold,likely,0.533,0.3254,13.976,0.999,completed,0.862
+nbi_CA_12C0434,0.6865,out_of_fold,likely,0.533,0.3254,7.186,0.997,active now,2.904
+nbi_TN_63SR0130007,0.7729,out_of_fold,likely,0.533,0.3254,10.422,1.0,completed,1.01
+nbi_KS_999905400880061,0.8225,full_model,likely,0.533,0.3254,13.331,1.0,completed,0.667
+nbi_TX_200360351009272,0.9493,out_of_fold,likely,0.533,0.3254,23.743,1.0,completed,1.159
+nbi_OK_321860000000000,0.951,out_of_fold,likely,0.533,0.3254,27.748,1.0,completed,0.665
+nbi_TX_130760026514150,0.9795,out_of_fold,likely,0.533,0.3254,31.86,1.0,completed,0.713
+nbi_FL_150241,0.7311,out_of_fold,likely,0.533,0.3254,9.375,0.999,completed,0.897
+nbi_TX_240720016701256,0.6514,out_of_fold,likely,0.533,0.3254,6.157,0.909,completed,1.125
+nbi_TX_142270044006075,0.5357,full_model,likely,0.533,0.3254,-1.476,1.0,completed,0.852
+nbi_TX_121020027116757,0.867,out_of_fold,likely,0.533,0.3254,15.669,1.0,completed,0.714
+nbi_OK_320350000000000,0.7859,out_of_fold,likely,0.533,0.3254,13.151,0.998,completed,0.892
+nbi_TX_201460351009525,0.9605,out_of_fold,likely,0.533,0.3254,26.686,1.0,completed,0.624
+nbi_TX_120800002708575,0.9412,out_of_fold,likely,0.533,0.3254,23.496,1.0,completed,1.08
+nbi_TX_240720212107347,0.6689,out_of_fold,likely,0.533,0.3254,11.034,0.164,quiet,1.057
+nbi_CA_160058L,0.8739,out_of_fold,likely,0.533,0.3254,21.547,0.995,completed,0.553
+nbi_LA_032804500511171,0.6298,full_model,likely,0.533,0.3254,4.187,0.985,completed,1.059
+nbi_MN_27W38,0.7477,out_of_fold,likely,0.533,0.3254,7.789,1.0,active now,0.715
+nbi_MO_2978,0.4986,out_of_fold,watch,0.533,0.3254,0.872,0.303,quiet,0.809
+nbi_GA_000000002150830,0.8836,out_of_fold,likely,0.533,0.3254,17.197,1.0,completed,1.066
+nbi_ID_000000000010375,0.3993,out_of_fold,watch,0.533,0.3254,-0.638,0.001,started recently,1.326
+nbi_IL_003006200000000,0.85,out_of_fold,likely,0.533,0.3254,20.298,0.883,completed,0.949
+nbi_TX_022200ZP2105001,0.8831,out_of_fold,likely,0.533,0.3254,21.51,0.999,completed,0.783
+nbi_NC_000000000310033,0.8539,out_of_fold,likely,0.533,0.3254,14.647,1.0,completed,0.757
+nbi_SC_000000000010147,0.8359,out_of_fold,likely,0.533,0.3254,13.289,1.0,completed,1.127
+nbi_TX_130450044603041,0.9558,out_of_fold,likely,0.533,0.3254,25.12,1.0,completed,0.825
+nbi_MN_39016,0.7592,out_of_fold,likely,0.533,0.3254,20.393,0.008,quiet,0.825
+nbi_FL_750837,0.5241,out_of_fold,watch,0.533,0.3254,2.786,0.17,quiet,0.7
+nbi_IL_016246800000000,0.872,full_model,likely,0.533,0.3254,16.129,1.0,completed,0.0
+nbi_TX_171450033501118,0.7846,out_of_fold,likely,0.533,0.3254,14.42,0.883,completed,0.919
+nbi_TX_022200036401712,0.5233,out_of_fold,watch,0.533,0.3254,1.014,0.582,completed,0.738
+nbi_TX_150460021601225,0.8563,out_of_fold,likely,0.533,0.3254,19.575,0.997,completed,1.052
+nbi_CA_55C0733,0.9318,out_of_fold,likely,0.533,0.3254,22.053,1.0,completed,0.654
+nbi_TX_121020325603504,0.9035,out_of_fold,likely,0.533,0.3254,19.277,1.0,completed,0.822
+nbi_KS_999913500878541,0.8872,out_of_fold,likely,0.533,0.3254,23.79,0.979,completed,0.865
+nbi_NE_S03042383L,0.2666,out_of_fold,quiet,0.533,0.3254,-5.514,0.303,started recently,2.118
+nbi_RI_000000000006005,0.5607,out_of_fold,likely,0.533,0.3254,3.719,0.284,quiet,1.045
+nbi_WA_0005827A0000000,0.6597,out_of_fold,likely,0.533,0.3254,10.332,0.173,quiet,0.646
+nbi_IL_045309700000000,0.1379,full_model,quiet,0.533,0.3254,-5.615,0.0,quiet,0.0
+nbi_MS_310004205607050,0.9888,out_of_fold,likely,0.533,0.3254,37.018,1.0,completed,0.835
+nbi_SC_000000000010362,0.921,out_of_fold,likely,0.533,0.3254,20.641,1.0,completed,0.822
+nbi_NV_H3057,0.5817,out_of_fold,likely,0.533,0.3254,4.089,0.42,quiet,0.989
+nbi_TX_141060354502208,0.9115,out_of_fold,likely,0.533,0.3254,20.08,1.0,completed,0.762
+nbi_TX_181750016211386,0.9916,out_of_fold,likely,0.533,0.3254,42.172,1.0,completed,1.007
+nbi_CA_57C0887L,0.6517,out_of_fold,likely,0.533,0.3254,7.479,0.588,completed,0.72
+nbi_GA_5420001P0000000,0.4785,out_of_fold,watch,0.533,0.3254,2.326,0.002,quiet,0.661
+nbi_GA_000000002151040,0.8089,out_of_fold,likely,0.533,0.3254,15.882,0.965,active now,1.347
+nbi_RI_000000000005785,0.5512,out_of_fold,likely,0.533,0.3254,10.176,0.0,quiet,0.9
+nbi_TX_201240093201145,0.6935,out_of_fold,likely,0.533,0.3254,4.732,1.0,completed,0.719
+nbi_IN_037710,0.6366,out_of_fold,likely,0.533,0.3254,4.94,0.952,completed,0.814
+nbi_TX_121700A01114317,0.7143,out_of_fold,likely,0.533,0.3254,11.066,0.652,completed,0.994
+nbi_IL_082037400000000,0.6164,out_of_fold,likely,0.533,0.3254,6.148,0.449,quiet,0.875
+nbi_OR_2262704501643,0.5223,out_of_fold,watch,0.533,0.3254,2.061,0.27,quiet,0.585
+nbi_GA_000000024551020,0.8216,out_of_fold,likely,0.533,0.3254,12.534,1.0,completed,0.769
+nbi_NC_000000001191337,0.8069,out_of_fold,likely,0.533,0.3254,11.779,1.0,completed,0.684
+nbi_CA_571253F,0.7666,out_of_fold,likely,0.533,0.3254,17.446,0.209,quiet,0.484
+nbi_TX_240720255203334,0.6399,out_of_fold,likely,0.533,0.3254,7.406,0.431,quiet,0.948
+nbi_AR_0000000000A6021,0.5674,out_of_fold,likely,0.533,0.3254,6.349,0.017,started recently,1.384
+nbi_TX_180430054903236,0.6004,out_of_fold,likely,0.533,0.3254,6.335,0.232,quiet,0.81
+nbi_CA_08C0374,0.5984,out_of_fold,likely,0.533,0.3254,7.324,0.062,quiet,0.693
+nbi_GA_000000005151130,0.7797,out_of_fold,likely,0.533,0.3254,15.227,0.709,active now,1.462
+nbi_ND_0002358090,0.1022,out_of_fold,quiet,0.533,0.3254,-7.07,0.0,started recently,1.251
+nbi_OK_319050000000000,0.731,out_of_fold,likely,0.533,0.3254,11.527,0.792,completed,1.174
+nbi_AZ_10396,0.8147,out_of_fold,likely,0.533,0.3254,19.493,0.595,completed,1.086
+nbi_MA_C090073A6DOTNBI,0.1412,full_model,quiet,0.533,0.3254,-9.584,0.023,quiet,0.831
+nbi_TX_162050010104116,0.7055,out_of_fold,likely,0.533,0.3254,5.689,1.0,active now,0.938
+nbi_TX_142270120006131,0.9823,out_of_fold,likely,0.533,0.3254,35.057,1.0,completed,0.764
+nbi_TX_170940033801213,0.8977,out_of_fold,likely,0.533,0.3254,18.872,1.0,completed,1.038
+nbi_WV_00000000035A149,0.5017,out_of_fold,watch,0.533,0.3254,2.816,0.016,quiet,0.79
+nbi_IN_080840,0.9614,out_of_fold,likely,0.533,0.3254,27.642,1.0,completed,0.747
+nbi_NC_000000001030101,0.933,out_of_fold,likely,0.533,0.3254,22.661,1.0,completed,0.716
+nbi_TX_121020072003405,0.8837,out_of_fold,likely,0.533,0.3254,25.074,0.823,completed,0.714
+nbi_MO_1031,0.835,out_of_fold,likely,0.533,0.3254,13.468,1.0,completed,0.997
+nbi_WV_00000000006A320,0.7846,out_of_fold,likely,0.533,0.3254,10.196,1.0,active now,1.446
+nbi_OK_324610000000000,0.9689,out_of_fold,likely,0.533,0.3254,28.735,1.0,completed,0.956
+nbi_CA_290013L,0.2693,out_of_fold,quiet,0.533,0.3254,-2.189,0.0,quiet,0.723
+nbi_NC_000000000170226,0.7546,out_of_fold,likely,0.533,0.3254,8.242,1.0,active now,1.247
+nbi_OK_229540000000000,0.3133,full_model,quiet,0.533,0.3254,-1.23,0.0,quiet,1.045
+nbi_IN_014250,0.1375,out_of_fold,quiet,0.533,0.3254,-5.715,0.0,quiet,0.978
+nbi_TX_041910263501094,0.7852,out_of_fold,likely,0.533,0.3254,13.313,0.996,active now,1.444
+nbi_TX_081150006815187,0.9225,out_of_fold,likely,0.533,0.3254,21.181,1.0,completed,0.555
+nbi_TX_142460E00741001,0.8193,out_of_fold,likely,0.533,0.3254,17.46,0.837,completed,0.924
+nbi_TX_121700315801009,0.7713,out_of_fold,likely,0.533,0.3254,9.343,1.0,completed,0.982
+nbi_TX_140110026504135,0.8133,out_of_fold,likely,0.533,0.3254,16.16,0.977,completed,0.731
+nbi_NE_S01215983,0.6614,out_of_fold,likely,0.533,0.3254,6.432,0.975,completed,0.835
+nbi_OK_330350000000000,0.4341,out_of_fold,watch,0.533,0.3254,0.569,0.002,quiet,0.917
+nbi_NC_000000001630042,0.1483,out_of_fold,quiet,0.533,0.3254,-5.235,0.0,quiet,0.972
+nbi_VA_000000000029667,0.8251,out_of_fold,likely,0.533,0.3254,12.851,1.0,completed,0.879
+nbi_OK_161960000000000,0.647,full_model,likely,0.533,0.3254,9.771,0.139,quiet,0.846
+nbi_TX_121700072002401,0.8153,out_of_fold,likely,0.533,0.3254,17.342,0.808,completed,0.759
+nbi_TX_141500310101003,0.7889,out_of_fold,likely,0.533,0.3254,10.575,1.0,completed,0.852
+nbi_IA_000000000034201,0.5427,out_of_fold,likely,0.533,0.3254,4.253,0.04,quiet,1.022
+nbi_CA_551129E,0.4932,out_of_fold,watch,0.533,0.3254,0.567,0.345,quiet,0.719
+nbi_NH_016101510006500,0.3751,out_of_fold,watch,0.533,0.3254,1.005,0.0,quiet,1.15
+nbi_WV_00000000002A157,0.6957,out_of_fold,likely,0.533,0.3254,4.899,1.0,completed,0.845
+nbi_NC_000000001030092,0.967,out_of_fold,likely,0.533,0.3254,28.124,1.0,completed,0.765
+nbi_GA_000000013951180,0.6252,out_of_fold,likely,0.533,0.3254,1.318,1.0,completed,1.115
+nbi_IN_032430,0.6742,full_model,likely,0.533,0.3254,6.498,0.998,active now,1.235
+nbi_VA_000000000031380,0.3483,out_of_fold,watch,0.533,0.3254,-3.271,0.253,started recently,1.966
+nbi_TX_121700351007317,0.9915,out_of_fold,likely,0.533,0.3254,42.125,1.0,completed,0.698
+nbi_TX_041880016810169,0.2339,out_of_fold,quiet,0.533,0.3254,-5.743,0.104,quiet,0.6
+nbi_TX_201460351009285,0.9947,out_of_fold,likely,0.533,0.3254,59.245,1.0,completed,0.736
+nbi_IL_050025600000000,0.8601,out_of_fold,likely,0.533,0.3254,14.81,1.0,completed,0.834
+nbi_TX_121020B10977005,0.6545,out_of_fold,likely,0.533,0.3254,2.572,1.0,completed,0.685
+nbi_NC_000000001290049,0.1169,full_model,quiet,0.533,0.3254,-6.225,0.0,quiet,1.034
+nbi_WV_00000000020A901,0.2401,full_model,quiet,0.533,0.3254,-6.669,0.342,quiet,1.017
+nbi_TX_121700351007292,0.7094,out_of_fold,likely,0.533,0.3254,10.245,0.753,completed,0.707
+nbi_TX_130900028703142,0.9572,out_of_fold,likely,0.533,0.3254,24.881,1.0,completed,1.091
+nbi_KY_051B00162N,0.8104,out_of_fold,likely,0.533,0.3254,11.491,1.0,completed,0.898
+nbi_MS_310002702511780,0.8909,out_of_fold,likely,0.533,0.3254,17.317,1.0,active now,0.987
+nbi_IA_000000000033471,0.5879,out_of_fold,likely,0.533,0.3254,2.203,0.995,completed,1.133
+nbi_NC_000000001670050,0.7073,full_model,likely,0.533,0.3254,5.181,1.0,completed,0.817
+nbi_CA_38C0344,0.5098,out_of_fold,watch,0.533,0.3254,2.288,0.131,quiet,0.737
+nbi_TX_021820025002018,0.5648,full_model,likely,0.533,0.3254,2.689,0.646,completed,0.785
+nbi_TN_01SR0090015,0.7817,out_of_fold,likely,0.533,0.3254,13.328,0.989,completed,0.93
+nbi_TX_180570035306522,0.9599,out_of_fold,likely,0.533,0.3254,25.076,1.0,completed,0.907
+nbi_CA_541325L,0.9762,out_of_fold,likely,0.533,0.3254,28.409,1.0,completed,0.891
+nbi_TX_132410008910039,0.6467,full_model,likely,0.533,0.3254,5.627,0.964,completed,0.92
+nbi_CA_360111,0.4193,full_model,watch,0.533,0.3254,3.239,0.0,quiet,0.642
+nbi_FL_580108,0.6637,out_of_fold,likely,0.533,0.3254,5.82,0.998,completed,1.131
+nbi_IL_016077700000000,0.1999,full_model,quiet,0.533,0.3254,-7.181,0.106,quiet,0.972
+nbi_TX_121020050003010,0.6634,full_model,likely,0.533,0.3254,6.459,0.976,completed,1.096
+nbi_MS_SA470000000A135,0.8435,out_of_fold,likely,0.533,0.3254,18.855,0.983,active now,1.03
+nbi_TX_121700363501015,0.9955,out_of_fold,likely,0.533,0.3254,39.687,1.0,active now,0.716
+nbi_TX_201460351009273,0.9751,out_of_fold,likely,0.533,0.3254,28.321,1.0,completed,0.916
+nbi_MO_35835,0.7366,out_of_fold,likely,0.533,0.3254,11.025,0.95,completed,0.784
+nbi_IN_038860,0.6017,full_model,likely,0.533,0.3254,0.321,1.0,completed,1.077
+nbi_WI_B52027900000000,0.9507,out_of_fold,likely,0.533,0.3254,23.762,1.0,completed,0.946
+nbi_NC_000000000590086,0.7723,out_of_fold,likely,0.533,0.3254,8.779,1.0,completed,0.872
+nbi_IA_000000000701075,0.4327,out_of_fold,watch,0.533,0.3254,-0.524,0.059,started recently,1.423
+nbi_IN_011415,0.2582,out_of_fold,quiet,0.533,0.3254,-2.294,0.0,quiet,0.965
+nbi_AR_000000000007314,0.8942,out_of_fold,likely,0.533,0.3254,23.229,0.999,completed,0.819
+nbi_KY_045B00095N,0.3738,out_of_fold,watch,0.533,0.3254,-2.675,0.283,quiet,0.943
+nbi_OK_316050000000000,0.7265,out_of_fold,likely,0.533,0.3254,11.306,0.783,completed,0.777
+nbi_TN_68SR0130017,0.9687,out_of_fold,likely,0.533,0.3254,26.899,1.0,completed,0.84
+nbi_TX_121020318701005,0.7882,out_of_fold,likely,0.533,0.3254,9.841,1.0,completed,0.788
+nbi_TX_200360351010351,0.7232,out_of_fold,likely,0.533,0.3254,9.95,0.967,active now,1.456
+nbi_MO_1142,0.6571,out_of_fold,likely,0.533,0.3254,7.509,0.653,completed,0.88
+nbi_OK_325250000000000,0.9919,out_of_fold,likely,0.533,0.3254,34.744,1.0,active now,1.374
+nbi_IA_000000000700120,0.4988,out_of_fold,watch,0.533,0.3254,1.144,0.219,quiet,0.782
+nbi_ME_5500,0.5811,out_of_fold,likely,0.533,0.3254,3.535,0.602,completed,0.947
+nbi_IL_014008000000000,0.8976,out_of_fold,likely,0.533,0.3254,17.965,1.0,completed,0.911
+nbi_IN_028430,0.3275,full_model,watch,0.533,0.3254,-0.659,0.0,quiet,0.938
+nbi_FL_750920,0.7507,out_of_fold,likely,0.533,0.3254,10.814,0.999,completed,0.658
+nbi_MI_000000000011840,0.3102,full_model,quiet,0.533,0.3254,-3.147,0.005,started recently,1.231
+nbi_TX_180710026101226,0.6151,out_of_fold,likely,0.533,0.3254,5.001,0.681,completed,1.111
+nbi_NC_000000001970035,0.7967,out_of_fold,likely,0.533,0.3254,10.657,1.0,completed,0.898
+nbi_OK_321690000000000,0.5043,out_of_fold,watch,0.533,0.3254,1.126,0.289,quiet,1.006
+nbi_CA_50C0357J,0.8661,out_of_fold,likely,0.533,0.3254,24.032,0.71,completed,0.668
+nbi_AR_0000000000A7413,0.8013,out_of_fold,likely,0.533,0.3254,10.927,1.0,active now,1.593
+nbi_CA_160055,0.955,out_of_fold,likely,0.533,0.3254,24.719,1.0,completed,0.64
+nbi_MT_P00006028+01091,0.3098,out_of_fold,quiet,0.533,0.3254,-1.137,0.0,started recently,1.335
+nbi_TX_041880027501185,0.8971,out_of_fold,likely,0.533,0.3254,18.257,1.0,completed,1.145
+nbi_UT_4C683,0.4669,full_model,watch,0.533,0.3254,5.634,0.0,quiet,1.131
+nbi_NE_S28120777,0.9154,out_of_fold,likely,0.533,0.3254,20.118,1.0,completed,0.698
+nbi_TX_142270AA1745501,0.9718,out_of_fold,likely,0.533,0.3254,28.377,1.0,completed,0.856
+nbi_OH_4700813,0.6477,full_model,likely,0.533,0.3254,4.806,0.998,active now,1.212
+nbi_KS_000000000460240,0.2316,full_model,quiet,0.533,0.3254,-5.522,0.034,quiet,0.934
+nbi_TX_090500051301123,0.7944,out_of_fold,likely,0.533,0.3254,14.512,0.979,completed,0.648
+nbi_TX_161780234301004,0.7697,out_of_fold,likely,0.533,0.3254,12.56,0.992,completed,0.807
+nbi_TX_121700363501028,0.9939,out_of_fold,likely,0.533,0.3254,45.007,1.0,completed,0.789
+nbi_MO_3406,0.4298,full_model,watch,0.533,0.3254,-0.399,0.034,quiet,0.865
+nbi_CA_34C0086,0.4873,out_of_fold,watch,0.533,0.3254,0.894,0.2,quiet,0.637
+nbi_TX_130450026608043,0.8519,full_model,likely,0.533,0.3254,14.359,1.0,completed,1.028
+nbi_TX_180570044202446,0.8602,out_of_fold,likely,0.533,0.3254,14.903,1.0,completed,0.777
+nbi_TX_022200220801105,0.7847,out_of_fold,likely,0.533,0.3254,13.051,0.998,completed,1.029
+nbi_TX_150150002502322,0.6676,out_of_fold,likely,0.533,0.3254,11.661,0.073,started recently,1.269
+nbi_TX_181750009301087,0.6801,full_model,likely,0.533,0.3254,3.879,1.0,completed,0.936
+nbi_FL_280077,0.7611,out_of_fold,likely,0.533,0.3254,8.409,1.0,completed,0.921
+nbi_NC_000000001270094,0.0915,out_of_fold,quiet,0.533,0.3254,-7.364,0.0,quiet,1.025
+nbi_TN_19I00650113,0.1033,full_model,quiet,0.533,0.3254,-6.881,0.0,quiet,0.824
+nbi_IN_040950,0.1454,full_model,quiet,0.533,0.3254,-11.478,0.203,started recently,1.224
+nbi_MN_69904,0.9597,out_of_fold,likely,0.533,0.3254,25.304,1.0,completed,0.696
+nbi_GA_000000012951120,0.9771,out_of_fold,likely,0.533,0.3254,29.572,1.0,completed,0.927
+nbi_TX_150150052104405,0.6794,out_of_fold,likely,0.533,0.3254,3.758,1.0,completed,0.92
+nbi_IN_021972,0.3703,full_model,watch,0.533,0.3254,-1.821,0.019,quiet,1.138
+nbi_TX_142460001508412,0.6171,full_model,likely,0.533,0.3254,7.214,0.218,quiet,0.81
+nbi_IN_036820,0.3994,full_model,watch,0.533,0.3254,-0.791,0.004,quiet,0.893
+nbi_KS_999947000890953,0.7336,full_model,likely,0.533,0.3254,6.855,1.0,completed,1.142
+nbi_OK_316740000000000,0.8431,out_of_fold,likely,0.533,0.3254,13.573,1.0,completed,0.79
+nbi_TX_142270AA1461001,0.7555,out_of_fold,likely,0.533,0.3254,15.703,0.296,quiet,0.882
+nbi_OK_213580000000000,0.8865,full_model,likely,0.533,0.3254,17.129,1.0,active now,1.259
+nbi_MO_36001,0.9402,out_of_fold,likely,0.533,0.3254,22.686,1.0,completed,1.004
+nbi_VA_000000000018073,0.5906,full_model,likely,0.533,0.3254,3.398,0.779,completed,1.111
+nbi_AR_0000000000A7304,0.9295,out_of_fold,likely,0.533,0.3254,30.407,0.998,completed,1.01
+nbi_NC_000000000510420,0.9589,out_of_fold,likely,0.533,0.3254,26.948,1.0,completed,1.123
+nbi_FL_010029,0.4772,out_of_fold,watch,0.533,0.3254,-0.613,0.544,started recently,0.851
+nbi_IN_019020,0.2755,out_of_fold,quiet,0.533,0.3254,-4.066,0.003,quiet,0.914
+nbi_AR_0000000000A5447,0.4326,out_of_fold,watch,0.533,0.3254,-1.219,0.256,quiet,0.99
+nbi_CA_010042,0.8079,out_of_fold,likely,0.533,0.3254,11.826,1.0,active now,1.208
+nbi_NC_000000001830637,0.8385,out_of_fold,likely,0.533,0.3254,17.268,0.999,completed,0.738
+nbi_OK_313650000000000,0.8808,out_of_fold,likely,0.533,0.3254,24.209,0.875,completed,0.596
+nbi_MO_2043,0.619,out_of_fold,likely,0.533,0.3254,7.355,0.212,quiet,0.936
+nbi_MO_35537,0.9102,out_of_fold,likely,0.533,0.3254,20.155,1.0,active now,0.781
+nbi_KS_999905400081191,0.2769,full_model,quiet,0.533,0.3254,-1.911,0.0,quiet,0.919
+nbi_AL_008199,0.2581,full_model,quiet,0.533,0.3254,-4.831,0.034,quiet,0.832
+nbi_VA_000000000021040,0.2307,out_of_fold,quiet,0.533,0.3254,-5.334,0.015,quiet,0.841
+nbi_TX_121020005102349,0.4497,full_model,watch,0.533,0.3254,-0.579,0.212,quiet,1.105
+nbi_GA_000000011750550,0.7496,out_of_fold,likely,0.533,0.3254,8.434,1.0,completed,0.771
+nbi_TX_240720255203337,0.6607,out_of_fold,likely,0.533,0.3254,7.584,0.677,active now,1.374
+nbi_FL_871110,0.8676,out_of_fold,likely,0.533,0.3254,21.975,0.941,active now,1.35
+nbi_IN_003130,0.4393,full_model,watch,0.533,0.3254,0.99,0.001,quiet,0.889
+nbi_KS_999916600181081,0.7341,out_of_fold,likely,0.533,0.3254,11.499,0.808,active now,1.198
+nbi_TX_102120TL0049069,0.9677,out_of_fold,likely,0.533,0.3254,31.516,1.0,completed,0.825
+nbi_TX_121700305002009,0.7176,out_of_fold,likely,0.533,0.3254,10.726,0.775,completed,0.88
+nbi_TX_200360351010262,0.7163,out_of_fold,likely,0.533,0.3254,6.701,1.0,completed,0.648
+nbi_TX_221420001708394,0.9585,out_of_fold,likely,0.533,0.3254,28.381,1.0,completed,0.799
+nbi_WY_NEG,0.3771,out_of_fold,watch,0.533,0.3254,-3.058,0.476,quiet,1.047
+nbi_LA_1770309321,0.4009,full_model,watch,0.533,0.3254,-2.145,0.392,quiet,0.869
+nbi_MT_000000202201766,0.5663,out_of_fold,likely,0.533,0.3254,2.385,0.714,active now,1.278
+nbi_MT_U08113000+02381,0.3346,full_model,watch,0.533,0.3254,-2.834,0.025,started recently,1.397
+nbi_MO_36724,0.7693,out_of_fold,likely,0.533,0.3254,9.803,1.0,completed,1.064
+nbi_NC_000000001831516,0.9108,out_of_fold,likely,0.533,0.3254,20.785,1.0,active now,0.829
+nbi_MN_07011,0.3562,out_of_fold,watch,0.533,0.3254,-1.807,0.003,quiet,1.013
+nbi_MS_210005105424330,0.9697,out_of_fold,likely,0.533,0.3254,32.556,1.0,completed,0.913
+nbi_OR_2268848304675,0.7078,out_of_fold,likely,0.533,0.3254,9.107,0.951,completed,1.128
+nbi_TX_DAPFORHOO0BVM20,0.6509,out_of_fold,likely,0.533,0.3254,6.583,0.792,completed,0.818
+nbi_OH_8702463,0.6859,out_of_fold,likely,0.533,0.3254,4.878,1.0,completed,0.766
+nbi_IN_015320,0.361,full_model,watch,0.533,0.3254,0.524,0.0,quiet,1.036
+nbi_AZ_00846,0.7107,full_model,likely,0.533,0.3254,13.317,0.195,started recently,1.671
+nbi_SD_000000050240171,0.8628,out_of_fold,likely,0.533,0.3254,20.395,0.989,completed,0.98
+nbi_WI_B25005100000000,0.2337,out_of_fold,quiet,0.533,0.3254,-4.764,0.001,quiet,0.743
+nbi_LA_035004500607491,0.398,full_model,watch,0.533,0.3254,-2.431,0.472,quiet,1.075
+nbi_TX_180430036404167,0.316,full_model,quiet,0.533,0.3254,-3.406,0.056,quiet,1.055
+nbi_TX_180570237404626,0.7565,out_of_fold,likely,0.533,0.3254,8.913,1.0,completed,0.9
+nbi_WY_NDR,0.6697,out_of_fold,likely,0.533,0.3254,7.479,0.806,completed,1.06
+nbi_TX_121700274401218,0.7231,out_of_fold,likely,0.533,0.3254,9.987,0.963,completed,0.848
+nbi_NC_000000001831627,0.8366,out_of_fold,likely,0.533,0.3254,14.134,1.0,completed,0.935
+nbi_NE_C004521725,0.8566,out_of_fold,likely,0.533,0.3254,15.643,1.0,completed,0.915
+nbi_FL_100855,0.7151,out_of_fold,likely,0.533,0.3254,13.566,0.2,quiet,0.807
+nbi_NE_S28305534,0.1416,full_model,quiet,0.533,0.3254,-8.561,0.004,quiet,1.0
+nbi_TX_122370027104779,0.7023,out_of_fold,likely,0.533,0.3254,8.924,0.907,completed,0.84
+nbi_NC_000000001070214,0.9536,out_of_fold,likely,0.533,0.3254,27.431,1.0,completed,1.003
+nbi_OK_317200000000000,0.6863,out_of_fold,likely,0.533,0.3254,9.506,0.579,completed,0.902
+nbi_LA_084000000080617,0.9403,out_of_fold,likely,0.533,0.3254,24.61,1.0,completed,0.908
+nbi_FL_930559,0.8121,out_of_fold,likely,0.533,0.3254,12.453,1.0,completed,0.663
+nbi_OH_3535187,0.6046,out_of_fold,likely,0.533,0.3254,6.439,0.249,quiet,0.81
+nbi_AL_021561,0.6416,out_of_fold,likely,0.533,0.3254,6.43,0.745,completed,0.85
+nbi_RI_000000000013040,0.6895,out_of_fold,likely,0.533,0.3254,11.287,0.29,quiet,0.844
+nbi_AL_020594,0.903,out_of_fold,likely,0.533,0.3254,20.086,1.0,completed,0.739
+nbi_FL_940122,0.5379,out_of_fold,likely,0.533,0.3254,3.979,0.056,quiet,0.813
+nbi_WV_00000000042A204,0.2055,full_model,quiet,0.533,0.3254,-3.926,0.0,quiet,0.918
+nbi_AL_018903,0.9071,out_of_fold,likely,0.533,0.3254,20.328,1.0,completed,0.824
+nbi_TN_23SR0030001,0.1654,full_model,quiet,0.533,0.3254,-7.391,0.003,started recently,1.228
+nbi_TX_180430AA2068011,0.8121,out_of_fold,likely,0.533,0.3254,16.957,0.843,completed,1.059
+nbi_NE_C002812907L,0.9602,out_of_fold,likely,0.533,0.3254,29.171,1.0,active now,1.21
+nbi_AL_020363,0.9452,out_of_fold,likely,0.533,0.3254,25.106,1.0,completed,0.79
+nbi_KS_999906600110051,0.6187,full_model,likely,0.533,0.3254,4.019,0.948,completed,0.936
+nbi_FL_871173,0.8151,out_of_fold,likely,0.533,0.3254,15.382,0.998,completed,0.821
+nbi_TX_010750004521266,0.8307,out_of_fold,likely,0.533,0.3254,16.272,0.999,completed,0.808
+nbi_TX_041040110801004,0.8833,out_of_fold,likely,0.533,0.3254,24.765,0.852,active now,1.376
+nbi_NH_001901990012800,0.2187,out_of_fold,quiet,0.533,0.3254,-3.585,0.0,quiet,0.854
+nbi_TX_180570058102402,0.7193,out_of_fold,likely,0.533,0.3254,10.175,0.877,completed,0.869
+nbi_OK_317480000000000,0.6912,out_of_fold,likely,0.533,0.3254,5.31,1.0,completed,0.81
+nbi_IL_016005800000000,0.4837,full_model,watch,0.533,0.3254,-0.759,0.736,completed,0.804
+nbi_OK_317310000000000,0.8963,out_of_fold,likely,0.533,0.3254,19.784,1.0,completed,0.87
+nbi_VA_000000000030054,0.2432,out_of_fold,quiet,0.533,0.3254,-3.138,0.0,quiet,0.967
+nbi_KS_999923500878411,0.7654,out_of_fold,likely,0.533,0.3254,12.728,0.965,completed,0.906
+nbi_TX_240720212102318,0.6543,out_of_fold,likely,0.533,0.3254,6.786,0.794,completed,1.015
+nbi_IN_027370,0.2725,full_model,quiet,0.533,0.3254,-4.636,0.051,quiet,0.915
+nbi_LA_616300000610394,0.6401,out_of_fold,likely,0.533,0.3254,5.832,0.802,completed,0.86
+nbi_OK_315750000000000,0.8612,out_of_fold,likely,0.533,0.3254,16.554,1.0,completed,1.006
+nbi_TX_022200071802362,0.8916,out_of_fold,likely,0.533,0.3254,19.564,1.0,completed,0.604
+nbi_TX_130620111301022,0.7947,out_of_fold,likely,0.533,0.3254,16.692,0.693,completed,1.009
+nbi_TX_170260064803024,0.9674,out_of_fold,likely,0.533,0.3254,32.646,1.0,completed,0.898
+nbi_ID_000000000021315,0.1523,out_of_fold,quiet,0.533,0.3254,-5.438,0.0,quiet,0.941
+nbi_IN_015690,0.4991,full_model,watch,0.533,0.3254,0.676,0.375,quiet,1.096
+nbi_AZ_20234,0.5922,out_of_fold,likely,0.533,0.3254,5.911,0.206,started recently,1.365
+nbi_NE_U054504850,0.445,out_of_fold,watch,0.533,0.3254,-0.936,0.291,quiet,0.884
+nbi_OK_322550000000000,0.7171,out_of_fold,likely,0.533,0.3254,12.314,0.421,quiet,1.084
+nbi_AR_000000000007391,0.6546,out_of_fold,likely,0.533,0.3254,6.775,0.798,completed,0.935
+nbi_MS_SA6800000000137,0.6878,out_of_fold,likely,0.533,0.3254,8.699,0.788,completed,0.914
+nbi_VA_000000000031200,0.8517,out_of_fold,likely,0.533,0.3254,15.477,1.0,active now,1.966
+nbi_WI_B40087500000000,0.7267,out_of_fold,likely,0.533,0.3254,9.744,0.993,completed,0.911
+nbi_MN_27W07,0.8445,out_of_fold,likely,0.533,0.3254,15.019,1.0,active now,0.812
+nbi_MO_3070,0.67,full_model,likely,0.533,0.3254,12.985,0.007,quiet,0.589
+nbi_TX_180430101301003,0.9073,out_of_fold,likely,0.533,0.3254,20.744,1.0,completed,0.909
+nbi_TX_201810002814519,0.7964,out_of_fold,likely,0.533,0.3254,11.745,1.0,completed,1.185
+nbi_TX_141060354502212,0.9042,out_of_fold,likely,0.533,0.3254,25.467,0.993,completed,0.83
+nbi_TX_132350008919202,0.7987,full_model,likely,0.533,0.3254,20.557,0.219,quiet,1.151
+nbi_MO_2163,0.5148,out_of_fold,watch,0.533,0.3254,1.782,0.254,quiet,1.042
+nbi_TX_022200000816480,0.33,out_of_fold,watch,0.533,0.3254,-0.955,0.0,quiet,0.813
+nbi_CA_440040L,0.4615,full_model,watch,0.533,0.3254,4.444,0.0,quiet,0.666
+nbi_MO_37070,0.5823,out_of_fold,likely,0.533,0.3254,2.867,0.802,active now,1.078
+nbi_TX_172360067507267,0.9009,out_of_fold,likely,0.533,0.3254,24.201,0.998,completed,0.648
+nbi_OK_302670000000000,0.4075,out_of_fold,watch,0.533,0.3254,-0.693,0.007,quiet,0.94
+nbi_IN_045340,0.1223,full_model,quiet,0.533,0.3254,-6.654,0.0,quiet,0.917
+nbi_AL_021530,0.9275,out_of_fold,likely,0.533,0.3254,23.436,1.0,completed,0.799
+nbi_OK_179600000000000,0.6265,out_of_fold,likely,0.533,0.3254,6.924,0.389,quiet,0.955
+nbi_MD_100000020178014,0.0164,full_model,quiet,0.533,0.3254,-17.879,0.0,quiet,0.826
+nbi_TX_162050018006082,0.8888,out_of_fold,likely,0.533,0.3254,19.21,1.0,completed,1.053
+nbi_OH_7306350,0.7804,out_of_fold,likely,0.533,0.3254,10.701,1.0,completed,0.91
+nbi_AZ_20196,0.5661,out_of_fold,likely,0.533,0.3254,2.779,0.645,started recently,0.65
+nbi_TX_062480035401002,0.6354,out_of_fold,likely,0.533,0.3254,4.19,0.996,completed,0.805
+nbi_CA_540934L,0.4042,full_model,watch,0.533,0.3254,-3.154,0.884,completed,0.728
+nbi_OH_3004059,0.6715,out_of_fold,likely,0.533,0.3254,8.531,0.598,completed,1.069
+nbi_VT_200091024N13142,0.5344,out_of_fold,likely,0.533,0.3254,1.584,0.542,completed,0.694
+nbi_CA_100310,0.1749,out_of_fold,quiet,0.533,0.3254,-4.893,0.0,quiet,0.878
+nbi_OH_6054145,0.4196,out_of_fold,watch,0.533,0.3254,-2.51,0.798,completed,0.943
+nbi_MO_36384,0.622,out_of_fold,likely,0.533,0.3254,4.472,0.851,completed,1.135
+nbi_MN_R0697,0.3617,out_of_fold,watch,0.533,0.3254,-2.442,0.131,quiet,1.149
+nbi_TX_142460D01701003,0.8622,out_of_fold,likely,0.533,0.3254,16.483,1.0,completed,0.912
+nbi_LA_032800000030533,0.5849,out_of_fold,likely,0.533,0.3254,0.36,1.0,completed,1.13
+nbi_MO_2792,0.4403,out_of_fold,watch,0.533,0.3254,-1.661,0.618,completed,0.862
+nbi_GA_000000013951120,0.914,out_of_fold,likely,0.533,0.3254,21.66,1.0,completed,0.856
+nbi_KS_000000000840080,0.3718,full_model,watch,0.533,0.3254,0.383,0.0,quiet,0.686
+nbi_WV_00000000025A279,0.5814,out_of_fold,likely,0.533,0.3254,6.539,0.046,quiet,1.125
+nbi_CA_200303,0.3236,out_of_fold,quiet,0.533,0.3254,-3.575,0.169,quiet,0.745
+nbi_TX_022200C04851001,0.7412,out_of_fold,likely,0.533,0.3254,13.726,0.463,quiet,0.714
+nbi_TX_052190006702164,0.4924,full_model,watch,0.533,0.3254,1.854,0.064,quiet,0.64
+nbi_IL_016500600000000,0.4298,out_of_fold,watch,0.533,0.3254,-0.661,0.088,quiet,0.892
+nbi_TX_061950000306183,0.5634,out_of_fold,likely,0.533,0.3254,4.097,0.218,quiet,0.93
+nbi_FL_750426,0.7425,full_model,likely,0.533,0.3254,8.134,1.0,completed,0.931
+nbi_OH_7706066,0.6741,out_of_fold,likely,0.533,0.3254,8.225,0.702,completed,1.096
+nbi_MO_37284,0.252,out_of_fold,quiet,0.533,0.3254,-2.995,0.0,started recently,1.197
+nbi_TX_141570175301005,0.7988,out_of_fold,likely,0.533,0.3254,11.815,1.0,completed,0.93
+nbi_KS_CEPMRKKS0000004,0.0213,out_of_fold,quiet,0.533,0.3254,-14.476,0.0,quiet,0.791
+nbi_NC_000000001191317,0.7099,out_of_fold,likely,0.533,0.3254,9.338,0.934,completed,0.859
+nbi_FL_871096,0.3611,out_of_fold,watch,0.533,0.3254,-1.641,0.002,quiet,0.847
+nbi_OK_324800000000000,0.9643,out_of_fold,likely,0.533,0.3254,30.369,1.0,completed,0.827
+nbi_TX_120800018705038,0.5341,full_model,likely,0.533,0.3254,3.708,0.072,quiet,1.083
+nbi_NC_000000000510422,0.9499,out_of_fold,likely,0.533,0.3254,25.836,1.0,completed,0.826
+nbi_MT_000000201905029,0.3774,out_of_fold,watch,0.533,0.3254,-2.065,0.152,started recently,2.015
+nbi_KS_000000000870220,0.2324,full_model,quiet,0.533,0.3254,-3.409,0.0,quiet,0.743
+nbi_OR_2388100000000,0.4094,out_of_fold,watch,0.533,0.3254,1.923,0.0,quiet,0.876
+nbi_TX_142270044006094,0.3382,full_model,watch,0.533,0.3254,-6.813,1.0,completed,1.028
+nbi_TX_240720212103363,0.3094,out_of_fold,quiet,0.533,0.3254,-3.237,0.009,quiet,1.066
+nbi_TX_121700363501032,0.9833,out_of_fold,likely,0.533,0.3254,53.437,1.0,completed,0.711
+nbi_FL_780132,0.9412,out_of_fold,likely,0.533,0.3254,24.053,1.0,active now,1.199
+nbi_IN_051041,0.7931,out_of_fold,likely,0.533,0.3254,15.467,0.804,active now,1.449
+nbi_IL_016302300000000,0.3437,out_of_fold,watch,0.533,0.3254,-4.068,0.514,completed,0.0
+nbi_KY_084B00055N,0.6625,out_of_fold,likely,0.533,0.3254,7.355,0.761,completed,1.014
+nbi_IA_000000000505605,0.4254,out_of_fold,watch,0.533,0.3254,-1.662,0.401,quiet,0.854
+nbi_TX_222400008614196,0.7563,out_of_fold,likely,0.533,0.3254,8.579,1.0,completed,1.11
+nbi_TX_180610008113316,0.7539,out_of_fold,likely,0.533,0.3254,8.445,1.0,completed,0.778
+nbi_MO_31045,0.3533,full_model,watch,0.533,0.3254,-2.177,0.019,quiet,1.058
+nbi_ND_0083200649,0.431,out_of_fold,watch,0.533,0.3254,0.142,0.005,quiet,0.802
+nbi_WI_B70032400000000,0.6663,out_of_fold,likely,0.533,0.3254,7.527,0.759,active now,1.217
+nbi_OK_315190000000000,0.8648,out_of_fold,likely,0.533,0.3254,19.985,0.998,active now,1.303
+nbi_TX_150150007207393,0.849,full_model,likely,0.533,0.3254,19.445,0.99,completed,0.794
+nbi_TX_240720255204324,0.2379,out_of_fold,quiet,0.533,0.3254,-3.351,0.0,quiet,1.116
+nbi_CA_060212L,0.5366,out_of_fold,likely,0.533,0.3254,2.117,0.422,quiet,0.66
+nbi_ID_000000000014671,0.5657,out_of_fold,likely,0.533,0.3254,3.28,0.466,quiet,0.78
+nbi_IN_080500,0.1865,full_model,quiet,0.533,0.3254,-7.729,0.132,quiet,0.915
+nbi_FL_770132,0.8125,out_of_fold,likely,0.533,0.3254,17.223,0.808,completed,0.626
+nbi_AL_018631,0.3189,out_of_fold,quiet,0.533,0.3254,-1.312,0.0,started recently,1.386
+nbi_TX_022200BB0900001,0.7964,out_of_fold,likely,0.533,0.3254,11.278,1.0,completed,0.868
+nbi_TX_130450071602186,0.934,out_of_fold,likely,0.533,0.3254,23.21,1.0,completed,0.742
+nbi_TX_190340001010261,0.865,out_of_fold,likely,0.533,0.3254,15.978,1.0,completed,1.01
+nbi_IN_8600029,0.1474,full_model,quiet,0.533,0.3254,-8.447,0.008,quiet,1.07
+nbi_GA_000000006753360,0.812,out_of_fold,likely,0.533,0.3254,16.799,0.881,completed,0.851
+nbi_TX_022200017105237,0.6996,out_of_fold,likely,0.533,0.3254,8.746,0.897,completed,1.012
+nbi_ID_000000000029961,0.7366,out_of_fold,likely,0.533,0.3254,13.018,0.542,active now,1.582
+nbi_FL_140163,0.9767,out_of_fold,likely,0.533,0.3254,32.785,1.0,completed,0.649
+nbi_IN_009880,0.1862,full_model,quiet,0.533,0.3254,-4.533,0.0,quiet,1.116
+nbi_OH_1601237,0.7938,full_model,likely,0.533,0.3254,15.34,0.849,completed,1.04
+nbi_CA_160054,0.9245,out_of_fold,likely,0.533,0.3254,21.922,1.0,completed,0.609
+nbi_MS_11000550692675A,0.9238,out_of_fold,likely,0.533,0.3254,21.806,1.0,completed,1.172
+nbi_MN_27962,0.6146,full_model,likely,0.533,0.3254,6.998,0.225,quiet,0.974
+nbi_KS_999940000290571,0.3095,full_model,quiet,0.533,0.3254,-1.357,0.0,quiet,0.576
+nbi_OK_319510000000000,0.8431,out_of_fold,likely,0.533,0.3254,14.251,1.0,completed,0.881
+nbi_OH_2534681,0.2553,out_of_fold,quiet,0.533,0.3254,-4.789,0.018,quiet,0.941
+nbi_FL_570189,0.7914,out_of_fold,likely,0.533,0.3254,10.871,1.0,completed,0.797
+nbi_OK_191080000000000,0.6285,full_model,likely,0.533,0.3254,4.079,0.992,completed,1.054
+nbi_OK_296310000000000,0.7488,out_of_fold,likely,0.533,0.3254,11.719,0.972,completed,0.909
+nbi_OK_316060000000000,0.7352,out_of_fold,likely,0.533,0.3254,13.006,0.522,completed,1.16
+nbi_MO_931,0.4738,out_of_fold,watch,0.533,0.3254,-0.102,0.319,quiet,0.983
+nbi_VA_000000000029861,0.795,out_of_fold,likely,0.533,0.3254,11.049,1.0,active now,1.23
+nbi_TX_130080040802028,0.8474,out_of_fold,likely,0.533,0.3254,14.479,1.0,completed,0.808
+nbi_FL_460133,0.5545,out_of_fold,likely,0.533,0.3254,3.496,0.281,quiet,0.77
+nbi_CA_560884,0.618,out_of_fold,likely,0.533,0.3254,5.114,0.696,completed,0.976
+nbi_WA_089113000000000,0.5281,out_of_fold,watch,0.533,0.3254,2.916,0.187,quiet,0.564
+nbi_MO_1172,0.4885,out_of_fold,watch,0.533,0.3254,-0.572,0.685,completed,1.078
+nbi_TX_132410008908237,0.8553,out_of_fold,likely,0.533,0.3254,15.072,1.0,active now,2.12
+nbi_TX_241890010410069,0.3883,out_of_fold,watch,0.533,0.3254,-2.53,0.399,quiet,0.984
+nbi_IN_007200,0.398,out_of_fold,watch,0.533,0.3254,-1.31,0.034,quiet,1.025
+nbi_AL_020519,0.7007,out_of_fold,likely,0.533,0.3254,7.825,0.998,completed,0.791
+nbi_CO_C-17-FT,0.1883,out_of_fold,quiet,0.533,0.3254,-4.562,0.0,quiet,1.045
+nbi_ND_0085126575,0.8896,out_of_fold,likely,0.533,0.3254,18.153,1.0,completed,0.799
+nbi_TX_180430AA2068010,0.8738,out_of_fold,likely,0.533,0.3254,21.05,0.997,active now,1.237
+nbi_IL_045302400000000,0.8486,out_of_fold,likely,0.533,0.3254,14.755,1.0,completed,0.0
+nbi_TX_120800002706577,0.8409,out_of_fold,likely,0.533,0.3254,13.973,1.0,completed,0.853
+nbi_LA_053700000000038,0.6811,out_of_fold,likely,0.533,0.3254,10.175,0.393,quiet,1.015
+nbi_TX_150460021601221,0.8666,out_of_fold,likely,0.533,0.3254,16.271,1.0,completed,1.009
+nbi_NC_DAPAMCSPM000350,0.5003,out_of_fold,watch,0.533,0.3254,3.029,0.009,quiet,0.891
+nbi_MO_3940,0.3683,out_of_fold,watch,0.533,0.3254,-2.397,0.17,quiet,0.897
+nbi_FL_120064,0.3431,out_of_fold,watch,0.533,0.3254,-1.433,0.0,quiet,0.792
+nbi_MO_4282,0.2846,full_model,quiet,0.533,0.3254,-3.484,0.001,quiet,0.927
+nbi_MN_27875,0.4321,full_model,watch,0.533,0.3254,-1.605,0.475,quiet,0.929
+nbi_AL_021358,0.763,out_of_fold,likely,0.533,0.3254,9.109,1.0,completed,0.887
+nbi_GA_000000002751040,0.6186,out_of_fold,likely,0.533,0.3254,6.461,0.397,quiet,0.983
+nbi_NE_S08031446R,0.3699,full_model,watch,0.533,0.3254,-1.52,0.003,quiet,0.765
+nbi_TN_79SR0140037,0.8659,out_of_fold,likely,0.533,0.3254,16.464,1.0,completed,0.831
+nbi_WA_089165000000000,0.8816,out_of_fold,likely,0.533,0.3254,17.713,1.0,completed,0.784
+nbi_TX_170940363502048,0.8476,out_of_fold,likely,0.533,0.3254,19.462,0.984,completed,0.911
+nbi_KS_999908300280321,0.716,out_of_fold,likely,0.533,0.3254,8.427,0.999,active now,0.8
+nbi_KY_081B00067N,0.3795,out_of_fold,watch,0.533,0.3254,-1.874,0.085,quiet,0.852
+nbi_TX_130450002701576,0.6431,out_of_fold,likely,0.533,0.3254,5.8,0.841,completed,0.839
+nbi_AZ_20151,0.5454,out_of_fold,likely,0.533,0.3254,2.925,0.304,quiet,0.754
+nbi_TX_130080027102791,0.9029,out_of_fold,likely,0.533,0.3254,19.971,1.0,completed,0.765
+nbi_TX_132410008908253,0.8463,out_of_fold,likely,0.533,0.3254,19.532,0.973,active now,1.346
+nbi_VA_000000000031048,0.6186,out_of_fold,likely,0.533,0.3254,1.544,1.0,completed,0.718
+nbi_CA_340033,0.2918,out_of_fold,quiet,0.533,0.3254,-2.86,0.0,quiet,0.718
+nbi_CA_56C0189,0.5366,out_of_fold,likely,0.533,0.3254,3.556,0.119,quiet,0.871
+nbi_FL_374021,0.8738,out_of_fold,likely,0.533,0.3254,17.043,1.0,completed,0.917
+nbi_IL_058009800000000,0.6679,full_model,likely,0.533,0.3254,8.047,0.65,completed,0.991
+nbi_CA_38C0346,0.5529,out_of_fold,likely,0.533,0.3254,2.922,0.4,quiet,0.672
+nbi_TX_180710226603142,0.9491,out_of_fold,likely,0.533,0.3254,25.508,1.0,completed,1.005
+nbi_FL_720832,0.7213,out_of_fold,likely,0.533,0.3254,9.187,0.997,completed,0.686
+nbi_OK_299580000000000,0.8118,out_of_fold,likely,0.533,0.3254,12.403,1.0,completed,0.895
+nbi_AL_021607,0.4444,out_of_fold,watch,0.533,0.3254,0.04,0.05,quiet,1.015
+nbi_IL_092000600000000,0.1866,out_of_fold,quiet,0.533,0.3254,-6.972,0.014,quiet,0.95
+nbi_CA_42C0718,0.5091,full_model,watch,0.533,0.3254,1.955,0.177,quiet,0.817
+nbi_MS_310027806003200,0.721,out_of_fold,likely,0.533,0.3254,9.473,0.988,completed,1.061
+nbi_NC_000000001831526,0.9784,out_of_fold,likely,0.533,0.3254,35.502,1.0,active now,0.934
+nbi_OK_291160000000000,0.803,out_of_fold,likely,0.533,0.3254,17.18,0.718,completed,1.071
+nbi_OK_306340000000000,0.5728,out_of_fold,likely,0.533,0.3254,2.828,0.7,completed,0.941
+nbi_OK_322670000000000,0.9591,out_of_fold,likely,0.533,0.3254,28.014,1.0,completed,0.905
+nbi_TX_022200237405717,0.8775,out_of_fold,likely,0.533,0.3254,17.296,1.0,active now,1.762
+nbi_IA_000000000003684,0.6099,out_of_fold,likely,0.533,0.3254,5.948,0.395,started recently,1.224
+nbi_OR_11780A02500094,0.1042,full_model,quiet,0.533,0.3254,-10.017,0.0,quiet,1.022
+nbi_MO_860,0.4938,out_of_fold,watch,0.533,0.3254,3.309,0.001,quiet,0.934
+nbi_CA_531085R,0.3239,full_model,quiet,0.533,0.3254,-3.22,0.046,quiet,0.889
+nbi_AL_006547,0.2983,full_model,quiet,0.533,0.3254,-3.686,0.019,quiet,0.907
+nbi_ME_2400,0.6082,full_model,likely,0.533,0.3254,9.95,0.001,quiet,0.707
+nbi_IL_010002100000000,0.1565,out_of_fold,quiet,0.533,0.3254,-7.04,0.0,quiet,1.121
+nbi_TX_181750009301081,0.7311,full_model,likely,0.533,0.3254,7.285,1.0,completed,0.785
+nbi_DE_1729056,0.352,out_of_fold,watch,0.533,0.3254,-1.711,0.001,quiet,0.823
+nbi_IN_042110,0.704,full_model,likely,0.533,0.3254,5.768,1.0,completed,1.077
+nbi_IN_040800,0.0562,full_model,quiet,0.533,0.3254,-14.433,0.0,started recently,1.23
+nbi_TX_121020005008109,0.565,full_model,likely,0.533,0.3254,1.473,0.952,completed,0.844
+nbi_IA_000000000041510,0.4782,out_of_fold,watch,0.533,0.3254,-1.238,0.842,completed,0.942
+nbi_TX_041880027501037,0.6372,full_model,likely,0.533,0.3254,2.316,1.0,completed,0.664
+nbi_IL_081004000000000,0.6656,out_of_fold,likely,0.533,0.3254,11.867,0.029,quiet,1.04
+nbi_UT_3C830,0.4314,full_model,watch,0.533,0.3254,-2.76,0.993,active now,1.45
+nbi_VA_000000000003156,0.2648,out_of_fold,quiet,0.533,0.3254,-3.255,0.0,quiet,1.068
+nbi_NE_S48000247A,0.4602,full_model,watch,0.533,0.3254,1.922,0.001,started recently,1.435
+nbi_NM_000000000008537,0.4912,out_of_fold,watch,0.533,0.3254,-2.382,1.0,completed,0.735
+nbi_KS_000000000870300,0.0996,full_model,quiet,0.533,0.3254,-8.679,0.0,quiet,0.771
+nbi_NE_S12900107L,0.0493,full_model,quiet,0.533,0.3254,-13.683,0.0,quiet,0.859
+nbi_MO_4442,0.7166,full_model,likely,0.533,0.3254,8.742,0.998,completed,1.012
+nbi_KS_999907000892501,0.1684,out_of_fold,quiet,0.533,0.3254,-6.1,0.0,started recently,1.249
+nbi_VA_000000000012752,0.2229,out_of_fold,quiet,0.533,0.3254,-4.507,0.0,quiet,0.872
+nbi_FL_500055,0.1365,out_of_fold,quiet,0.533,0.3254,-7.37,0.0,quiet,0.904
+nbi_TX_222540003703049,0.4575,out_of_fold,watch,0.533,0.3254,2.751,0.0,quiet,0.724
+nbi_CA_532676F,0.221,out_of_fold,quiet,0.533,0.3254,-5.162,0.002,quiet,0.875
+nbi_IA_000000000034310,0.0537,out_of_fold,quiet,0.533,0.3254,-14.551,0.0,quiet,0.845
+nbi_KY_116B00036N,0.2219,out_of_fold,quiet,0.533,0.3254,-5.62,0.018,quiet,1.042
+nbi_CA_230173G,0.367,out_of_fold,watch,0.533,0.3254,-0.717,0.0,quiet,0.824
+nbi_OK_135360000000000,0.2844,out_of_fold,quiet,0.533,0.3254,-3.891,0.005,quiet,1.019
+nbi_GA_000000012106530,0.3187,out_of_fold,quiet,0.533,0.3254,-4.101,0.237,quiet,0.991
+nbi_MO_1911,0.3533,out_of_fold,watch,0.533,0.3254,-1.891,0.003,quiet,0.861
+nbi_CA_53C0019,0.3592,out_of_fold,watch,0.533,0.3254,-1.037,0.0,quiet,0.789
+nbi_TX_121020050801453,0.2784,out_of_fold,quiet,0.533,0.3254,-3.049,0.0,quiet,0.898
+nbi_FL_170022,0.2359,out_of_fold,quiet,0.533,0.3254,-4.173,0.0,quiet,1.097
+nbi_CA_290252L,0.3856,out_of_fold,watch,0.533,0.3254,-1.375,0.012,quiet,0.714
+nbi_TX_250970004209071,0.7052,out_of_fold,likely,0.533,0.3254,12.886,0.202,started recently,1.517
+nbi_IA_000000000010821,0.3225,out_of_fold,quiet,0.533,0.3254,-3.09,0.021,started recently,1.275
+nbi_AL_016623,0.1425,out_of_fold,quiet,0.533,0.3254,-7.801,0.001,quiet,0.872
+nbi_WA_0009075D0000000,0.147,out_of_fold,quiet,0.533,0.3254,-6.986,0.0,quiet,0.807
+nbi_ID_000000000020615,0.4866,out_of_fold,watch,0.533,0.3254,0.259,0.345,started recently,1.745
+nbi_TX_180570296406005,0.3784,out_of_fold,watch,0.533,0.3254,-1.416,0.005,quiet,1.088
+nbi_SC_000000000003186,0.5075,out_of_fold,watch,0.533,0.3254,2.365,0.088,quiet,1.155
+nbi_MN_04515,0.3504,out_of_fold,watch,0.533,0.3254,-2.143,0.01,started recently,1.274
+nbi_LA_046004510303142,0.2558,out_of_fold,quiet,0.533,0.3254,-4.718,0.012,quiet,0.862
+nbi_OR_16358001C30298,0.165,out_of_fold,quiet,0.533,0.3254,-5.955,0.0,quiet,0.976
+nbi_CO_PARLCLN-0.8EB,0.599,out_of_fold,likely,0.533,0.3254,9.085,0.002,quiet,0.672
+nbi_IA_000000000604846,0.5246,out_of_fold,watch,0.533,0.3254,2.643,0.195,quiet,1.008
+nbi_CA_570735G,0.2186,out_of_fold,quiet,0.533,0.3254,-5.045,0.001,quiet,0.778
+nbi_WY_1570048P0000000,0.7197,out_of_fold,likely,0.533,0.3254,14.078,0.191,started recently,2.084
+nbi_OK_213560000000000,0.702,out_of_fold,likely,0.533,0.3254,16.193,0.002,quiet,1.118
+nbi_TX_201460002803127,0.431,out_of_fold,watch,0.533,0.3254,-1.241,0.258,quiet,0.811
+nbi_VA_000000000024173,0.2732,out_of_fold,quiet,0.533,0.3254,-5.109,0.216,quiet,1.13
+nbi_NM_000000000006908,0.2261,out_of_fold,quiet,0.533,0.3254,-6.567,0.193,quiet,0.928
+nbi_LA_023602830804297,0.1549,out_of_fold,quiet,0.533,0.3254,-6.306,0.0,quiet,0.923
+nbi_MA_B166029DLDOTNBI,0.5003,out_of_fold,watch,0.533,0.3254,1.878,0.138,quiet,1.083
+nbi_LA_022600051005871,0.1549,out_of_fold,quiet,0.533,0.3254,-6.233,0.0,quiet,0.841
+nbi_TX_210310AA0804001,0.5951,out_of_fold,likely,0.533,0.3254,7.011,0.084,quiet,1.122
+nbi_OH_2504766,0.8597,out_of_fold,likely,0.533,0.3254,15.544,1.0,active now,1.437
+nbi_TN_75SR0010033,0.0977,out_of_fold,quiet,0.533,0.3254,-8.783,0.0,quiet,1.003
+nbi_KY_019B00041L,0.2788,out_of_fold,quiet,0.533,0.3254,-5.285,0.365,quiet,0.857
+nbi_IA_000000000609090,0.2529,out_of_fold,quiet,0.533,0.3254,-4.217,0.001,quiet,0.995
+nbi_MS_SA4200000000027,0.2343,out_of_fold,quiet,0.533,0.3254,-4.068,0.0,quiet,1.15
+nbi_TX_252420003009042,0.2667,out_of_fold,quiet,0.533,0.3254,-3.217,0.0,quiet,0.669
+nbi_TX_151620051703015,0.481,out_of_fold,watch,0.533,0.3254,4.084,0.0,quiet,0.845
+nbi_WA_0002473A0000000,0.166,out_of_fold,quiet,0.533,0.3254,-5.946,0.0,quiet,0.679
+nbi_TX_102500009601097,0.553,out_of_fold,likely,0.533,0.3254,3.042,0.395,quiet,0.997
+nbi_MI_000000000003715,0.401,out_of_fold,watch,0.533,0.3254,-0.712,0.003,started recently,1.225
+nbi_NC_000000001450056,0.3078,out_of_fold,quiet,0.533,0.3254,-3.868,0.097,quiet,0.91
+nbi_LA_053700153100281,0.1976,out_of_fold,quiet,0.533,0.3254,-5.65,0.001,started recently,1.22
+nbi_OH_4601890,0.1331,out_of_fold,quiet,0.533,0.3254,-8.042,0.001,quiet,1.017
+nbi_KY_003B00007R,0.3101,out_of_fold,quiet,0.533,0.3254,-2.025,0.0,started recently,1.362
+nbi_WV_00000000035A074,0.1575,out_of_fold,quiet,0.533,0.3254,-7.015,0.0,quiet,0.902
+nbi_CO_F-16-LC,0.4367,out_of_fold,watch,0.533,0.3254,1.147,0.0,quiet,0.737
+nbi_TX_222400001806087,0.4091,out_of_fold,watch,0.533,0.3254,0.184,0.0,started recently,1.367
+nbi_IN_014170,0.0696,out_of_fold,quiet,0.533,0.3254,-13.599,0.0,quiet,0.972
+nbi_CA_55C0655,0.518,out_of_fold,watch,0.533,0.3254,2.319,0.189,quiet,0.727
+nbi_NH_013101100006800,0.2703,out_of_fold,quiet,0.533,0.3254,-4.275,0.007,quiet,1.088
+nbi_GA_000000012750180,0.4715,out_of_fold,watch,0.533,0.3254,1.177,0.025,quiet,0.922
+nbi_AZ_09816,0.363,out_of_fold,watch,0.533,0.3254,-1.254,0.0,quiet,0.665
+nbi_OH_1763636,0.1491,out_of_fold,quiet,0.533,0.3254,-9.044,0.028,quiet,0.961
+nbi_AZ_02089,0.2974,out_of_fold,quiet,0.533,0.3254,-2.862,0.0,quiet,1.152
+nbi_TN_38I00400023,0.0892,out_of_fold,quiet,0.533,0.3254,-10.954,0.0,quiet,0.936
+nbi_TX_130760026507071,0.2552,out_of_fold,quiet,0.533,0.3254,-4.199,0.001,quiet,0.719
+nbi_IN_4900644,0.236,out_of_fold,quiet,0.533,0.3254,-4.572,0.0,quiet,1.039
+nbi_MS_31000190380254B,0.2419,out_of_fold,quiet,0.533,0.3254,-4.326,0.0,quiet,0.899
+nbi_TX_111870017701090,0.0814,out_of_fold,quiet,0.533,0.3254,-11.381,0.0,quiet,0.96
+nbi_TX_180430296405026,0.7016,out_of_fold,likely,0.533,0.3254,7.242,1.0,completed,0.983
+nbi_MO_3784,0.5006,out_of_fold,watch,0.533,0.3254,1.138,0.234,quiet,0.888
+nbi_IL_044003000000000,0.1755,out_of_fold,quiet,0.533,0.3254,-10.044,0.344,quiet,1.016
+nbi_ID_000000000012774,0.5739,out_of_fold,likely,0.533,0.3254,3.066,0.675,started recently,1.198
+nbi_KS_413500781820C05,0.3024,out_of_fold,quiet,0.533,0.3254,-2.533,0.0,quiet,0.959
+nbi_CA_56C0071,0.6071,out_of_fold,likely,0.533,0.3254,1.229,1.0,completed,1.177
+nbi_AL_005757,0.1754,out_of_fold,quiet,0.533,0.3254,-6.563,0.001,quiet,0.953
+nbi_IL_072003700000000,0.2343,out_of_fold,quiet,0.533,0.3254,-4.965,0.003,started recently,1.19
+nbi_TN_06I00750028,0.3588,out_of_fold,watch,0.533,0.3254,-1.164,0.0,started recently,1.249
+nbi_SD_000000065000020,0.3679,out_of_fold,watch,0.533,0.3254,-2.759,0.239,quiet,1.014
+nbi_GA_000000005101700,0.5454,out_of_fold,likely,0.533,0.3254,3.458,0.2,started recently,1.495
+nbi_KY_010B00038L,0.2686,out_of_fold,quiet,0.533,0.3254,-3.444,0.0,quiet,1.101
+nbi_VA_000000000020328,0.3042,out_of_fold,quiet,0.533,0.3254,-2.577,0.0,quiet,1.12
+nbi_FL_130054,0.3752,out_of_fold,watch,0.533,0.3254,-1.287,0.002,quiet,1.155
+nbi_OK_192790000000000,0.3382,out_of_fold,watch,0.533,0.3254,-1.76,0.0,quiet,1.011
+nbi_NC_000000001830644,0.3107,out_of_fold,quiet,0.533,0.3254,-2.407,0.0,quiet,1.024
+nbi_FL_870472,0.6007,out_of_fold,likely,0.533,0.3254,3.048,0.982,active now,0.97
+nbi_TX_031690022403054,0.4225,out_of_fold,watch,0.533,0.3254,0.792,0.0,quiet,0.813
+nbi_AL_009371,0.461,out_of_fold,watch,0.533,0.3254,-1.097,0.578,completed,1.031
+nbi_OH_1202766,0.1012,out_of_fold,quiet,0.533,0.3254,-12.447,0.009,quiet,0.988
+nbi_CA_57C0028,0.1305,out_of_fold,quiet,0.533,0.3254,-7.806,0.0,quiet,0.622
+nbi_GA_000000003990020,0.4937,out_of_fold,watch,0.533,0.3254,0.614,0.338,quiet,0.967
+nbi_KY_118B00045R,0.1316,out_of_fold,quiet,0.533,0.3254,-7.738,0.0,quiet,1.015
+nbi_VA_000000000001014,0.2533,out_of_fold,quiet,0.533,0.3254,-3.999,0.0,quiet,0.927
+nbi_MO_14670,0.0983,out_of_fold,quiet,0.533,0.3254,-7.975,0.0,quiet,0.874
+nbi_OR_1644307000167,0.099,out_of_fold,quiet,0.533,0.3254,-6.927,0.0,quiet,0.92
+nbi_IA_000000000607590,0.3137,out_of_fold,quiet,0.533,0.3254,-2.191,0.0,quiet,1.144
+nbi_LA_034904550216772,0.386,out_of_fold,watch,0.533,0.3254,-1.223,0.004,quiet,0.976
+nbi_CA_532791,0.6282,out_of_fold,likely,0.533,0.3254,7.333,0.303,quiet,0.759
+nbi_LA_035104240535356,0.3007,out_of_fold,quiet,0.533,0.3254,-2.284,0.0,quiet,1.106
+nbi_OK_16639,0.7725,out_of_fold,likely,0.533,0.3254,16.566,0.399,quiet,1.029
+nbi_NE_S28301953,0.1378,out_of_fold,quiet,0.533,0.3254,-8.001,0.001,quiet,1.076
+nbi_ID_000000000018365,0.0643,out_of_fold,quiet,0.533,0.3254,-14.251,0.0,started recently,1.532
+nbi_CO_F-15-BL,0.7608,out_of_fold,likely,0.533,0.3254,12.415,0.972,started recently,0.806
+nbi_TX_180570237402416,0.454,out_of_fold,watch,0.533,0.3254,1.931,0.0,quiet,1.046
+nbi_CA_53C1881,0.2895,out_of_fold,quiet,0.533,0.3254,-3.07,0.0,quiet,0.917
+nbi_AL_015507,0.1435,out_of_fold,quiet,0.533,0.3254,-7.351,0.0,quiet,0.907
+nbi_OR_07758C01W00740,0.1833,out_of_fold,quiet,0.533,0.3254,-5.674,0.0,quiet,0.687
+nbi_HI_003000H10202705,0.4075,out_of_fold,watch,0.533,0.3254,-0.957,0.024,quiet,0.906
+nbi_VA_000000000014265,0.1148,out_of_fold,quiet,0.533,0.3254,-8.447,0.0,quiet,1.046
+nbi_IL_020312300000000,0.1117,out_of_fold,quiet,0.533,0.3254,-8.652,0.0,quiet,0.881
+nbi_NC_000000000350325,0.0767,out_of_fold,quiet,0.533,0.3254,-12.056,0.0,quiet,0.91
+nbi_AZ_07955,0.5099,out_of_fold,watch,0.533,0.3254,0.898,0.427,started recently,1.293
+nbi_VA_000000000007774,0.3418,out_of_fold,watch,0.533,0.3254,-2.37,0.009,started recently,1.263
+nbi_WA_0007882A0000000,0.1424,out_of_fold,quiet,0.533,0.3254,-5.709,0.0,quiet,1.04
+nbi_ID_000000000017035,0.5947,out_of_fold,likely,0.533,0.3254,5.033,0.396,started recently,2.023
+nbi_OH_1811991,0.5396,out_of_fold,likely,0.533,0.3254,2.154,0.465,quiet,1.03
+nbi_AL_011788,0.2115,out_of_fold,quiet,0.533,0.3254,-5.852,0.008,quiet,0.884
+nbi_FL_100293,0.1494,out_of_fold,quiet,0.533,0.3254,-5.416,0.0,quiet,0.975
+nbi_NC_000000000670051,0.1903,out_of_fold,quiet,0.533,0.3254,-4.448,0.0,quiet,0.981
+nbi_TX_191830006303075,0.2738,out_of_fold,quiet,0.533,0.3254,-4.106,0.004,quiet,1.03
+nbi_WA_0012659A0000000,0.0813,out_of_fold,quiet,0.533,0.3254,-7.981,0.0,quiet,0.657
+nbi_MI_000000000011147,0.3909,out_of_fold,watch,0.533,0.3254,1.256,0.0,quiet,1.147
+nbi_HI_003000920400013,0.1451,out_of_fold,quiet,0.533,0.3254,-5.539,0.0,quiet,0.963
+nbi_AL_015821,0.2215,out_of_fold,quiet,0.533,0.3254,-3.549,0.0,quiet,1.07
+nbi_OR_0035700301143,0.4072,out_of_fold,watch,0.533,0.3254,-0.839,0.013,quiet,1.041
+nbi_VA_000000000009052,0.2902,out_of_fold,quiet,0.533,0.3254,-1.777,0.0,quiet,1.098
+nbi_VA_000000000013466,0.1301,out_of_fold,quiet,0.533,0.3254,-6.508,0.0,quiet,0.976
+nbi_WA_0007401B0000000,0.2135,out_of_fold,quiet,0.533,0.3254,-3.977,0.0,quiet,0.609
+nbi_WV_00000000010A260,0.1751,out_of_fold,quiet,0.533,0.3254,-6.681,0.001,quiet,0.843
+nbi_WY_BET,0.3176,out_of_fold,quiet,0.533,0.3254,-2.957,0.004,quiet,1.083
+nbi_CA_53C0610R,0.2692,out_of_fold,quiet,0.533,0.3254,-2.507,0.0,quiet,0.861
+nbi_SC_000000000009396,0.2228,out_of_fold,quiet,0.533,0.3254,-3.772,0.0,quiet,1.087
+nbi_OK_205780000000000,0.5114,out_of_fold,watch,0.533,0.3254,0.7,0.533,completed,1.175
+nbi_UT_3C886,0.4795,out_of_fold,watch,0.533,0.3254,5.412,0.0,started recently,1.433
+nbi_VA_000000000022026,0.197,out_of_fold,quiet,0.533,0.3254,-4.445,0.0,quiet,1.017
+nbi_LA_046001220304641,0.2602,out_of_fold,quiet,0.533,0.3254,-5.12,0.143,quiet,0.861
+nbi_OK_231720000000000,0.3573,out_of_fold,watch,0.533,0.3254,-0.104,0.0,quiet,0.676
+nbi_WV_00000000039A116,0.3722,out_of_fold,watch,0.533,0.3254,-1.935,0.057,quiet,0.891
+nbi_NE_S48000378R,0.4584,out_of_fold,watch,0.533,0.3254,-1.279,0.64,active now,1.228
+nbi_MS_21000980211894A,0.4765,out_of_fold,watch,0.533,0.3254,0.116,0.288,quiet,0.787
+nbi_VA_000000000021962,0.3269,out_of_fold,watch,0.533,0.3254,-1.075,0.0,quiet,1.006
+nbi_IL_097000300000000,0.5339,out_of_fold,likely,0.533,0.3254,3.655,0.088,started recently,1.537
+nbi_TX_142270011313118,0.186,out_of_fold,quiet,0.533,0.3254,-4.664,0.0,quiet,0.918
+nbi_MO_3258,0.0813,out_of_fold,quiet,0.533,0.3254,-8.222,0.0,quiet,0.821
+nbi_TX_090500018401008,0.4079,out_of_fold,watch,0.533,0.3254,1.943,0.0,quiet,0.884
+nbi_DE_1587267,0.3406,out_of_fold,watch,0.533,0.3254,-3.206,0.177,quiet,0.979
+nbi_OK_224130000000000,0.239,out_of_fold,quiet,0.533,0.3254,-4.766,0.002,quiet,0.817
+nbi_TN_79I00550031,0.1859,out_of_fold,quiet,0.533,0.3254,-6.183,0.001,quiet,0.937
+nbi_OH_0701823,0.4536,out_of_fold,watch,0.533,0.3254,0.15,0.085,quiet,0.893
+nbi_CA_280137R,0.1944,out_of_fold,quiet,0.533,0.3254,-7.189,0.06,quiet,0.664
+nbi_MD_300000BCW594010,0.5451,out_of_fold,likely,0.533,0.3254,0.718,0.957,active now,1.193
+nbi_AR_000000000004778,0.1156,out_of_fold,quiet,0.533,0.3254,-6.843,0.0,quiet,0.974
+nbi_OR_0236304704947,0.1329,out_of_fold,quiet,0.533,0.3254,-6.117,0.0,quiet,0.897
+nbi_CA_57C0426,0.2566,out_of_fold,quiet,0.533,0.3254,-2.572,0.0,quiet,0.79
+nbi_TX_240720016701056,0.2579,out_of_fold,quiet,0.533,0.3254,-6.472,0.497,quiet,1.116
+nbi_AR_000000000003755,0.1493,out_of_fold,quiet,0.533,0.3254,-8.438,0.009,quiet,1.042
+nbi_MN_69102,0.3807,out_of_fold,watch,0.533,0.3254,-3.579,0.806,completed,0.756
+nbi_IA_000000000222560,0.7414,out_of_fold,likely,0.533,0.3254,11.726,0.875,completed,1.113
+nbi_MN_9098,0.4576,out_of_fold,watch,0.533,0.3254,-0.678,0.32,quiet,1.038
+nbi_LA_024504503606615,0.1585,out_of_fold,quiet,0.533,0.3254,-5.027,0.0,quiet,0.82
+nbi_IN_033180,0.1566,out_of_fold,quiet,0.533,0.3254,-5.074,0.0,quiet,0.928
+nbi_WV_00000000055A031,0.1927,out_of_fold,quiet,0.533,0.3254,-7.668,0.167,quiet,0.965
+nbi_CA_100151,0.1032,out_of_fold,quiet,0.533,0.3254,-6.913,0.0,quiet,0.734
+nbi_TX_022200237405291,0.516,out_of_fold,watch,0.533,0.3254,0.783,0.563,completed,0.951
+nbi_TX_022200106801445,0.3349,out_of_fold,watch,0.533,0.3254,-2.517,0.008,quiet,0.863
+nbi_OH_0202371,0.0075,out_of_fold,quiet,0.533,0.3254,-14.48,0.0,quiet,0.915
+nbi_TX_150150007212366,0.3268,out_of_fold,watch,0.533,0.3254,-0.699,0.0,quiet,0.954
+nbi_VA_000000000021732,0.5512,out_of_fold,likely,0.533,0.3254,1.945,0.662,started recently,1.093
+nbi_WA_0012643A0000000,0.4628,out_of_fold,watch,0.533,0.3254,-2.048,0.999,completed,0.964
+nbi_WY_FEV,0.4833,out_of_fold,watch,0.533,0.3254,2.278,0.007,started recently,1.19
+nbi_IA_000000000104340,0.5633,out_of_fold,likely,0.533,0.3254,4.687,0.156,quiet,0.956
+nbi_TX_022200106801214,0.3427,out_of_fold,watch,0.533,0.3254,-2.0,0.002,quiet,1.016
+nbi_LA_070601390401491,0.3393,out_of_fold,watch,0.533,0.3254,-3.866,0.36,quiet,0.776
+nbi_AL_014005,0.5282,out_of_fold,watch,0.533,0.3254,-0.308,0.997,completed,1.0
+nbi_LA_023604509016126,0.2107,out_of_fold,quiet,0.533,0.3254,-3.634,0.0,quiet,0.863
+nbi_MD_300000BCW535011,0.3199,out_of_fold,quiet,0.533,0.3254,-4.72,0.584,completed,0.954
+nbi_TX_161780007406169,0.6284,out_of_fold,likely,0.533,0.3254,6.139,0.636,started recently,1.324
+nbi_MO_2514,0.1888,out_of_fold,quiet,0.533,0.3254,-8.169,0.212,quiet,1.068
+nbi_TX_060690222401023,0.4115,out_of_fold,watch,0.533,0.3254,-0.04,0.001,quiet,0.607
+nbi_UT_2C630,0.3128,out_of_fold,quiet,0.533,0.3254,-3.624,0.088,quiet,1.043
+nbi_MS_11000200750177B,0.5581,out_of_fold,likely,0.533,0.3254,1.225,0.927,active now,1.066
+nbi_TX_121020027114256,0.2258,out_of_fold,quiet,0.533,0.3254,-3.245,0.0,quiet,1.057
+nbi_OK_243000000000000,0.331,out_of_fold,watch,0.533,0.3254,-3.255,0.121,started recently,1.475
+nbi_AZ_01093,0.1125,out_of_fold,quiet,0.533,0.3254,-10.004,0.001,quiet,0.929
+nbi_MO_11942,0.3765,out_of_fold,watch,0.533,0.3254,1.105,0.0,started recently,1.28
+nbi_TX_150150007208243,0.6071,out_of_fold,likely,0.533,0.3254,8.79,0.007,started recently,2.364
+nbi_OK_193620000000000,0.0922,out_of_fold,quiet,0.533,0.3254,-7.314,0.0,quiet,0.838
+nbi_TX_121020002802187,0.1844,out_of_fold,quiet,0.533,0.3254,-7.426,0.04,quiet,0.838
+nbi_IL_022009200000000,0.145,out_of_fold,quiet,0.533,0.3254,-5.257,0.0,quiet,0.0
+nbi_KS_999916900610471,0.2356,out_of_fold,quiet,0.533,0.3254,-3.033,0.0,quiet,0.934
+nbi_AR_000000000006303,0.1915,out_of_fold,quiet,0.533,0.3254,-7.255,0.052,quiet,1.04
+nbi_AR_0000000000H5700,0.3663,out_of_fold,watch,0.533,0.3254,-2.096,0.057,quiet,0.894
+nbi_WI_B15000400050000,0.3259,out_of_fold,watch,0.533,0.3254,-3.089,0.029,quiet,1.041
+nbi_MS_21000490660302A,0.1914,out_of_fold,quiet,0.533,0.3254,-8.966,0.359,quiet,0.82
+nbi_TX_022200000814259,0.5447,out_of_fold,likely,0.533,0.3254,3.273,0.223,quiet,0.779
+nbi_LA_625902790415671,0.3199,out_of_fold,quiet,0.533,0.3254,-4.188,0.294,quiet,0.909
+nbi_NM_000000000008818,0.0376,out_of_fold,quiet,0.533,0.3254,-10.46,0.0,quiet,1.144
+nbi_TX_240720016701096,0.8004,out_of_fold,likely,0.533,0.3254,15.358,0.939,completed,1.126
+nbi_AR_000000000006581,0.2839,out_of_fold,quiet,0.533,0.3254,-1.737,0.0,quiet,1.15
+nbi_LA_023600463101202,0.1847,out_of_fold,quiet,0.533,0.3254,-4.336,0.0,quiet,0.899
+nbi_VA_000000000012753,0.5634,out_of_fold,likely,0.533,0.3254,4.048,0.234,quiet,0.996
+nbi_NV_I1845W,0.1144,out_of_fold,quiet,0.533,0.3254,-6.351,0.0,quiet,0.959
+nbi_ID_000000000010360,0.3996,out_of_fold,watch,0.533,0.3254,-0.545,0.001,started recently,1.657
+nbi_TX_120200252302011,0.5094,out_of_fold,watch,0.533,0.3254,1.659,0.221,quiet,0.932
+nbi_MO_4660,0.3192,out_of_fold,quiet,0.533,0.3254,-6.088,0.999,completed,1.177
+nbi_IA_000000000036100,0.4454,out_of_fold,watch,0.533,0.3254,-1.338,0.498,quiet,0.989
+nbi_LA_625204530105242,0.4097,out_of_fold,watch,0.533,0.3254,-0.19,0.001,quiet,0.926
+nbi_KY_097B00076N,0.3078,out_of_fold,quiet,0.533,0.3254,-1.147,0.0,quiet,1.016
+nbi_OK_276730000000000,0.4398,out_of_fold,watch,0.533,0.3254,-0.181,0.049,quiet,1.154
+nbi_SC_000000000003740,0.2647,out_of_fold,quiet,0.533,0.3254,-5.396,0.245,quiet,0.983
+nbi_MO_2771,0.3867,out_of_fold,watch,0.533,0.3254,1.661,0.0,quiet,1.122
+nbi_CA_21C0013,0.3166,out_of_fold,quiet,0.533,0.3254,-0.89,0.0,quiet,0.495
+nbi_MS_21000720020482A,0.0458,out_of_fold,quiet,0.533,0.3254,-10.033,0.0,quiet,1.061
+nbi_TX_121020027115377,0.6559,out_of_fold,likely,0.533,0.3254,7.52,0.624,completed,0.82
+nbi_OH_1811088,0.0424,out_of_fold,quiet,0.533,0.3254,-10.77,0.0,quiet,0.79
+nbi_SC_000000000008528,0.1256,out_of_fold,quiet,0.533,0.3254,-6.197,0.0,quiet,0.857
+nbi_NH_017701570005800,0.1756,out_of_fold,quiet,0.533,0.3254,-4.723,0.0,quiet,0.913
+nbi_MI_000000000009988,0.2461,out_of_fold,quiet,0.533,0.3254,-2.873,0.0,quiet,0.872
+nbi_FL_100473,0.3883,out_of_fold,watch,0.533,0.3254,-0.997,0.002,started recently,1.673
+nbi_OK_158620000000000,0.2539,out_of_fold,quiet,0.533,0.3254,-4.507,0.002,quiet,0.943
+nbi_WV_00000000006A222,0.4024,out_of_fold,watch,0.533,0.3254,-0.649,0.002,quiet,0.717
+nbi_IL_022997000000000,0.5594,out_of_fold,likely,0.533,0.3254,5.354,0.041,quiet,0.0
+nbi_NE_SS56A00115,0.5408,out_of_fold,likely,0.533,0.3254,3.541,0.167,quiet,0.91
+nbi_TX_180610019503133,0.2702,out_of_fold,quiet,0.533,0.3254,-2.154,0.0,quiet,0.937
+nbi_IN_4900294,0.4235,out_of_fold,watch,0.533,0.3254,3.072,0.0,started recently,1.247
+nbi_WV_00000000017A106,0.3006,out_of_fold,quiet,0.533,0.3254,-3.332,0.004,quiet,0.845
+nbi_OK_193640000000000,0.4895,out_of_fold,watch,0.533,0.3254,-0.254,0.591,completed,0.894
+nbi_IA_000000000603970,0.3552,out_of_fold,watch,0.533,0.3254,-3.367,0.387,started recently,1.203
+nbi_CA_100289,0.5203,out_of_fold,watch,0.533,0.3254,2.279,0.201,quiet,0.841
+nbi_IL_016984700000000,0.2826,out_of_fold,quiet,0.533,0.3254,-6.115,0.73,completed,0.89
+nbi_KS_000000000630520,0.2778,out_of_fold,quiet,0.533,0.3254,-1.962,0.0,quiet,1.057
+nbi_IN_023305,0.169,out_of_fold,quiet,0.533,0.3254,-7.271,0.003,quiet,0.981
+nbi_MO_19348,0.167,out_of_fold,quiet,0.533,0.3254,-4.88,0.0,quiet,1.143
+nbi_WV_00000000023A253,0.1486,out_of_fold,quiet,0.533,0.3254,-5.3,0.0,quiet,0.802
+nbi_TX_151620237302022,0.3382,out_of_fold,watch,0.533,0.3254,-0.511,0.0,quiet,0.965
+nbi_OK_236500000000000,0.5925,out_of_fold,likely,0.533,0.3254,4.561,0.448,quiet,0.864
+nbi_OH_3530248,0.1951,out_of_fold,quiet,0.533,0.3254,-8.371,0.298,quiet,1.131
+nbi_MO_3168,0.2527,out_of_fold,quiet,0.533,0.3254,-6.749,0.541,completed,0.775
+nbi_CA_532793R,0.3595,out_of_fold,watch,0.533,0.3254,-3.019,0.234,quiet,0.781
+nbi_TX_121020AA5775023,0.716,out_of_fold,likely,0.533,0.3254,11.441,0.615,completed,0.95
+nbi_AL_011925,0.2646,out_of_fold,quiet,0.533,0.3254,-2.281,0.0,quiet,1.015
+nbi_AR_0000000000A3126,0.0323,out_of_fold,quiet,0.533,0.3254,-11.453,0.0,started recently,1.419
+nbi_TX_201810128401009,0.5801,out_of_fold,likely,0.533,0.3254,3.595,0.569,completed,0.934
+nbi_MN_23012,0.3346,out_of_fold,watch,0.533,0.3254,-4.88,0.86,completed,0.975
+nbi_TX_1805709J3480006,0.3705,out_of_fold,watch,0.533,0.3254,-3.241,0.51,completed,1.025
+nbi_SC_000000000007114,0.1346,out_of_fold,quiet,0.533,0.3254,-5.726,0.0,quiet,0.904
+nbi_FL_720514,0.2732,out_of_fold,quiet,0.533,0.3254,-2.041,0.0,quiet,1.038
+nbi_CA_530609,0.1974,out_of_fold,quiet,0.533,0.3254,-4.134,0.0,quiet,0.775
+nbi_AL_013645,0.1964,out_of_fold,quiet,0.533,0.3254,-4.157,0.0,quiet,0.963
+nbi_OR_02061A01E02203,0.3,out_of_fold,quiet,0.533,0.3254,-3.557,0.015,quiet,0.85
+nbi_MT_P00052049+01981,0.5284,out_of_fold,watch,0.533,0.3254,0.762,0.738,completed,0.865
+nbi_IA_000000000103070,0.4226,out_of_fold,watch,0.533,0.3254,-0.272,0.01,quiet,1.069
+nbi_CA_540548L,0.1967,out_of_fold,quiet,0.533,0.3254,-5.57,0.001,quiet,0.878
+portal_north,0.8193,full_model,likely,0.533,0.3254,15.037,1.0,active now,1.407
+newark_bay,0.4036,full_model,watch,0.533,0.3254,-1.097,0.026,quiet,0.979
+basilone_raritan,0.7256,full_model,likely,0.533,0.3254,11.395,0.748,active now,1.202
+i95_delaware,0.5307,full_model,watch,0.533,0.3254,0.331,0.884,completed,0.777
+route50_capemay,0.2042,full_model,quiet,0.533,0.3254,-3.985,0.0,quiet,0.869
+route82_rahway,0.0389,full_model,quiet,0.533,0.3254,-10.755,0.0,quiet,1.022
+route208_fairlawn,0.1499,full_model,quiet,0.533,0.3254,-5.205,0.0,quiet,0.762
+goethals_bridge,0.8608,full_model,likely,0.533,0.3254,18.819,1.0,completed,0.782
+bayonne_bridge,0.6512,full_model,likely,0.533,0.3254,5.274,0.995,completed,0.781
+kosciuszko_bridge,0.567,full_model,likely,0.533,0.3254,1.519,0.968,completed,0.911
+mario_cuomo_bridge,0.7339,full_model,likely,0.533,0.3254,15.524,0.14,quiet,0.406
+lga_terminal_b,0.5635,full_model,likely,0.533,0.3254,2.42,0.68,completed,0.623
+jfk_terminal_one,0.2965,full_model,quiet,0.533,0.3254,-3.456,0.007,started recently,2.417
+ewr_terminal_a,0.6288,full_model,likely,0.533,0.3254,14.194,0.0,started recently,1.339
+hudson_tunnel_tonnelle,0.4895,full_model,watch,0.533,0.3254,1.218,0.146,quiet,1.161
+hudson_yards,0.7156,full_model,likely,0.533,0.3254,13.043,0.259,quiet,0.925
+willets_point,0.5921,full_model,likely,0.533,0.3254,7.808,0.01,started recently,2.17
+ubs_arena_belmont,0.6037,full_model,likely,0.533,0.3254,5.053,0.507,completed,0.867
+hunts_point,0.4157,full_model,watch,0.533,0.3254,-2.113,0.576,active now,1.263
+route72_manahawkin,0.6944,full_model,likely,0.533,0.3254,7.017,1.0,completed,0.866
+liberty_state_park,0.3958,full_model,watch,0.533,0.3254,-1.486,0.073,started recently,1.391
+direct_connection_bellmawr,0.6654,full_model,likely,0.533,0.3254,7.878,0.646,completed,0.951
+nj_wind_port,0.8553,full_model,likely,0.533,0.3254,22.164,0.773,completed,1.077
+paulsboro_port,0.5127,full_model,watch,0.533,0.3254,-0.198,0.842,completed,1.171
+i95_cap_philly,0.2929,full_model,quiet,0.533,0.3254,-2.29,0.0,started recently,1.342
+mill_basin_bridge,0.8112,full_model,likely,0.533,0.3254,14.377,1.0,completed,0.892
+gowanus_canal,0.4925,full_model,watch,0.533,0.3254,-0.931,0.884,active now,1.223
+american_dream,0.1859,full_model,quiet,0.533,0.3254,-6.089,0.001,quiet,0.79
+port_newark,0.8428,full_model,likely,0.533,0.3254,19.907,0.882,completed,0.706
+fresh_kills_park,0.213,full_model,quiet,0.533,0.3254,-5.111,0.001,quiet,1.046
+dc_n14156477686,0.6239,full_model,likely,0.533,0.3254,4.158,0.955,active now,2.168
+dc_w435817145,0.5839,full_model,likely,0.533,0.3254,6.517,0.063,quiet,0.528
+dc_w596690175,0.5948,full_model,likely,0.533,0.3254,7.512,0.027,quiet,0.804
+dc_w649365751,0.7089,full_model,likely,0.533,0.3254,13.889,0.127,quiet,1.018
+dc_w667573133,0.8846,full_model,likely,0.533,0.3254,23.039,0.992,completed,0.692
+dc_w693381106,0.7156,full_model,likely,0.533,0.3254,8.241,1.0,active now,0.538
+dc_w693385812,0.9383,full_model,likely,0.533,0.3254,31.678,1.0,completed,1.08
+dc_w696985482,0.5679,full_model,likely,0.533,0.3254,5.773,0.043,quiet,1.152
+dc_w701923202,0.8605,full_model,likely,0.533,0.3254,19.46,0.999,completed,0.401
+dc_w701923204,0.5693,full_model,likely,0.533,0.3254,4.134,0.267,quiet,0.746
+dc_w701924664,0.8441,full_model,likely,0.533,0.3254,18.251,0.997,completed,0.932
+dc_w701929066,0.8656,full_model,likely,0.533,0.3254,19.667,1.0,completed,0.613
+dc_w701930920,0.672,full_model,likely,0.533,0.3254,6.634,0.989,completed,0.742
+dc_w701930929,0.917,full_model,likely,0.533,0.3254,25.67,1.0,completed,0.773
+dc_w701931820,0.8669,full_model,likely,0.533,0.3254,20.478,0.995,completed,0.847
+dc_w708916484,0.7324,full_model,likely,0.533,0.3254,9.741,0.999,active now,1.322
+dc_w744496741,0.388,full_model,watch,0.533,0.3254,-3.147,0.685,completed,1.127
+dc_w793087858,0.8553,full_model,likely,0.533,0.3254,20.144,0.977,completed,0.483
+dc_w793622740,0.4699,full_model,watch,0.533,0.3254,1.061,0.033,quiet,0.821
+dc_w796933516,0.6537,full_model,likely,0.533,0.3254,6.883,0.777,active now,1.89
+dc_w817338831,0.9375,full_model,likely,0.533,0.3254,30.292,1.0,completed,0.544
+dc_w844374689,0.7017,full_model,likely,0.533,0.3254,8.282,0.988,completed,0.611
+dc_w852039781,0.8978,full_model,likely,0.533,0.3254,23.98,0.998,completed,0.608
+dc_w886330269,0.8788,full_model,likely,0.533,0.3254,22.903,0.979,completed,0.717
+dc_w897226569,0.9307,full_model,likely,0.533,0.3254,28.04,1.0,active now,1.298
+dc_w909455922,0.9373,full_model,likely,0.533,0.3254,30.353,1.0,active now,1.274
+dc_w930849744,0.7558,full_model,likely,0.533,0.3254,13.787,0.665,completed,0.731
+dc_w958662382,0.4398,full_model,watch,0.533,0.3254,-1.566,0.545,completed,1.004
+dc_w984953813,0.728,full_model,likely,0.533,0.3254,12.777,0.473,started recently,1.282
+dc_w990537857,0.9267,full_model,likely,0.533,0.3254,28.679,0.999,completed,1.096
+dc_w990537858,0.8016,full_model,likely,0.533,0.3254,20.65,0.229,started recently,1.559
+dc_w996723585,0.6955,full_model,likely,0.533,0.3254,16.307,0.001,quiet,0.581
+dc_w996899488,0.8474,full_model,likely,0.533,0.3254,17.355,1.0,active now,0.933
+dc_w996899489,0.8229,full_model,likely,0.533,0.3254,16.893,0.98,completed,0.801
+dc_w1000784035,0.7703,full_model,likely,0.533,0.3254,11.793,1.0,completed,0.882
+dc_w1003348567,0.7365,full_model,likely,0.533,0.3254,11.726,0.803,completed,0.545
+dc_w1020877488,0.8875,full_model,likely,0.533,0.3254,31.428,0.579,completed,0.57
+dc_w1025002889,0.8365,full_model,likely,0.533,0.3254,25.908,0.2,started recently,1.578
+dc_w1059036248,0.9431,full_model,likely,0.533,0.3254,33.033,1.0,active now,1.039
+dc_w1064211366,0.8542,full_model,likely,0.533,0.3254,18.189,1.0,completed,0.938
+dc_w1088203906,0.1073,full_model,quiet,0.533,0.3254,-12.321,0.017,quiet,1.087
+dc_w1088241977,0.8523,full_model,likely,0.533,0.3254,22.461,0.697,completed,0.888
+dc_w1090837713,0.5852,full_model,likely,0.533,0.3254,4.311,0.401,started recently,1.349
+dc_w1128589933,0.8878,full_model,likely,0.533,0.3254,21.728,1.0,completed,0.815
+dc_w1134911640,0.9186,full_model,likely,0.533,0.3254,25.555,1.0,active now,0.478
+dc_w1181391921,0.662,full_model,likely,0.533,0.3254,5.476,0.999,completed,0.82
+dc_w1188680255,0.5427,full_model,likely,0.533,0.3254,3.261,0.219,quiet,0.846
+dc_w1188691868,0.4071,full_model,watch,0.533,0.3254,-0.525,0.002,quiet,1.124
+dc_w1188691869,0.7415,full_model,likely,0.533,0.3254,9.587,1.0,completed,1.001
+dc_w1252196797,0.7081,full_model,likely,0.533,0.3254,7.872,0.999,completed,0.778
+dc_w1252196815,0.9513,full_model,likely,0.533,0.3254,42.295,1.0,completed,0.701
+dc_w1252196826,0.9255,full_model,likely,0.533,0.3254,27.718,1.0,active now,2.579
+dc_w1276518684,0.5589,full_model,likely,0.533,0.3254,1.734,0.81,active now,1.252
+dc_w1280340214,0.8229,full_model,likely,0.533,0.3254,15.319,1.0,completed,1.071
+dc_w1280340217,0.6552,full_model,likely,0.533,0.3254,8.77,0.318,quiet,0.778
+dc_w1287260556,0.7236,full_model,likely,0.533,0.3254,8.562,1.0,active now,3.021
+dc_w1304357577,0.1239,full_model,quiet,0.533,0.3254,-12.17,0.109,quiet,1.105
+dc_w1319637945,0.8967,full_model,likely,0.533,0.3254,22.587,1.0,active now,1.559
+dc_w1333205263,0.9488,full_model,likely,0.533,0.3254,35.712,1.0,active now,1.239
+dc_w1343764881,0.6382,full_model,likely,0.533,0.3254,6.244,0.734,active now,1.617
+dc_w1344901567,0.8163,full_model,likely,0.533,0.3254,14.67,1.0,active now,4.098
+dc_w1443922535,0.6893,full_model,likely,0.533,0.3254,10.675,0.4,started recently,2.276
+dc_w1447029365,0.9081,full_model,likely,0.533,0.3254,23.815,1.0,active now,4.133
+dc_w1460776174,0.9056,full_model,likely,0.533,0.3254,23.733,1.0,active now,4.553
+dc_w1464257783,0.8906,full_model,likely,0.533,0.3254,21.749,1.0,active now,3.337
+dc_w1482076328,0.7205,full_model,likely,0.533,0.3254,11.044,0.742,active now,2.257
+dc_w1509985717,0.762,full_model,likely,0.533,0.3254,12.606,0.949,started recently,3.467
+dc_w1510517638,0.8899,full_model,likely,0.533,0.3254,21.683,1.0,active now,2.615
+dc_w1510517640,0.7503,full_model,likely,0.533,0.3254,15.069,0.34,started recently,2.642
+dc_w1510517642,0.5095,full_model,watch,0.533,0.3254,2.23,0.15,started recently,2.891
+dc_w1543296494,0.9182,full_model,likely,0.533,0.3254,26.255,1.0,active now,4.846
+dc_w1544360247,0.6193,full_model,likely,0.533,0.3254,9.533,0.008,started recently,1.978
+dc_w1560626428,0.8925,full_model,likely,0.533,0.3254,22.277,1.0,active now,2.278
+dc_w1560627883,0.8968,full_model,likely,0.533,0.3254,22.951,1.0,active now,2.461
+dc_w1560822517,0.9151,full_model,likely,0.533,0.3254,25.295,1.0,active now,4.224
+dc_n7985753364,0.1487,full_model,quiet,0.533,0.3254,-5.562,0.0,quiet,0.977
+dc_n9669639033,0.5961,full_model,likely,0.533,0.3254,4.481,0.524,started recently,1.178
+dc_w45583037,0.4353,full_model,watch,0.533,0.3254,-1.329,0.35,quiet,0.84
+dc_w45776978,0.1857,full_model,quiet,0.533,0.3254,-6.3,0.001,quiet,1.107
+dc_w46831933,0.0171,full_model,quiet,0.533,0.3254,-16.567,0.0,quiet,1.166
+dc_w52094270,0.5768,full_model,likely,0.533,0.3254,3.669,0.502,completed,1.043
+dc_w79158387,0.083,full_model,quiet,0.533,0.3254,-9.831,0.0,quiet,0.895
+dc_w79298926,0.2438,full_model,quiet,0.533,0.3254,-4.882,0.008,quiet,0.873
+dc_w79818498,0.4944,full_model,watch,0.533,0.3254,0.192,0.454,quiet,0.98
+dc_w221897579,0.3052,full_model,quiet,0.533,0.3254,-1.589,0.0,quiet,0.842
+dc_w224100721,0.6876,full_model,likely,0.533,0.3254,7.026,0.998,completed,1.038
+dc_w225745958,0.3131,full_model,quiet,0.533,0.3254,-3.921,0.15,quiet,1.147
+dc_w234722029,0.4716,full_model,watch,0.533,0.3254,-1.097,0.709,started recently,1.307
+dc_w251716311,0.1329,full_model,quiet,0.533,0.3254,-8.944,0.003,quiet,0.931
+dc_w251716328,0.38,full_model,watch,0.533,0.3254,-4.086,0.983,completed,1.142
+dc_w258343744,0.3022,full_model,quiet,0.533,0.3254,-1.71,0.0,quiet,1.133
+dc_w262058094,0.5075,full_model,watch,0.533,0.3254,1.236,0.271,started recently,2.154
+dc_w273895868,0.1872,full_model,quiet,0.533,0.3254,-7.654,0.111,quiet,1.057
+dc_w273896089,0.3373,full_model,watch,0.533,0.3254,-2.057,0.001,quiet,1.016
+dc_w298242260,0.233,full_model,quiet,0.533,0.3254,-3.352,0.0,quiet,1.04
+dc_w299927846,0.0722,full_model,quiet,0.533,0.3254,-8.49,0.0,quiet,1.02
+dc_w299929061,0.3157,full_model,quiet,0.533,0.3254,-5.165,0.801,active now,1.326
+dc_w300969614,0.5035,full_model,watch,0.533,0.3254,3.575,0.002,quiet,0.924
+dc_w300969617,0.0921,full_model,quiet,0.533,0.3254,-7.59,0.0,quiet,1.035
+dc_w368724474,0.2478,full_model,quiet,0.533,0.3254,-2.928,0.0,quiet,0.901
+dc_w460053030,0.2556,full_model,quiet,0.533,0.3254,-4.615,0.005,quiet,0.87
+dc_w460059465,0.3576,full_model,watch,0.533,0.3254,-2.001,0.014,quiet,1.074
+dc_w544596573,0.529,full_model,watch,0.533,0.3254,3.402,0.086,quiet,0.739
+dc_w649319778,0.1477,full_model,quiet,0.533,0.3254,-5.467,0.0,quiet,0.785
+dc_w1269259655,0.6565,full_model,likely,0.533,0.3254,10.704,0.099,quiet,1.015
+dc_w1521913706,0.3539,full_model,watch,0.533,0.3254,-1.739,0.001,started recently,3.535
+dc_w59294476,0.1197,full_model,quiet,0.533,0.3254,-13.526,0.137,quiet,0.824
+dc_w380282154,0.1471,full_model,quiet,0.533,0.3254,-6.858,0.0,quiet,0.862
+dc_w701924667,0.6885,full_model,likely,0.533,0.3254,11.978,0.192,quiet,0.586
+dc_w882977350,0.7937,full_model,likely,0.533,0.3254,18.659,0.381,quiet,0.722
+dc_w1227614670,0.8971,full_model,likely,0.533,0.3254,24.94,0.986,completed,0.85
+dc_w1344901575,0.7974,full_model,likely,0.533,0.3254,14.469,0.991,completed,0.822
+dc_w1381994242,0.6164,full_model,likely,0.533,0.3254,6.641,0.304,started recently,2.103
+dc_w1443922527,0.903,full_model,likely,0.533,0.3254,23.593,1.0,active now,4.728
+dc_w1544103415,0.9303,full_model,likely,0.533,0.3254,28.945,1.0,started recently,3.403
+dc_w1561771299,0.8968,full_model,likely,0.533,0.3254,24.584,0.993,active now,4.168
+dc_w1568279137,0.7003,full_model,likely,0.533,0.3254,11.252,0.427,started recently,5.159
+dc_w1568615857,0.8491,full_model,likely,0.533,0.3254,13.873,1.0,active now,4.527

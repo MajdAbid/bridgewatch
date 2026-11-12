@@ -1,0 +1,538 @@
+[
+ {
+  "site": "nbi_NY_000000001047940",
+  "name": "NY Route 410 bridge over Black River (Denmark/Croghan, Lewis County)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": null,
+  "end": null,
+  "evidence": "Governor's April 3, 2026 announcement says work is underway on a $24 million project to replace the NY 410 bridge over the Black River.",
+  "sources": [
+   "https://www.governor.ny.gov/news/governor-hochul-announces-24-million-bridge-replacement-project-state-route-410-lewis-county"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_201810AA0118001",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No dated source found for the Port Terminal Rd bridge over KCS RR; a port trade article describes a 1,633 ft elevated bridge over a rail yard but does not name the road.",
+  "sources": [
+   "https://online.flippingbook.com/view/294056416/37/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_CT_01266A",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for an I-91 southbound bridge over the Farmington River; results covered unrelated CTDOT projects.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_CT_01469A",
+  "name": "Dutch Point Viaduct (I-91 NB, Bridge 01469A, Hartford)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2017-04-01",
+  "end": null,
+  "evidence": "CTDOT rehabilitation of Bridge 01469A (I-91 NB over Park River Conduit and CT Southern RR) is expected to begin April 1, 2017; end not stated.",
+  "sources": [
+   "https://portal.ct.gov/dot/ctdot-construction-advisories/2017/rehabilitation-of-bridge-01469a-and-01469c-dutch-point-viaduct-in-hartford"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NY_000000003300010",
+  "name": "Bayville Bridge (West Shore Rd over Mill Neck Creek)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2021",
+  "end": null,
+  "evidence": "Project pages describe a rehabilitation of the Bayville drawbridge; one says construction began in 2021 with completion targeted for summer 2023, and no 2024 work was found.",
+  "sources": [
+   "https://lkbinc.vertexeng.com/projects/bayville-bridge-rehabilitation",
+   "https://www.hardestyhanover.com/projects/bayville-bascule-bridge/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_IA_000000000700870",
+  "name": "IA 141 flyover at I-35/I-80/IA 141 interchange (Polk County)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2019",
+  "end": null,
+  "evidence": "ENR (Nov 2019) reports the I-35/80/IA 141 interchange project advancing through later construction stages, with a new IA 141 flyover ramp; 2019 completion date given there is outdated.",
+  "sources": [
+   "https://digital.bnpmedia.com/article/Innovative+Solution+for+Interstate+System+Improvements/3536718/636127/article.html",
+   "https://cms.permits.performance.gov/permitting-project/dot-projects/i-35i-80ia141-interchange"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000020986",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No dated source found for PA 23 over the Conestoga River; only a PennDOT inspection notice for the East Walnut St bridge with no work details.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NY_000000001012739",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2023 bridge work found on NY 352 at I-86/NY 17 in Corning; results covered a different I-86 bridge and a 2026 pavement project.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_UT_1C1074",
+  "name": "SR-177 bridge over SR-67, UPRR and UTA (West Davis)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2024",
+  "evidence": "Bridge inventory record lists this SR-177 structure over SR-67, UPRR and UTA as built in 2024; no construction news found.",
+  "sources": [
+   "https://bridgecondition.com/bridge/utah/ut-1c1074"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_VA_000000000030718",
+  "name": "Atkinson Boulevard bridge over I-64 and CSX (Newport News)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2017",
+  "end": "2020-12-08",
+  "evidence": "Construction of the Atkinson Boulevard extension got underway in 2017; ribbon-cutting was held December 8, 2020 and the road opened.",
+  "sources": [
+   "https://www.wavy.com/news/local-news/newport-news/newport-news-to-hold-drive-in-ribbon-cutting-ceremony-for-opening-of-new-atkinson-boulevard/amp/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_NJ_3800099",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Contractor listing covers Newark airport bridges N61-N63 and Earhart Dr roadway work, but gives no dates for this approach bridge.",
+  "sources": [
+   "https://www.conticivil.com/?p=126"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_LA_612404500712132",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for an I-10 span over the UP railroad in Baton Rouge; results covered a KCS crossing and the 2023-2026 I-10 widening.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121020002713583",
+  "name": "I-610 / I-69 West Loop interchange, Connector B (I-610 NB to I-69 SB)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2018",
+  "end": "2021-03",
+  "evidence": "TxDOT presentation says Connector B (I-610 NB to I-69 SB) was completed March 2021 within the 2018-2024 interchange reconstruction.",
+  "sources": [
+   "https://www.txdot.gov/content/dam/docs/construction/2024-conference-pres/2024-cst-track-9a-610at69-revised-lessons-learned.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_WI_B70040500000000",
+  "name": "US 10/WIS 441 ramp at I-41 interchange (Fox Crossing/Appleton)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2014",
+  "end": "2018",
+  "evidence": "US 10/WIS 441 project began 2014; the missing I-41 interchange ramps opened in 2018, a year ahead of schedule.",
+  "sources": [
+   "https://www.wbay.com/content/news/Ribbon-cutting-marks-opening-of-Highway-10441--I-41-interchange-ramps--487954081.html",
+   "https://www.roadsbridges.com/asphalt/highway-construction/news/10650374/us-10sh-441-construction-in-wisconsin-to-be-completed-a-year-early"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NY_000000004051012",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No replacement found for NY 481 over Bonstead Rd and the Oneida River; a 2025 safety project on NY 481 covers a different stretch.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000023878",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2022 work found on SR 309 over the SR 2022 railroads in Wilkes-Barre; results only showed a 2026-announced Susquehanna River bridge project.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_FL_130112",
+  "name": "I-275 SB to I-75 NB ramp bridge, Manatee County (FDOT 436299-1)",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": "2018-07",
+  "end": "2020-05",
+  "evidence": "Deck replacement on the I-275 SB to I-75 NB ramp began late July 2018; FDOT project page lists completion in May 2020.",
+  "sources": [
+   "https://fdottampabay.com/project/438/436299-1-52-01",
+   "https://www.abcactionnews.com/news/driving-tampa-bay-forward/i-75-ramp-in-manatee-co-to-close-for-10-months-for-construction-project"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_871181",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Searches found only an FIU pedestrian bridge over SW 8th St at SW 109th Ave, not this 2.3 km SR-90 structure; no dated record found.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_101080064605311",
+  "name": "SH 198 bridge over Clear Creek (Henderson County)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": null,
+  "evidence": "Local TxDOT roundups describe a $30.4M SH 198 Clear Creek bridge job with northbound bridge work; finish slipped from fall 2023 to fall 2024; the roundups are dated by month and day only.",
+  "sources": [
+   "https://hannigansnotebook.substack.com/p/txdot-update-for-the-week-of-nov"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_CA_440032R",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2023 Caltrans reconstruction found for US 101 over the Salinas River; results covered other Monterey County projects.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_010920004702686",
+  "name": "US 75 bridge at Lamar/Houston/Washington St (Sherman)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": null,
+  "end": "2024-01",
+  "evidence": "A May 2023 KXII report says the US 75 Sherman project, including the Lamar to Washington St stretch, was expected to finish in January 2024.",
+  "sources": [
+   "https://www.kxii.com/2023/05/03/highway-75-construction-sees-new-expected-completion-date"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000002419",
+  "name": "Larimer Avenue bridge over Washington Blvd (Pittsburgh)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "City project plans full replacement of this 1912 arch; a Feb 2023 PennDOT listing gave a July 2025 letting date, and no confirmed construction found.",
+  "sources": [
+   "https://engage.pittsburghpa.gov/larimer-ave-bridge-project"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_VA_000000000031297",
+  "name": "Hampton Roads Bridge-Tunnel I-64 north trestle / EB approach",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "ongoing",
+  "evidence": "In May 2024 eastbound I-64 traffic was moved onto a newly built eastbound trestle, with the old north trestle to be demolished; project completion expected August 2027.",
+  "sources": [
+   "https://13newsnow.com/article/traffic/major-traffic-shift-coming-interstate-64-eastbound-lanes-hrbt/291-72ed2d2d-44b5-4122-8801-6afbfb6fb9ce",
+   "https://news.yahoo.com/changes-64-east-hrbt-begin-202000290.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_PA_000000000000836",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2019 reconstruction found for SR 65 over Spruce Run; results showed a 2025 repair and 2026 replacement of a different SR 65 bridge over Connoquenessing Creek.",
+  "sources": [
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2026/route-65-bridge-over-connoquenessing-creek-replacement-work-exte"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000055031",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a 2018 new I-95 southbound bridge near I-276; results were routine PennDOT repair notices and an undated interchange project.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_LA_040900000040337",
+  "name": "I-49 / I-220 interchange, Shreveport (I-49 North Segment K Phase 2)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2014",
+  "end": "2018-10-17",
+  "evidence": "The $142M I-49 North Segment K Phase 2 project began in 2014 and the new I-49/I-220 interchange was ribbon-cut October 17, 2018.",
+  "sources": [
+   "https://www.kedm.org/news/2018-10-18/new-i-49-interchange-at-i-220-officially-opens"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_NY_000000001054972",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2019 reconstruction found for Route 17 over the Beaver Kill at Cook Falls Rd; BridgeLookup records list 1968 built, 1993 reconstructed, in a different county.",
+  "sources": [
+   "https://bridgelookup.com/bridge/rte-17-over-cr-17-beaver-kill-355894"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121020005008476",
+  "name": "SH 6 / FM 1960 flyover over US 290 and UP railroad (Houston)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2019",
+  "end": null,
+  "evidence": "TxDOT crews built the SH 6/FM 1960 bridge over US 290 in 2019; demolition wrapped up around end of 2019 and opening was projected for December 2020, not confirmed.",
+  "sources": [
+   "https://abc13.com/post/7-years-of-traffic-nightmares-nearly-over-for-290-drivers/3036129/",
+   "https://communityimpact.com/cy-fair/txdot-hwy-6-bridge-construction-to-run-through-late-2020/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_121700351007325",
+  "name": "SH 99 Grand Parkway bridge over Peach Creek (Segments H, I-1, I-2)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2022",
+  "evidence": "Grand Parkway Segments H/I-1/I-2 were under construction with openings planned for spring 2022; the Peach Creek crossing itself was not confirmed in any source.",
+  "sources": [
+   "https://bluebonnetnews.com/2019/11/25/grand-parkway-in-liberty-and-montgomery-counties-still-set-for-spring-2022-opening"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000005556",
+  "name": "Route 36 bridge over Norfolk Southern / Everett RR (Hollidaysburg)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2023-08-14",
+  "end": "2023-11",
+  "evidence": "PennDOT says Charles J. Merlo began work on the Route 36 railroad structure on August 14, 2023 with a $2.6M job expected to finish by mid-November 2023 (completion not confirmed).",
+  "sources": [
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-9/2023/bridge-improvements-project-on-route-36-will-start-in-blair-county"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NJ_3800072",
+  "name": "New Goethals Bridge, westbound span",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2013",
+  "end": "2018-05-21",
+  "evidence": "The westbound span of the new Goethals Bridge opened to traffic on May 21, 2018, after the project began in 2013.",
+  "sources": [
+   "https://www.nj.gov/governor/news/news/562018/approved/20180517f_bridge.shtml",
+   "https://ny1.com/nyc/all-boroughs/news/2018/05/18/second-span-of-new-goethals-bridge-opens-monday"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_KS_999923500878201",
+  "name": "I-235 / US 54 Kellogg interchange ramps, Wichita (over Wichita Valley Floodway)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": null,
+  "end": "2019",
+  "evidence": "Interstate guide says work on the Kellogg/West St interchange with I-235 ramps wrapped up in summer 2019; the specific NB-to-WB ramp was not confirmed.",
+  "sources": [
+   "https://www.interstate-guide.com/i-235-ks/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_150150002407321",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2019 construction found for the SB Loop 1604 to EB US 90 bridge; TxDOT pages list a proposed flyover with no construction date.",
+  "sources": [
+   "https://www.txdot.gov/projects/projects-studies/san-antonio/loop-1604-from-us90-to-fm1957-potranco-road.html"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_CA_18C0142",
+  "name": "5th Street (Twin Cities Memorial) bridge over Feather River (Yuba City/Marysville)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": null,
+  "end": "2019",
+  "evidence": "A 2019 Appeal-Democrat article reports traffic shifted onto the new four-lane Twin Cities Memorial Bridge; old span demolition followed in 2020.",
+  "sources": [
+   "https://www.appeal-democrat.com/news/new-th-street-bridge-open-for-travel/article_bedd82f4-b0eb-11e9-b7f4-6b6bf150dc5c.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NY_000000004437290",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No work found on the NY 890 bridge over the Mohawk River and Erie Canal; results covered the route history and a separate Herkimer Thruway bridge project.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_022200008112360",
+  "name": "SH 170 ramp bridge over IH 35W (Keller/Haslet)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020",
+  "end": "2024-03",
+  "evidence": "The SH 170 corridor from I-35W to SH 114 began construction in 2020 and main lanes opened in March 2024; a bridge database lists an SH 170 over IH 35W structure built in 2020, movement not confirmed.",
+  "sources": [
+   "https://communityimpact.com/keller-roanoke-northeast-fort-worth/transportation/sh-170-project-will-meet-needs-of-residents-in-keller-roanoke-north-fort-worth/",
+   "https://bridgelookup.com/bridge/ih35w-sbta-at-170-over-ih35w-514707"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_FL_724445",
+  "name": "Gator Bowl Blvd bridge over Washington St (Jacksonville), part of Hart Bridge ramp project",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": "2020",
+  "end": null,
+  "evidence": "A $39M downtown Hart Bridge ramp project that began in 2020 includes reconstruction of Gator Bowl Blvd; an undated report says final Gator Bowl Blvd work was underway with completion targeted for October; no source specific to the Washington St crossing found.",
+  "sources": [
+   "https://news.wjct.org/first-coast/2020-04-03/long-term-detour-starts-as-downtown-hart-bridge-ramps-close-for-demolition",
+   "https://news.yahoo.com/end-sight-nagging-gator-bowl-090036029.html"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_240720255204320",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for an eastbound SL 375 bridge over the Union Pacific line in 2018; a TDLR record for a railroad grade separation on SL 375 (2019-2021) does not state the direction.",
+  "sources": [
+   "https://www.tdlr.texas.gov/TABS/Search/Print/EABPRJB8818260"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_CA_533045",
+  "name": "Valley View Avenue bridge over I-5 (Cerritos/La Mirada)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2016-11",
+  "end": "2023",
+  "evidence": "Caltrans says three bridges were reconstructed in the I-5 interchange project, including the Valley View Ave bridge at I-5, with major construction aimed to finish in 2023.",
+  "sources": [
+   "https://dot.ca.gov/ctnews/archive/2023-01/news/30-i-5-projects"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_WA_0008226E0000000",
+  "name": "I-5 bridge over Steamboat Slough (Snohomish County)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": "2015",
+  "end": "2016",
+  "evidence": "WSDOT replaced 41 expansion joints on the I-5 bridges over Steamboat, Ebey and Union Sloughs in a $6.8M project around 2015-2016; exact dates not confirmed.",
+  "sources": [
+   "https://www.heraldnet.com/2015/04/24/bridge-work-on-i-5-will-require-weekend-closures/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121700363501025",
+  "name": "SH 249 bridge over FM 1774 (Extension, Waller/Harris area)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": null,
+  "evidence": "TxDOT said bridges over FM 1774 would be built as part of the SH 249 extension, with Segment 1 slated to open spring 2021; undated Community Impact coverage, exact bridge dates not confirmed.",
+  "sources": [
+   "https://communityimpact.com/tomball-magnolia/city-county/hwy-249-extension-to-spring-creek-on-track-for-2019-opening-additional-openings-to-extend-road-to-magnolia-in-2020-and-navasota-in-2022/",
+   "https://www.txdot.gov/us/es/home/business/road-bridge-maintenance/alternative-delivery/sh249-extension.html"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000001241",
+  "name": "Veterans Bridge (I-579 NB), Pittsburgh",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": null,
+  "end": "2025-11",
+  "evidence": "PennDOT's 2025 release says northbound I-579 pier repair work was set to be finalized, with completion on November 3.",
+  "sources": [
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-11/2025/northbound-i-579-repair-work-to-be-finalized-this-weekend-in-pit"
+  ],
+  "confidence": "medium"
+ }
+]

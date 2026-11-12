@@ -1,0 +1,486 @@
+[
+  {
+    "site": "nbi_FL_130102",
+    "name": "I-75 bridge over Salt Marsh, south of US-301 (Manatee Co.)",
+    "status": "construction_in_window",
+    "work_type": "widening",
+    "start": null,
+    "end": null,
+    "evidence": "FDOT I-75/US-301 project widens I-75 and includes a Salt Marsh Bridge phase; a 2024 update reports pile driving for the new southbound ramp bridge over the Manatee River and Salt Marsh, with completion estimated May 2025 (not confirmed).",
+    "sources": [
+      "https://www.swflroads.com/project/201032-5",
+      "https://moccasinwallow.com/2024/08/04/aerial-update-on-jeff-young-bridge-i-75-us-301-construction/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_GA_000000012100100",
+    "name": "Ted Turner Drive (Spring St) viaduct over Alabama St / rail, Atlanta",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2018",
+    "end": "2025-07",
+    "evidence": "Ted Turner Drive viaduct (built 1922, structurally deficient) was replaced in phases from 2018 and reopened July 31, 2025; sources do not mention CSX or Alabama Street specifically.",
+    "sources": [
+      "https://www.gsa.gov/about-us/gsa-regions/region-4-southeast-sunbelt/community-matters/ted-turner-drive-viaduct-replacement-project",
+      "https://hoodline.com/2025/07/atlanta-celebrates-the-reopening-of-upgraded-ted-turner-bridge-to-ease-commute-and-enhance-safety/",
+      "https://theatlantavoice.com/atldot-mayor-celebrates-completion-of-ted-turner-bridge/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_IN_035300",
+    "name": "I-65 bridge over East Fork White River (Overflow No. 1), Jackson Co.",
+    "status": "unknown",
+    "work_type": "rehabilitation",
+    "start": null,
+    "end": null,
+    "evidence": "An undated INDOT I-65 Southeast RFP lists planned widening and rehabilitation of the I-65 structure over East Fork White River Overflow No. 1 (Des. 0501212); no source confirms the work was built.",
+    "sources": [
+      "https://www.in.gov/dot/div/contracts/65se/add1/INDOT-I-65_SE_Tech_Provisions_and_Attach_Addendum_1.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MA_S2406110KDOTNBI",
+    "name": "I-91 viaduct over Springfield rail yards and city garage (Springfield, MA)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": null,
+    "end": null,
+    "evidence": "MassDOT's $148M I-91 Viaduct rehabilitation replaced the viaduct deck and is now substantially complete; the sources do not give start or end years and do not name this exact span (location match inferred).",
+    "sources": [
+      "https://blog.mass.gov/transportation/massdot-highway/springfield-i-91-viaduct-project-milestone-reached/",
+      "https://blog.mass.gov/transportation/massdot-highway/massdot-approves-contract-for-springfield-i-91-viaduct/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_KS_999963501051521",
+    "name": "I-70 WB to I-635 SB ramp bridge, I-70/I-635 interchange (Kansas City, KS)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2022-06",
+    "end": null,
+    "evidence": "KDOT closed I-70 at I-635 June 3-6, 2022 to demolish and replace a bridge deck; the WB I-70 to SB I-635 ramp deck work continued after the weekend closure.",
+    "sources": [
+      "https://www.kctv5.com/2022/06/03/bridge-deck-demolition-could-cause-traffic-weekend-delays-i-70i-635-interchange/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_MO_31423",
+    "name": "MO 249 N to MO 171 ramp bridge, Jasper Co. (Joplin / Carterville)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches found no bridge replacement or construction on this ramp; MoDOT's Route 171/249 corridor study says no funding is identified for improvements there.",
+    "sources": [
+      "https://www.modot.org/projects/route-171-249-joplin-west-corridor-study"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_KS_999913500870121",
+    "name": "I-135 NB over K-15 / Wichita drainage canal / Grove St (Wichita, KS)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "City and KSN notices show a 2026-2027 K-15 canal bridge reconstruction near I-135 Exit 3A, but no source ties it to this I-135 northbound structure or to Grove Street.",
+    "sources": [
+      "https://www.ksn.com/news/local/replacement-of-k-15-bridge-in-south-wichita-to-cause-one-year-detour/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_KS_999905400880061",
+    "name": "US-54 bridge over Cimarron River, ~12.7 mi NE of US-83 (Kansas)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No matching US-54 Cimarron River bridge project found; the only Cimarron crossing near Liberal in results is a 1939 railroad bridge, which is not this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_FL_150241",
+    "name": "SR 690 EB to I-275 NB flyover ramp, Roosevelt Blvd (Tampa / St. Petersburg)",
+    "status": "construction_in_window",
+    "work_type": "new",
+    "start": null,
+    "end": "2024-04",
+    "evidence": "The Gateway Expressway (SR 690), including the flyover into northbound I-275 express lanes, opened April 26, 2024; the specific ramp bridge is inferred from the route and location.",
+    "sources": [
+      "https://www.aaroads.com/guides/fl-690",
+      "https://www.tampabaynext.com/projects/gateway-expressway/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_142270044006075",
+    "name": "SH 130 NB over Gilleland Creek (Texas)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found on this Gilleland Creek crossing; the SH 130 widening results describe future work (2027-2032) only.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_LA_032804500511171",
+    "name": "I-10 at Louisiana Avenue, 1.4 mi E of I-49 (Lafayette, LA)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results covered only the Lake Charles I-10 Calcasieu River bridge, a different location; no Louisiana Avenue project found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MO_2978",
+    "name": "I-49 SB bridge over Spring River and MNA/BNSF rail, Carthage (MO)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2018-09",
+    "end": "2018-12",
+    "evidence": "MoDOT alert (reposted by Inside Joplin) says the southbound I-49 bridge over Spring River at MM 53 closed in September 2018 for rehabilitation, with traffic shifted to the northbound bridge and work expected to finish mid-December.",
+    "sources": [
+      "https://insidejoplin.blogspot.com/2018/09/southbound-i-49-bridge-over-spring.html"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_ID_000000000010375",
+    "name": "US 12 Clearwater Memorial Bridge over Clearwater River, Lewiston (ID)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2023",
+    "end": null,
+    "evidence": "ITD is replacing the superstructure and deck of the 1951 Clearwater Memorial Bridge, planned from summer 2023 for up to two years; June 2024 traffic moved to the new east-side deck and west-side work followed.",
+    "sources": [
+      "https://itdprojects.org/projects/us12memorialbridge/",
+      "https://itd.idaho.gov/news/u-s-highway-12-memorial-bridge-construction-to-begin-soon/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_IL_016246800000000",
+    "name": "US 12/20/45 NB over S&S / IM / CN / ICG railroad, 0.9 mi S of I-55 (Illinois)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source matched this crossing; searches returned unrelated Lockport/Joliet and Cook County items.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_WA_0005827A0000000",
+    "name": "SR 107 Chehalis River bridge, Montesano (WA)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2019-05",
+    "end": "2021-05",
+    "evidence": "WSDOT's two-year structure rehabilitation of the 1958 SR 107 Chehalis River bridge (south approach supports and girders) began May 2019 and reopened to two-way traffic May 5, 2021; it was a rehab, not a full replacement.",
+    "sources": [
+      "https://wsdot.wa.gov/news/2021/05/05/thats-wrap-two-year-sr-107-chehalis-river-bridge-rehab-project-complete",
+      "https://www.thedailyworld.com/news/two-way-traffic-reopens-on-state-route-107-chehalis-river-bridge-in-montesano/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_IL_045309700000000",
+    "name": "Fabyan Parkway bridge over Fox River (Geneva / Batavia, IL)",
+    "status": "unknown",
+    "work_type": "deck",
+    "start": null,
+    "end": null,
+    "evidence": "A Patch article describes a seven-month deck removal and replacement plus structural repair on the Fabyan Parkway Fox River bridge, but the year is not shown so it cannot be matched to the 2016-2026 window.",
+    "sources": [
+      "https://patch.com/illinois/geneva/fox-river-bridge-project-fabyan-starts-week"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IN_037710",
+    "name": "I-65 NB bridge over Wabash River, near SR 25 (Lafayette, IN)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": null,
+    "end": null,
+    "evidence": "INDOT's NB and SB I-65 Wabash bridges were to get new decks and wider lanes; a local report says southbound work began the prior year and was expected complete by fall 2020, and a 2016 planning record lists the NB deck replacement and widening.",
+    "sources": [
+      "https://www.wlfi.com/content/news/Report-classifies-I-65-bridge-over-Wabash-River-structurally-deficient-508354931.html",
+      "https://www.tippecanoe.in.gov/AgendaCenter/ViewFile/Minutes/10192016-782"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_ND_0002358090",
+    "name": "US 2 Kennedy Bridge over Red River, Grand Forks (ND)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": null,
+    "end": null,
+    "evidence": "The Kennedy Bridge (US 2) over the Red River received a major rehabilitation, including replacing the tilting pier on temporary support; it was rehabbed, not replaced, and the sources do not firmly date it (a 2015 article projected the work within about two years).",
+    "sources": [
+      "https://www.srfconsulting.com/projects/kennedy-bridge-over-red-river-rehab/",
+      "https://news.prairiepublic.org/local-news/2015-07-28/kennedy-bridge-in-grand-forks-facing-a-major-rehab-project"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_AZ_10396",
+    "name": "Happy Valley Pkwy bridge over Agua Fria River, Peoria (AZ)",
+    "status": "construction_in_window",
+    "work_type": "widening",
+    "start": null,
+    "end": "2020-10",
+    "evidence": "City of Peoria's Happy Valley Parkway widening widened the Agua Fria bridge to six lanes with a median barrier and path, with construction expected to run to fall 2020 and bridge surface work in October 2020.",
+    "sources": [
+      "https://www.peoriaaz.gov/Home/Components/News/News/2744",
+      "https://www.peoriaaz.gov/Home/Components/News/News/3486/439?backlist=%2F"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_MA_C090073A6DOTNBI",
+    "name": "Route 1 SB viaduct at Arlington St / 5th St, near Tobin Bridge (Boston)",
+    "status": "unknown",
+    "work_type": "rehabilitation",
+    "start": null,
+    "end": null,
+    "evidence": "The nearby Tobin Bridge / Chelsea Curves rehabilitation ran about 2018-2021, but no source names this Route 1 southbound structure.",
+    "sources": [
+      "https://www.mass.gov/info-details/about-the-tobin-bridgechelsea-curves-rehabilitation-project"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MO_1031",
+    "name": "US 65 over Grand River, south of Chillicothe (MO)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2020-03",
+    "end": "2020-12",
+    "evidence": "MoDOT redecked the US 65 Grand River bridge south of Chillicothe; construction began March 2020 and the bridge reopened to two-way traffic December 9, 2020.",
+    "sources": [
+      "https://www.modot.org/node/21596",
+      "https://www.modot.org/node/17886"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_CA_290013L",
+    "name": "SR 99 SB Stanislaus River bridge, Ripon (CA)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2019-04",
+    "end": "2020-12",
+    "evidence": "Caltrans replaced about 206 ft of the southern portion of the southbound SR 99 Stanislaus River bridge (arch spans) from April 2019 through December 2020.",
+    "sources": [
+      "https://www.federalregister.gov/documents/2020/03/16/2020-05176/safety-zone-highway-99-partial-bridge-replacement-stanislaus-river-ripon-ca",
+      "https://dot.ca.gov/-/media/dot-media/district-10/documents/projects/sr-99-stanislaus-river-bridge-rehabilitation-project/20200609-sj99-ripon-bridge-rehab-project.pdf"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_OK_229540000000000",
+    "name": "US 412 WB bridge over Grand River, Mayes Co. (OK)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No US 412 Grand River bridge project found near the US 69 junction; the 2023 US 412 replacement in results is over the Verdigris River.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IN_014250",
+    "name": "US 41 NB over Eagle Creek, Evansville (IN)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2017-05",
+    "end": "2019",
+    "evidence": "INDOT's Fix for 41 scheduled deck rehabilitation of the Eagle Creek bridges, starting May 2017 and running through summer 2019; a Purdue S-BRITE record instead says the structure was replaced in 2018, which conflicts.",
+    "sources": [
+      "https://www.in.gov/indot/about-indot/central-office/welcome-to-the-vincennes-district/fix-for-41/",
+      "https://www.purdue.edu/engineering/sbrite/Facilities/17.%20US%2041%20over%20Eagle%20Creek.php"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_OK_161960000000000",
+    "name": "SH 58 bridge over Cimarron River, near SH 8 junction (OK)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No matching SH 58 Cimarron River replacement found; results show only old memorial-bridge listings and other routes.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NH_016101510006500",
+    "name": "I-293 NB and SB bridges over Merrimack River, Bedford / Manchester (NH)",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2018-11",
+    "end": null,
+    "evidence": "NHDOT began about $4.7M of bridge preservation work on the I-293 northbound and southbound bridges over the Merrimack River in November 2018; the article gives no end date and describes a PanAm rail line, not CSX.",
+    "sources": [
+      "https://www.concordmonitor.com/2018/11/04/interstate-bridge-project-starting-in-bedford-manchester-21318861/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_MD_100000210078011",
+    "name": "I-81 NB bridges over Potomac River, Williamsport MD (record coordinates appear wrong)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2016",
+    "end": null,
+    "evidence": "Maryland SHA's I-81 Potomac project replaced the bridge decks and structural steel on the existing Potomac River bridges, with construction starting fall 2016 and finishing around December; no final completion date is confirmed.",
+    "sources": [
+      "https://www.constructionequipmentguide.com/new-i-81-bridge-project-across-potomac-river-to-finish-in-december/48943",
+      "https://www.slagcement.org/post/potomac-river-bridge--i-81-widening-and-replacement"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_WV_00000000002A157",
+    "name": "I-81 bridge over Potomac River on WV/MD state line, Williamsport",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2016",
+    "end": null,
+    "evidence": "Same I-81 Potomac River project as the MD record: bridge decks and structural steel replaced from fall 2016, with final completion not confirmed in the sources.",
+    "sources": [
+      "https://www.constructionequipmentguide.com/new-i-81-bridge-project-across-potomac-river-to-finish-in-december/48943",
+      "https://www.slagcement.org/post/potomac-river-bridge--i-81-widening-and-replacement"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_IN_032430",
+    "name": "US 421 bridge over Muck Pocket / Antrim Ditch, Pulaski Co. (IN)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No US 421 project over Muck Pocket or Antrim Ditch found; the nearby SR 14 over Antrim Ditch item is a thin deck overlay, not this structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NC_000000001290049",
+    "name": "I-40 EB over Northeast Cape Fear River, near SR 1002 (NC)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results covered the Cape Fear Memorial Bridge in downtown Wilmington (US 17/76/421), not I-40; no I-40 project found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_WV_00000000020A901",
+    "name": "South Side (Dickinson St) Bridge over Kanawha River, Charleston (WV)",
+    "status": "unknown",
+    "work_type": "rehabilitation",
+    "start": null,
+    "end": null,
+    "evidence": "A 2024 WV state notice covers professional services for rehabilitating the South Side Bridge over WV 61, the river and CSX; this is design procurement and no construction in the window is confirmed.",
+    "sources": [
+      "https://transportation.wv.gov/notice-appraisers-and-review-appraisers-02122024-charleston-city"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NC_000000001670050",
+    "name": "NC 24/27/73 EB over Pee Dee River, near SR 1803 (NC)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No matching project found; the US 74 Pee Dee bridge results are on a different route and not confirmed as this crossing.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_021820025002018",
+    "name": "US 281 SB over Brazos River, 2.2 mi N of IH 20 (TX)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No US 281 Brazos bridge project matching this location found; the Palo Pinto County Brazos crossing (2016 new bridge, 2019 rehab) is a different location.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_132410008910039",
+    "name": "BU 59R (Business US 59) SB bridge over Colorado River, Wharton (TX)",
+    "status": "unknown",
+    "work_type": "replacement",
+    "start": null,
+    "end": null,
+    "evidence": "TxDOT pre-letting files show CSJ 0089-10-030 to replace the BU 59R bridge and approaches in the March 2024 letting batch; construction completion is not confirmed.",
+    "sources": [
+      "https://ftp.txdot.gov/pub/txdot-info/Pre-Letting%20Responses/Yoakum%20District/Construction%20Projects/FY%202024/March%202024/0089-10-030,%20Wharton,%20BU%2059R,%20Replace%20Bridge%20and%20Approaches/Cross%20Sections/0089-10-030%20100%25%20Xsec.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CA_360111",
+    "name": "SR 17 Hillside / sidehill viaduct, Santa Cruz Mountains (CA)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source matched this structure; the Los Gatos SR 17 items are bridge-rail upgrades at other undercrossings and overcrossings.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_FL_580108",
+    "name": "US 90 EB bridge over Simpson River, near Pace, Santa Rosa Co. (FL)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2022-01",
+    "end": null,
+    "evidence": "FDOT is replacing the eastbound US 90 bridge over the Simpson River (widening the westbound bridge); construction began the week of January 3, 2022, targeted completion 2025, and overnight closures for bridge work were reported in May 2025.",
+    "sources": [
+      "https://niceville.com/replacement-of-u-s-90-bridge-over-simpson-river-near-pace-underway/",
+      "https://navarrepress.com/construction-set-to-begin-to-replace-simpson-river-bridge/"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_IL_016077700000000",
+    "name": "Western Ave over Calumet Sag Channel / railroad / Broadway (Blue Island, IL)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The Western Avenue reconstruction results concern the Sanitary and Ship Canal crossing, not this Calumet-Sag structure; no work dates found for this bridge.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_121020050003010",
+    "name": "IH 45 NB over Griggs Bayou / Broad-Myrtle rail, 0.75 mi SE of US 90A (Houston, TX)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2019 replacement on this I-45 structure found; results were Griggs Road frontage-road repairs and the SH 35 Griggs Road project, which are different structures.",
+    "sources": [],
+    "confidence": "low"
+  }
+]

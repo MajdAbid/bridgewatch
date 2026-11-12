@@ -1,0 +1,547 @@
+[
+ {
+  "site": "nbi_IL_016171500000000",
+  "name": "I-290 WB span over I-90/94 (Jane Byrne Interchange, Chicago)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2017-10",
+  "end": "2019",
+  "evidence": "AARoads says the project extended WB I-290 1,850 ft and rebuilt the westbound span across I-90/94; mainline work ran from fall 2017 to about 2019.",
+  "sources": [
+   "https://www.aaroads.com/guides/i-290-il",
+   "https://bowman.com/projects/i-290-to-i-90-94-jane-byrne-circle-interchange"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_110105",
+  "name": "SR 46 (Wekiva Parkway Section 6) wildlife crossing bridge",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2017-10-17",
+  "end": "2022",
+  "evidence": "Wekiva Parkway Section 6 along SR 46 began construction October 17, 2017, with nine wildlife bridges; a later FDOT notice gave a 2022 finish.",
+  "sources": [
+   "https://www.wekivaparkway.com/wpcms/data/img/uploads/files/1513_WP_Section6_FactSheet_comp spring 2021.pdf",
+   "https://mynews13.com/fl/orlando/news/2025/04/09/wekiva-parkway-improving-commutes-year-after-completion"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_PA_000000000033753",
+  "name": "SR 322 Eighth Street bridge over Allegheny River (Franklin)",
+  "status": "no_major_work_found",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Sources describe the 1986 girder bridge with no replacement found; a PennDOT Route 62/322 roadway and utility project near 8th Street began April 2026 and does not work on the river crossing.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Eighth_Street_Bridge_(Allegheny_River)",
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-1/2026/penndot-provides-update-on-the-route-62-322-project-in-franklin-"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121020168503454",
+  "name": "FM 1960 widening - new overpass over West Lake Houston Parkway / Atascocita Rd (Segment B)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2021",
+  "end": null,
+  "evidence": "Segment B of the FM 1960 widening includes a new bridge over Atascocita Road, West Lake Houston Parkway and Farmingham Road; schedule was late 2021 to late 2025, and a July 2025 update did not confirm completion.",
+  "sources": [
+   "https://communityimpact.com/lake-houston-humble-kingwood/transportation/work-continues-on-2-lake-houston-area-projects-to-widen-fm-1960-as-2025-finish-date-nears/",
+   "https://beta2.communityimpact.com/houston/lake-houston-humble-kingwood/transportation/2025/07/22/check-out-the-latest-on-2-lake-houston-area-transportation-projects"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121020351006338",
+  "name": "SH 99 (Grand Parkway) direct connector bridges at SH 249 / Tomball Tollway interchange",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020",
+  "end": null,
+  "evidence": "HR Green lists four direct connectors at the SH 249 / SH 99 interchange; AARoads says construction began early 2020 with completion scheduled for 2022, not confirmed.",
+  "sources": [
+   "https://www.hrgreen.com/projects/grand-parkway-and-tomball-tollway-connectors-improve-mobility/",
+   "https://wiki.aaroads.com/wiki/Grand_Parkway"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NY_000000001056769",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a Route 908C / Long Creek bridge project in Nassau County in one search.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IL_081010600000000",
+  "name": "I-280 Mississippi River bridge (Rock Island / Milan)",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": "2021",
+  "end": "2023-11-29",
+  "evidence": "The $49.7M project began in 2021 with the westbound deck; the eastbound deck followed in 2022, and Governor Pritzker marked completion on November 29, 2023.",
+  "sources": [
+   "https://www.kwqc.com/2023/11/29/illinois-gov-pritzker-rock-island-wednesday-celebrate-i-280-bridge-restoration",
+   "https://www.kwqc.com/2022/03/01/i-280-bridge-deck-replacement-begins-monday/"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_TX_180570237403309",
+  "name": "IH 45 NB connector over IH 20/IH 45 interchange (Dallas)",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": "2019",
+  "end": null,
+  "evidence": "TxDOT contract replaced the deck on three direct connector ramps at the I-20/I-45 interchange; work started in 2019 with a target finish of March 2020.",
+  "sources": [
+   "https://www.constructionequipmentguide.com/connect-the-dot-ramps-being-reworked-on-i-20i-45/47084"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_944019",
+  "name": "Crosstown Parkway extension bridge over North Fork St. Lucie River (Port St. Lucie)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2020-02-20",
+  "evidence": "Design-build Crosstown Parkway extension bridge; deck pour was February 2019 and one source gives a completion date of Feb. 20, 2020, with the bridge largely finished in 2019.",
+  "sources": [
+   "https://www.walshgroup.com/news/2019/majormilestonereachedonthecrosstownparkwayextension.html",
+   "https://www.rsandh.com/resources/news/crosstown-parkway-extension-design-build-advances-a-growing-community/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_142270011402492",
+  "name": "US 290 / SH 130 Flyovers (Manor Expressway Phase III) direct connectors",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2018-11",
+  "end": "2021",
+  "evidence": "Construction began in late November 2018 on three new direct connectors at US 290 and SH 130; the Mobility Authority says Phase III was completed in 2021.",
+  "sources": [
+   "https://www.mobilityauthority.com/290toll/",
+   "https://www.constructionequipmentguide.com/127m-flyover-project-links-290-sh130/45009"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_CT_03093",
+  "name": "I-91 bridge 03093 over N Front St and Quinnipiac River (New Haven)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2018-05-01",
+  "end": null,
+  "evidence": "CTDOT announced that rehabilitation of Bridge 03093 (I-91 over North Front Street and the Quinnipiac River) would begin May 1, 2018, as the second season of a full rehabilitation.",
+  "sources": [
+   "https://portal.ct.gov/dot/ctdot-construction-advisories/2018/rehabilitation-of-bridge-03093--i91-over-front-street-and-quinnipiac-river-in-new-haven"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_MS_310001402607300",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for an MS 14 bridge over the Relief Canal near US 51 in one search; nearby SR 8 relief-bridge replacement documents do not name MS 14.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000040477",
+  "name": "Ramp D (SB) over Aramingo Ave / Conrail, Betsy Ross Interchange (I-95 Section BRI)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": null,
+  "end": null,
+  "evidence": "DVRPC TIP lists the I-95 Section BRI work, which rebuilds Ramp D from Adams Avenue Connector to I-95 SB; the sources give no dates for this ramp.",
+  "sources": [
+   "https://www.dvrpc.org/tip/pa/map/47812",
+   "https://www.dvrpc.org/tip/pa/map/79903"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_180570019603500",
+  "name": "IH 35E grade separation over W Belt Line Rd / BNSF rail (35Express, Dallas)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2013",
+  "end": "2017-11",
+  "evidence": "A TxDOT project sheet lists substantial completion in November 2017; AGL Constructors had been working on the multi-level interchange and rail connections since 2013.",
+  "sources": [
+   "https://www.txdot.gov/content/dam/docs/ald/cutsheets/ih35e-txdot-adp-dal-district-project-sheet.pdf",
+   "https://rtr.nctcog.org/Project/Detail/20006"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_580206",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "FDOT District 3 design-build for SR 87 (widening plus bridge) starts about 2 miles south of the Yellow River bridge; one BridgeLookup record gives year built 2018 but the sources do not confirm a replacement at this crossing.",
+  "sources": [
+   "https://www.fdot.gov/construction/constadm/drb/decisions/drb-decisions-d3.shtm",
+   "https://bridgelookup.com/bridge/86254"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MO_2600",
+  "name": "I-229 NB and SB bridges at 6th and Atchison streets (St. Joseph) rehabilitation",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2023-03",
+  "end": null,
+  "evidence": "MoDOT rehabilitation of the 1979 I-229 bridges at 6th and Atchison streets was awarded from the December 2022 letting, with work set to start March 2023 and possibly running into 2024.",
+  "sources": [
+   "https://www.modot.org/projects/interstate-229-bridge-rehabilitation-buchanan",
+   "https://www.modot.org/node/28672"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_CT_02295",
+  "name": "Route 136 (Stroffolino Bridge) over Norwalk River, Norwalk",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2019-04-01",
+  "end": null,
+  "evidence": "CTDOT announced rehabilitation of Bridge 02295 (deck, substructure and steel repairs) starting April 1, 2019, with completion anticipated by November 4, 2019; the actual finish was not found.",
+  "sources": [
+   "https://portal.ct.gov/dot/ctdot-construction-advisories/2019/bridge-rehabilitation-in-norwalk---route-136-over-norwalk-river"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_MD_100000200034010",
+  "name": "MD 331 Dover Bridge over Choptank River",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2014-10-14",
+  "end": "2018",
+  "evidence": "Groundbreaking for the Dover Bridge was October 14, 2014; the new fixed-span bridge officially opened in 2018, a year ahead of schedule.",
+  "sources": [
+   "https://www.roadsbridges.com/new-dover-bridge-officially-opens-maryland",
+   "https://www.delmarvapublicmedia.org/local-news/2014-10-14/groundbreaking-today-for-dover-bridge-on-eastern-shore"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_NY_00000000109299A",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "A 2016-2018 rehabilitation of South Mall Expressway bridges over I-787 is reported, but no source names this Route 787 bridge or confirms a 2020 reconstruction.",
+  "sources": [
+   "https://cbs6albany.com/news/local/renovation-planned-for-albanys-south-mall-expressway",
+   "https://wamc.org/new-york-news/2016-02-20/rehabilitation-planned-for-albany-expressway"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000002135",
+  "name": "Sutersville Bridge (First Street / SR 2020) over Youghiogheny River",
+  "status": "no_major_work_found",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Wikipedia describes the 1986 girder bridge over the Youghiogheny; no replacement or rehabilitation project in the window was found.",
+  "sources": [
+   "https://en.wikipedia.org/wiki/Sutersville_Bridge"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NY_000000001054581",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a Route 400 bridge over Route 16 and the Norfolk Southern line in one search; the Route 400 results concern other crossings.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_SC_000000000010808",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a Tarpon Boulevard bridge over Fripp Inlet on Fripp Island in one search; results were Florida bridges with similar names.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121700363501038",
+  "name": "SH 249 (Aggie Expressway) northbound frontage road bridge over Mill Creek Tributary 4",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "2020-08",
+  "evidence": "The SH 249 extension Section 1A opened to the public in August 2020; the sources do not tie this frontage-road bridge to that section or confirm its construction dates.",
+  "sources": [
+   "https://www.txdot.gov/content/txdotreimagine/us/es/home/business/road-bridge-maintenance/alternative-delivery/sh249-extension.html",
+   "https://cfim.ornl.gov/data/t/bxw/alpha10/12_HOU/profile_plots/Bridge_profile_3325.html"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121020005008107",
+  "name": "US 290 overpass at Eldridge Rd and West Rd (Houston US 290 reconstruction)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": null,
+  "end": "2018",
+  "evidence": "As part of the US 290 reconstruction, TxDOT said in June 2018 that main-lane construction was expected to be complete by the end of 2018; no source names this specific structure.",
+  "sources": [
+   "https://enr.com/articles/44603-long-road-to-completion-on-us-290-reconstruction",
+   "https://www.constructionequipmentguide.com/houstons-13b-project-nears-completion/50973"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NE_S07705335A",
+  "name": "Lincoln South Beltway - Ramp G (US 77 / N-2 interchange)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": null,
+  "evidence": "The 11-mile Lincoln South Beltway had 21 bridges; a May 2022 report said about 85% were complete and the project was on track to be substantially open by May 1, 2023; Ramp G itself is not named.",
+  "sources": [
+   "https://www.1011now.com/2022/05/04/lincoln-south-beltway-project-entering-last-year-construction",
+   "https://www.1011now.com/2022/09/15/lincoln-south-beltway-project-stays-schedule-nearing-completion"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IA_000000000700400",
+  "name": "I-80 EB over I-29 and UP railroad (Council Bluffs) - nearby Union Pacific railroad bridge over I-29 rebuild",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2017-09",
+  "end": "2019-08",
+  "evidence": "Iowa DOT's Council Bluffs Interstate project rebuilt the Union Pacific railroad bridge over I-29 about half a mile north of the I-80/I-29 interchange, from September 2017 to August 2019; this is not the I-80 structure itself.",
+  "sources": [
+   "https://councilbluffsinterstate.iowadot.gov/projects/completed-projects/union-pacific-railroad-bridge"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000057353",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "PennDOT District 2 reported a 2026 closure of the Bellefonte Exit 161 for box culvert work in a High-Speed Interchange contract; no source ties SR 6126 over I-80 to a dated project.",
+  "sources": [
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-2/2026/nine-day-closure-of-bellefonte-exit-starts-sunday-evening-"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IN_080777",
+  "name": "SR 912 (Cline Avenue) elevated bridge over Indiana Harbor Canal and rail",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2017-06",
+  "end": "2020-12-23",
+  "evidence": "The Cline Avenue bridge was demolished and replaced; project materials say work commenced in June 2017 and the new bridge opened to the public December 23, 2020.",
+  "sources": [
+   "https://www.clineave.com/background",
+   "https://www.aaroads.com/guides/in-912"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_PA_000000000024077",
+  "name": "SR 2007 South Street bridge over local streets and railroad (Wilkes-Barre), SR 2007 Section PRS",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2025",
+  "end": "2026",
+  "evidence": "PennDOT's SR 2007 Section PRS Bridge Repair Project lists proposed construction from Summer 2025 to Fall 2026 (joint seals, weld repairs, patching, steel painting, guiderail); current status not confirmed.",
+  "sources": [
+   "https://www.pa.gov/agencies/penndot/projects-near-you/district-4-projects/sr-2007-section-prs-bridge-repair-project",
+   "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-4/2024/penndot-announces-online-plans-display-for-the-route-2007-bridge-repair-project-in-the-city-of-wilkes-barre-luzerne-county"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NJ_0500004",
+  "name": "CR 623 Roosevelt Boulevard bridge over Crook Horn Creek (Ocean City) - approach reconstruction",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": null,
+  "end": null,
+  "evidence": "Cape May County reconstruction of CR 623 starts at the east approach of the Roosevelt Boulevard bridge, with work starting December 17 (year not stated) and completion targeted for May 2026, raising the roadway about 20 inches.",
+  "sources": [
+   "https://ocnjsentinel.com/work-progressing-on-reconstructing-roosevelt-boulevard",
+   "https://www.ocnj.us/newsletters/archive/detail/10086/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NJ_0704150",
+  "name": "Pulaski Skyway (US 1&9) over Passaic River",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": null,
+  "end": null,
+  "evidence": "NJDOT capital program documents describe a multi-year rehabilitation of the Pulaski Skyway (US 1&9 over the Passaic and Hackensack rivers) costing $1.9-2.1 billion; the 2018 date is not confirmed.",
+  "sources": [
+   "https://nj-dot.nj.gov/transportation/capital/tcp24/sec5/county/Hudson.pdf",
+   "https://www.nj.gov/transportation/commuter/roads/pulaski_new/history.shtm"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_022200106802569",
+  "name": "I-30 / SH 360 interchange project - SH 360 SB to I-30 WB ramp bridge over Lamar Johnson Creek (Arlington)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2019",
+  "end": null,
+  "evidence": "City of Arlington closure notices for the $233M I-30/SH 360 interchange show bridge work over Johnson Creek and Lamar Boulevard in 2019-2021; no notice names this specific SB-to-WB movement.",
+  "sources": [
+   "https://www.arlingtontx.gov/news/my_arlington_t_x/news_stories/30360_072219",
+   "https://arlingtontx.gov/news/my_arlington_t_x/news_stories/30360_070621/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MN_62090",
+  "name": "High Bridge (MN 149 / Smith Ave) over Mississippi River, St. Paul",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": "2018",
+  "end": "2018",
+  "evidence": "A 2015 MnDOT plan called for a deck reconstruction in the 2018 season (about $20M, full-season closure); a November 2018 MnDOT update said the bridge was anticipated to reopen in early December.",
+  "sources": [
+   "https://minnlawyer.com/2015/07/29/mndot-to-upgrade-st-pauls-high-bridge/",
+   "https://www.newsline.dot.state.mn.us/archive/18/November/14.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_121700353801391",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search for an SH 242 westbound bridge over the San Jacinto River found only SH 242 in Montgomery County and I-10 San Jacinto work; no source matches this structure.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_FL_760065",
+  "name": "US 17 (SR 15) southbound bridge over Dunns Creek (Palatka) - 4-laning",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020-08",
+  "end": null,
+  "evidence": "A new two-lane southbound bridge was built beside the existing span; southbound beam staging closures were in August 2020 and traffic shifted to the new bridge in December 2020, but completion dates conflict (fall 2021 vs spring 2022).",
+  "sources": [
+   "https://nflroads.com/News/U.S. 17 Traffic to Shift onto New Dunns Creek Bridge in Palatka Next Week .pdf",
+   "https://etminc.com/?p=7976"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NJ_N000750",
+  "name": "NJ Turnpike Hudson County Extension bridge over two access roads (Newark Bay-Hudson County Extension)",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": null,
+  "end": null,
+  "evidence": "The NJTA's $138.8M Schiavone contract on the Newark Bay-Hudson County Extension includes bridge deck reconstruction; the award year and whether this structure is included are not stated.",
+  "sources": [
+   "https://www.njta.gov/newsroom/advisory-the-temporary-part-time-use-of-the-right-shoulder-as-a-travel-lane-on-the-eastbound-newark-bay-hudson-county-extension-will-end-on-may-20th-as-138-8-million-construction-contract-begins-d/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NC_000000000310029",
+  "name": "US 70 bridge over Gallants Channel (Beaufort, Carteret County)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2014-03-25",
+  "end": "2018-01-27",
+  "evidence": "NCDOT replaced the old bascule bridge with a fixed-span bridge; traffic was placed on the new bridge in a two-lane pattern January 27, 2018, with completion expected early 2019 (one source gives a 2016 start instead).",
+  "sources": [
+   "https://www.ncdot.gov/news/press-releases/Pages/2018/Gallants-Channel-Bridge-to-Benefit-Beaufort.aspx",
+   "https://www.publicradioeast.org/post/gallants-channel-bridge-beaufort-now-open"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_150150052104399",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "TxDOT San Antonio records show an I-410 interchange reconstruction at US 90 (2017-2020) and an SH 151 connector project (2015-2017), but neither is confirmed to be this connector bridge.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_LA_035104240533606",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "A 2021 closure of a US 90 overpass to eastbound I-10 for deck damage repair is reported near Lake Charles, but no source ties it to this US 90 / Ramp G structure.",
+  "sources": [
+   "https://www.kplctv.com/2021/11/03/us-90-overpass-closure-update"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MN_2440",
+  "name": "Third Avenue (MN 65) bridge over Mississippi River, Minneapolis",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": "2020-05",
+  "end": "2023",
+  "evidence": "The 1918 Third Avenue Bridge was scheduled to begin construction in May 2020 with completion anticipated August 2023; MnDOT said in October 2022 it expected reopening in summer 2023 (deck replacement, railing and lighting).",
+  "sources": [
+   "https://kstp.com/kstp-news/local-news/reopening-of-historic-3rd-avenue-bridge-in-minneapolis-delayed-to-2023/",
+   "https://www.mplsdowntown.com/?p=46866"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NC_000000001270322",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for an NC 48 bridge over the Tar River near Louisburg; the NC 48 results concern a Roanoke River crossing.",
+  "sources": [],
+  "confidence": "low"
+ }
+]

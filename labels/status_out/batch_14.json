@@ -1,0 +1,460 @@
+[
+  {
+    "site": "nbi_NY_000000001061342",
+    "name": "I-86 (Rte 86I) over Chemung River, Town of Chemung",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2024",
+    "end": null,
+    "evidence": "A NYSDOT bid notice (March 2024) solicited work for deck overlays and joint repairs on I-86 over the Chemung River; the notice does not confirm the work was completed.",
+    "sources": [
+      "https://www.constructionbidsource.com/state/new-york/county/chemung/699780"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0225165",
+    "name": "I-80 WB over ramp/Saddle River Rd near Exit 63 (Saddle Brook area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NJDOT capital program describes reconstruction of I-80 WB MP 56.4-65.4 including bridge replacements in Saddle Brook, but does not name this structure or give a construction date.",
+    "sources": [
+      "https://www.nj.gov/transportation/capital/tcp26/sec5/route/rt80.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000029810",
+    "name": "SR 6 (Section 451) over Delaware River, Matamoras",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT plans for this bridge changed from a 2023 deck and sidewalk replacement to a 2026 pier-repair proposal with a 2027 letting; no construction is confirmed.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/projects-near-you/district-4-projects/route-6-over-delaware-river-bridge-project1"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000002398",
+    "name": "Bloomfield Bridge, Pittsburgh (Liberty Ave / CSX and rail lines)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "City of Pittsburgh says the bridge is in design for pier, deck and joint work, with only fall 2025 expansion-joint seal maintenance reported; no major construction is confirmed.",
+    "sources": [
+      "https://engage.pittsburghpa.gov/bloomfield-bridge"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_03513",
+    "name": "I-684 NB over Tamarack Swamp (Greenwich CT, bridge 03513)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a UConn senior-design concept study for superstructure replacement was found; no official construction on this structure, and CTDOT 2022 work was on Byram River bridges instead.",
+    "sources": [
+      "https://seniordesignday.engr.uconn.edu/seniorprojectpt/senior-design-2026-civil-engineering-team-08/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_2053162",
+    "name": "Central Avenue over Conrail/Lehigh Valley, Jersey City",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches returned a Central Avenue bridge over Route 139 and a Newark bridge over the subway, but nothing on a Central Avenue crossing of the Conrail line.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000002937",
+    "name": "Ramp WS-C over SR 376 / Business 376 (Pittsburgh area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for a Business 376 or Monroeville ramp bridge project; results covered other I-376 work.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000008972",
+    "name": "I-80 EB over Lehigh River and Lehigh Gorge (White Haven)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2024-06",
+    "end": null,
+    "evidence": "PennDOT announced construction start on the I-80 Lehigh River bridge replacement on or after June 24, 2024, with completion anticipated summer 2028.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-5/2024/penndotbpd-i-set-to-begin-i-80-over-lehigh-river-bridge-project-construction--"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_PA_000000000018672",
+    "name": "US 522 over Aughwick Creek, Shirleysburg (Queen Aliquippa Bridge)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The bridge is identified by a 2010 PA naming act, but no PennDOT replacement or rehabilitation for it was found in 2016-2026.",
+    "sources": [
+      "https://www.legiscan.com/PA/bill/HB458/2009"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_361491A",
+    "name": "GSP southbound entrance ramp over JFK Dr and NJ Transit",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source matched this ramp over JFK Drive or NJ Transit; results were other Route 280 and GSP projects.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_03317",
+    "name": "I-84 Exit 33 ramp over I-84 WB and SR 536 (Plainville CT)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "CTDOT rehabilitated nearby I-84/Route 72 interchange bridges in 2016-2017 (bridge 03317 not in the listed set), and a 2024-2025 Crooked Street job; this bridge is not confirmed.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2016/rehabilitation-of-bridges-no-03311-03312-03313-03320--03322-i84-rt-72-interchange-in-the-towns-of-pl"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001019730",
+    "name": "NY Route 28 over Academy Street and Birch Creek (Schenevus/Milford area)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No Route 28 project at Academy Street or Birch Creek was found; results covered other Route 28 bridges in Ulster and Otsego counties.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0500016",
+    "name": "Middle Thorofare Bridge, Ocean Drive (CR 619), Cape May County",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The 1939 drawbridge is slated for full replacement (estimates $225M-$400M, work possibly by 2030), but no construction start or contract award was found.",
+    "sources": [
+      "https://www.cbsnews.com/philadelphia/news/middle-thorofare-bridge-cape-may-county"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000006041460",
+    "name": "NY Route 219 over Western NY & PA Railroad near Route 417",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The 219 replacement found is the Cattaraugus Creek span, a different crossing; no work was found on this railroad crossing.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000019158",
+    "name": "SR 422 EB over SR 4422/3035 and railroad (Armstrong/Butler Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2020 bridge replacement at these route numbers was found; Route 422 projects found are at other locations (2024-2028).",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000027241",
+    "name": "Schuylkill Expressway EB over South Gulph Creek and SEPTA (Gulph Mills)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "PennDOT's 2025 $37.9M I-76 package covers bridges in Philadelphia and Lower Merion Township, which may include this structure, but no source names it.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-6/2025/bridge-repair--resurfacing-planned-on-interstate-76-in-philadelp"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_CT_06584",
+    "name": "I-95 SB exit 8 ramp 350 over Metro-North and local roads (Stamford CT)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "CTDOT did rehabilitate nearby I-95 bridge 00032 in 2020 and replaced an NB Exit 8 off-ramp in 2017-2018, but this ramp is not named in any source.",
+    "sources": [
+      "https://portal.ct.gov/dot/ctdot-construction-advisories/2020/rehabilitation-of-bridge-00032-carrying-i-95-over-metro-north-railroad-and-local-roads-in-stamford"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002270030",
+    "name": "East 156th Street bridge over access road (Bronx)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results covered NYC DOT Harlem River bridge planning, but nothing named East 156th Street or any housing-related bridge work.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000004023370",
+    "name": "NY Route 34 over Erie Canal / Seneca River (Brutus and Cato, Cayuga Co.)",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2025-12",
+    "end": null,
+    "evidence": "Local news reports the Route 34 bridge over the Erie Canal closed December 1 (2025) through November 2026 for replacement, after a 2024 USCG notice and a January 2025 bid.",
+    "sources": [
+      "https://www.cnycentral.com/news/local/state-dot-announces-long-term-closure-to-stretch-of-state-route-34-for-bridge-replacement"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000002268361",
+    "name": "Grand Central Parkway service road WB over Parsons Blvd (Queens)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A 2024-2026 $161M rehab of seven GCP bridges between Union Turnpike and Commonwealth Blvd was completed in August 2026, but Parsons Blvd is not named.",
+    "sources": [
+      "https://governor.ny.gov/news/governor-hochul-announces-completion-161-million-rehabilitation-project-seven-bridges-along"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001058811",
+    "name": "Route 908J, Fire Island Inlet bridge (Great South Bay crossing)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only emergency deck-erosion patching in early 2026 was reported; full rehabilitation is scheduled for fall 2027 to spring 2028, outside the window.",
+    "sources": [
+      "https://longisland.news12.com/2026/02/24/assembly-members-demand-nysdot-accelerate-timeline-for-robert-moses-causeway-bridge-repairs/5JSOszC3SBMxSa2coCfB8R"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000041904",
+    "name": "PA Turnpike (Toll 43, Mon-Fayette) over SR 1020, Donora",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No replacement or rehabilitation of the Toll 43 structure over SR 1020 in 2019-2024 was found; nearby Donora bridges are different structures.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_1300N16",
+    "name": "Main Street (CR 15 / Route 71) bridge over Deal Lake (Monmouth Co.)",
+    "status": "construction_in_window",
+    "work_type": "other",
+    "start": "2015-09",
+    "end": "2016-05",
+    "evidence": "Monmouth County's Main Street bridge over Deal Lake was worked on from September 2015 and reopened in late May 2016 (about $4.27M); scope beyond closure and reopening is not detailed.",
+    "sources": [
+      "https://thecoaster.net/2016/05/19/deal-lake-bridges-to-open-next-week/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_PA_000000000024641",
+    "name": "I-180 WB/EB over Loyalsock Creek (Montoursville / Loyalsock Twp.)",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2026",
+    "end": null,
+    "evidence": "PennDOT District 3 reports a 2026 $1.327M deck preservation job (milling, deck repairs, new concrete overlay) on the EB and WB I-180 bridges over Loyalsock Creek, expected to finish late November 2026.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-3/2026/deck-preservation-project-continues-on-interstate-180-in-loyalso2"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_NY_000000001093280",
+    "name": "I-690 ramp to NY 695 (Lakeland / Geddes, Onondaga Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only older ramp repair and drainage notices were found (e.g. a 2011 SB State Fair Blvd ramp repair); none match this I-690 WB ramp.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001063161",
+    "name": "Route 17 over Route 17C and Erie RR (Broome/Tioga Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2003 replacement or Route 17C crossing was found; results were mostly New Jersey Route 17 projects.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000006600179",
+    "name": "I-86 over Allegheny River near Route 219 interchange (Salamanca)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A US 219 Allegany River bridge (BIN 6041450) repair was found, but that is a different structure from this I-86 bridge (BIN 6600179).",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0232158",
+    "name": "NJ Route 208 over Boulevard/NJT/DeBoer Drive (Bergen Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No Route 208 bridge project at DeBoer Drive was found; the Route 208 work found is resurfacing in Fairlawn and Glen Rock.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000001049670",
+    "name": "Route 225 (Fitch Bridge) over Chemung River (Big Flats / South Corning)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The location was identified (Fitch Bridge), but no replacement or rehabilitation was found for 2016-2026; the Route 225 bridge work found is in Pennsylvania.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000038590",
+    "name": "I-95 SB over Frankford Ave / Frankford Elevated (Philadelphia)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results covered a 2026 Frankford Avenue bridge rehab and I-95 reconstruction projects, but none confirmed this I-95 SB structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000002094",
+    "name": "PA Turnpike I-76 over Plum Creek / abandoned RR, Route 2086 (Penn Hills)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source matched this I-76 turnpike structure over Plum Creek in Penn Hills; results covered other I-76 and Plum Creek bridges.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000006149",
+    "name": "SR 220 over Sugar Creek, Towanda",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A 2023 PennDOT replacement on Route 220 in Towanda Township was over a tributary of Towanda Creek, not confirmed as Sugar Creek.",
+    "sources": [
+      "https://www.pa.gov/agencies/penndot/news-and-media/newsroom/district-3/2023/bridge-replacement-project-continues-on-route-220-in-towanda-township-bradford-county9"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_DAPUSMWPT000036",
+    "name": "Cullum Road over Williams Road, parking lot (West Point, NY)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "West Point closure and repair notices were found, but none describe a Cullum Road bridge.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_0418156",
+    "name": "I-676 over Chelton Ave and Conrail (Camden NJ)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NJDOT programs list deck replacements on I-676 and I-76 over Newton Creek and Conrail, but not this structure (0418156); no construction date confirmed.",
+    "sources": [
+      "https://nj.gov/transportation/capital/stip1423/sec3/routes/rt676.pdf"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002240200",
+    "name": "Shore Road over Hutchinson River (Pelham Bay Park, Bronx)",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NYCDOT says the 1908 bridge is at end of life and planned for replacement after a 2021 EIS scoping, with construction once targeted for 2022; no construction start is confirmed.",
+    "sources": [
+      "https://www.nyc.gov/html/dot/html/infrastructure/shoreroadbridge.shtml"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NJ_M083420",
+    "name": "NJ Turnpike ST-TN ramps near Interchange 9 (Middlesex Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NJTA reports reconstruction of five bridges between Interchanges 9 and 10 with no dates, and no source named this ramp structure.",
+    "sources": [
+      "https://www.njta.gov/about/capital-projects/new-jersey-turnpike-capital-projects/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NY_000000002215810",
+    "name": "Madison Avenue bridge over Chemung River (Elmira, Chemung Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source on a Madison Avenue bridge replacement in Elmira was found; a directory page only names the crossing.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_PA_000000000006854",
+    "name": "I-95 SB over Neshaminy Creek and Route 276 (Croydon, Bucks Co.)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Results covered other Neshaminy Creek bridge replacements (Brownsville Road, Worthington Mill Road), not this I-95 structure.",
+    "sources": [],
+    "confidence": "low"
+  }
+]

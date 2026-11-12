@@ -1,0 +1,472 @@
+[
+  {
+    "site": "nbi_IN_038860",
+    "name": "I-65 NB bridge over CSX and Central Ave, Gary IN",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches did not locate this I-65 northbound structure or any 2019 reconstruction; results were general interchange pages and 2014 I-80/94 overlay posts.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IN_011415",
+    "name": "US 35 (Edwin Simcox Overpass) over railroad at Washington St, LaPorte IN",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2019",
+    "end": "2019",
+    "evidence": "Superior Construction and a NIRPC TIP document describe a US 35 bridge deck replacement over the railroad 0.19 mi north of SR 2 in LaPorte, finished in 2019; the NBI 2020 year was not used as evidence.",
+    "sources": [
+      "https://www.superiorconstruction.com/what-we-build/us-35-bridge-rehabilitation/",
+      "https://in.gov/nirpc/files/TIP-FY-2018-2021_Amend-No-3_7-day-public-comment-period.pdf",
+      "https://abc57.com/news/indot-to-replace-bridge-deck-on-us-35"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_MO_1142",
+    "name": "Route 190 Thompson River Bridge, west of Chillicothe MO",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2020-03",
+    "end": "2020-11",
+    "evidence": "MoDOT releases describe redecking the Route 190 Thompson River bridge west of Chillicothe, with construction starting March 2020, full closures in July and November 2020, and reopening to traffic by late 2020.",
+    "sources": [
+      "https://www.modot.org/node/21381",
+      "https://www.modot.org/node/17873"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_IN_028430",
+    "name": "SR 163 bridge over Wabash River (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a bridge-inventory listing with a 2020 date was found and no INDOT or local source confirmed work; the SR 163 project located is over Brouilletts Creek, not the Wabash.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MI_000000000011840",
+    "name": "I-75 / Davison Freeway ramp bridge, Detroit MI (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Nearby MDOT overpass repairs over I-75 (about 2020) were found, but none could be tied to this structure or its 2021 date.",
+    "sources": [
+      "https://fox2detroit.com/news/mdot-construction-projects-underway-at-i-75-davison-on-detroits-east-side"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MT_P00006028+01091",
+    "name": "MT 200 Clark Fork River Bridge, 1 mi NW of Trout Creek MT",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2020",
+    "end": "2020",
+    "evidence": "MDT rehabilitated this seven-span bridge near Trout Creek in 2020 using precast full-width deck panels during a closure of under six weeks, and the bridge reopened in fall 2020.",
+    "sources": [
+      "https://scledger.net/story/2020/10/01/news/mdt-completes-tc-bridge-project/5161.html",
+      "https://bonnercountydailybee.com/news/2020/mar/28/bridge-work-starting-near-trout-creek-7"
+    ],
+    "confidence": "high"
+  },
+  {
+    "site": "nbi_UT_4C683",
+    "name": "I-70 bridge over Shingle Creek, Cove Fort UT",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches found only inventory records for the I-70 spans over Shingle Creek (built 1981) and no UDOT record of reconstruction in 2016-2026; the NBI 2019 date was not used.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_OH_4700813",
+    "name": "US 6 (W Erie Ave) bascule bridge over Black River, Lorain OH",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "NOACA's 2016 review describes a planned rehabilitation (deck, steel, painting) of this bridge, but no source confirms the work was done; the 2020 date comes only from a third-party inventory site.",
+    "sources": [
+      "https://www.noaca.org/regional-planning/major-planning-documents/transportation-improvement-program-tip/comment-on-pending-projects/2nd-quarter-sfy-2016-project-planning-reviews/bascule-bridge-rehabilitation-in-lorain"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_KS_000000000460240",
+    "name": "Highway 2 (S Wyandotte St) bridge over Kansas River, De Soto KS",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The bridge matches MARC project 1455, which proposes replacing this 1964 structure, but the page gives no construction dates and nothing confirms the work happened by 2026.",
+    "sources": [
+      "https://marc2.org/tr_rtp/projectdetails.aspx?PID=1455"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MO_3406",
+    "name": "Route 18 bridge over Grand River, Sedalia MO (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a Route 18 Grand River bridge near Clinton (about 100 miles away) and unrelated 2020 Grand River bridges on US 65 and Route YY were found; none match.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_130450026608043",
+    "name": "Business 71 bridge over Colorado River, Columbus TX (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2023 reconstruction found; a 2016-2017 TDLR record covers a US 90 Colorado River bridge in Columbus, a different route from BU 71.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_181750009301087",
+    "name": "IH 45 southbound managed-lanes bridge over Richland Creek, Ennis TX (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A bridge database profile for an IH 45 SB managed-lanes bridge over Richland Creek has no construction dates, and no 2018 project was found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TN_19I00650113",
+    "name": "I-440 bridges at I-65 / Melrose interchange, Nashville TN",
+    "status": "construction_in_window",
+    "work_type": "widening",
+    "start": "2019-09",
+    "end": "2020",
+    "evidence": "TDOT closed the I-440/I-65 interchange in September 2019 and March 2020 to set beams and widen the I-440 bridges, with work scheduled through August 2020; the crossing listed for this record (rail lines) does not clearly match I-65, so the link is uncertain.",
+    "sources": [
+      "https://tn.gov/tdot/news/2019/8/9/i-440-reconstruction-progress-update.html",
+      "https://tn.gov/tdot/news/2020/2/27/i-440-i-65-interchange-closure-scheduled-for-weekend-of-march-20.html"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IN_040950",
+    "name": "I-69 southbound bridge over Green Lake, Steuben Co. IN",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a third-party inventory record gives a 2020 reconstruction date; no INDOT contract or notice for work at this crossing was found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IN_021972",
+    "name": "SR 62 railroad overpass near Pigeon Creek Rd, Evansville IN",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a third-party inventory record gives a 2019 date and its location does not clearly match; the US 41 Pigeon Creek replacement is a different structure.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_142460001508412",
+    "name": "IH 35 bridge over San Gabriel River, Georgetown TX (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No source found for a San Gabriel River or FM 2338 bridge project; nearby results were an IH 35 frontage project at Williams Drive and pedestrian bridges.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IN_036820",
+    "name": "I-65 bridge over White River canal and parkways, south Indianapolis IN",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A 2017 INDOT project rebuilt six I-65 bridges at I-465 south, but it is not confirmed to include this White River crossing and the 2019 date is unsupported.",
+    "sources": [
+      "https://www.in.gov/indot/about-indot/central-office/welcome-to-the-greenfield-district/rebuilding-six-i-65-bridges-at-i-465-south/"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_KS_999947000890953",
+    "name": "I-470 (KTA) bridge over Topeka Blvd and BNSF, Topeka KS",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A KTA report says the I-470/KTA bridges over Topeka Blvd and the BNSF would be widened and re-decked, but gives no year; the 2024 KDOT flyover is a different structure.",
+    "sources": [
+      "https://tollroadsnews.com/?p=40688"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_OK_213580000000000",
+    "name": "US 287 bridge over Cimarron River, near Boise City OK",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No 2024 reconstruction found; results mention a 2022 bill naming a Cimarron River bridge and a 2026 CIP listing for US 287 that does not mention the river.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_VA_000000000018073",
+    "name": "Chatham Bridge (Route 3 Business) over Rappahannock River, Fredericksburg VA",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2020-05",
+    "end": null,
+    "evidence": "A planned deck and substructure rehabilitation of the Chatham Bridge over the Rappahannock was scheduled to close in May 2020 with reopening planned for fall 2021; the NBI carries listing is Kings Highway, not Route 3 Business, so the match is uncertain and completion is unconfirmed.",
+    "sources": [
+      "https://www.constructionequipmentguide.com/rappahannock-rejuvenation/49455?markdown=1"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_FL_010029",
+    "name": "Tom Adams Bridge (CR 776 / Beach Rd) over Lemon Bay ICWW, Englewood FL",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2018",
+    "end": "2018",
+    "evidence": "Wikipedia reports this 1965 bridge was heavily rehabilitated in 2018 (including a new bridge tender house); the county's later repair project is a separate bidding stage.",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Tom_Adams_Bridge"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_IN_019020",
+    "name": "Sagamore Parkway EB bridge over Wabash River, Lafayette IN",
+    "status": "construction_in_window",
+    "work_type": "replacement",
+    "start": "2016",
+    "end": "2019",
+    "evidence": "INDOT bulletins and Purdue records describe replacing the eastbound Sagamore Parkway bridge over the Wabash (pile driving Dec 2016, Superior Construction, June 2019 completion target) plus a Soldiers Home Road deck replacement; the final close-out is not confirmed.",
+    "sources": [
+      "https://purr.purdue.edu/publications/2460",
+      "https://content.govdelivery.com/accounts/INDOT/bulletins/239375a"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_AR_0000000000A5447",
+    "name": "I-555 NB bridge over Sand Slough, 1.9 mi E of Payneway AR",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2018-03",
+    "end": "2018",
+    "evidence": "ARDOT's 2018 deck rehabilitation of 16 I-555 bridges between Payneway and Marked Tree began mid-March 2018; the Sand Slough bridge is not named in the coverage and is matched by location only.",
+    "sources": [
+      "https://www.kasu.org/post/work-i-555-bridges-poinsett-county-underway",
+      "https://www.kuaf.com/arkansas-news-from-kuar-kasu-and-ark-public-media/2018-03-14/work-on-i-555-bridges-in-poinsett-county-underway"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_MO_2043",
+    "name": "I-29 NB/SB bridges over Nishnabotna River, Atchison Co. MO",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2021",
+    "end": "2022-08",
+    "evidence": "MoDOT announced rehabilitation of the north- and southbound I-29 bridges over the Nishnabotna near the Iowa line; the northbound span was completed in 2021 and the southbound span was scheduled for completion in early August 2022.",
+    "sources": [
+      "https://www.modot.org/node/23173",
+      "https://www.modot.org/node/25190"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_KS_999905400081191",
+    "name": "US 54 / US 400 EB bridge over BNSF at Ohio St, Wichita KS (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No Ohio Street or BNSF bridge project was found for US 54/400; the KDOT projects located are in Kiowa and Kingman counties.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_AL_008199",
+    "name": "I-85 SB bridge over Calebee Creek, Macon Co. AL",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only inventory databases list a 2020 reconstruction; no ALDOT record of work on this structure was found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_VA_000000000021040",
+    "name": "Granby Street bridge over Lafayette River, Norfolk VA",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2019",
+    "end": "2022",
+    "evidence": "Norfolk's Granby Street bridge over the Lafayette River (deck and supports) rehabilitation began in 2019 with northbound lanes reopened in November 2021; a late-2022 completion was targeted and not confirmed.",
+    "sources": [
+      "https://wydaily.com/latest/local/2019/03/08/heres-how-you-can-find-out-more-about-the-granby-street-bridge-rehab-project/",
+      "https://www.wtkr.com/2019/03/05/granby-street-bridge-renovations-plan-to-start-in-the-spring",
+      "https://www.wtkr.com/news/granby-street-bridge-rehabilitation-project-reopens-northbound-lanes"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_TX_121020005102349",
+    "name": "Business 8 EB main lanes bridge over SH 3 and UP RR, TX (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Searches did not find this bridge or any 2019 project for it.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_IN_003130",
+    "name": "US 12 bridge over CN/IHB railroads and Carey St, Gary IN",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only a third-party inventory record gives a 2022 date; no INDOT or local source confirmed work at Carey Street, and the CN crossing rebuild found is a different location.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_LA_1770309321",
+    "name": "LA 15 Old River Low Sill Control Structure bridge, Concordia Parish LA",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "The Corps' Low Sill dewatering contract was found, but no 2019 reconstruction of the LA 15 structure was located and the dates do not match the NBI record.",
+    "sources": [
+      "https://sam.gov/opp/d5f118bbdf724125be3058eb8f94e93c/view"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MT_U08113000+02381",
+    "name": "S Higgins Ave bridge over Clark Fork River, Missoula MT",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": null,
+    "end": null,
+    "evidence": "Local reports describe MDT replacing the deck and upgrading supports of the Higgins Avenue bridge in a multi-year project, but the articles are undated so the years could not be confirmed.",
+    "sources": [
+      "https://www.kpax.com/news/local-news/reconstruction-of-the-higgins-avenue-bridge-starts-in-february-which-will-cause-disruptions"
+    ],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_MN_07011",
+    "name": "US 14 bridge over Minnesota River at TH 169, Mankato MN",
+    "status": "construction_in_window",
+    "work_type": "rehabilitation",
+    "start": "2024-05",
+    "end": "2024-07",
+    "evidence": "MnDOT reports a concrete mill-and-overlay repair of the Highway 14 Minnesota River bridge at the Highway 169 junction, begun May 6, 2024 and expected to finish mid-July.",
+    "sources": [
+      "https://dot.mn.gov/news/2024/05/17-d7-hwy14.html",
+      "https://www.nujournal.com/news/local-news/2024/04/27/repairs-for-minn-river-bridge-on-hwy-14-to-start-may-6/"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_IN_015320",
+    "name": "US 41 bridge over Wabash River, Fountain Co. IN",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only an inventory record lists a 2021 reconstruction; no INDOT or county source for this structure was found.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_AZ_00846",
+    "name": "US 93 bridge over Burro Creek, Mohave Co. AZ",
+    "status": "no_construction_found",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "ADOT sources place the Burro Creek bridge work in 2006-2008, outside the window, and no 2016-2026 work was found; the NBI 2018 date was not used.",
+    "sources": [
+      "https://azdot.gov/blog-article/throwback-thursday-how-far-weve-come"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_WI_B25005100000000",
+    "name": "WIS 23 bridge over Wisconsin River, Spring Green WI",
+    "status": "construction_in_window",
+    "work_type": "deck",
+    "start": "2020-10",
+    "end": "2021-09",
+    "evidence": "WisDOT's boater guide says work on the WIS 23 bridge over the Wisconsin River ran October 2020 to September 2021 with the deck replaced, and OES Group describes a steel girder rehabilitation with a new deck and bearings.",
+    "sources": [
+      "https://projects.511wi.gov/wp-content/uploads/sites/675/wis23-bridge-boaterguide-9-24.pdf",
+      "https://oescgroup.com/?p=2512"
+    ],
+    "confidence": "medium"
+  },
+  {
+    "site": "nbi_LA_035004500607491",
+    "name": "I-10 bridge over LA 347, St Martin Parish LA (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "A DOTD I-10 widening segment from LA 328 to LA 347 (completion 2022) is nearby, but the 5.2-mile location and the LA 347 crossing were not confirmed.",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_TX_180430036404167",
+    "name": "SRT SB main lanes bridge over SH 289 (Preston Rd), Denton Co. TX",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "No record found for a 2020 reconstruction of this structure; the Preston Road closures found relate to I-635 (LBJ Express).",
+    "sources": [],
+    "confidence": "low"
+  },
+  {
+    "site": "nbi_NE_S28305534",
+    "name": "US 283 bridge over Platte River, Lexington NE (unidentified)",
+    "status": "unknown",
+    "work_type": null,
+    "start": null,
+    "end": null,
+    "evidence": "Only unrelated US 283 street work (2025-26) and an I-80 overpass in Lexington were found; no 2019 Platte River bridge project was located.",
+    "sources": [],
+    "confidence": "low"
+  }
+]

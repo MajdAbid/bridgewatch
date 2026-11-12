@@ -1,0 +1,423 @@
+[
+ {
+  "site": "nbi_MO_3940",
+  "name": "Route M over Osage River (Bates Co.)",
+  "status": "construction_in_window",
+  "work_type": "deck",
+  "start": "2021",
+  "end": "2021",
+  "evidence": "MoDOT closed the Route M bridge over the Osage River for a deck replacement and new driving surface under its Focus on Bridges program and reopened it Aug. 18; the contract completion date of Dec. 2021 places the work in 2021 (year inferred from MoDOT notices and a Sept. 2021 news item).",
+  "sources": [
+   "https://www.modot.org/node/22378",
+   "https://www.modot.org/node/23747"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_120064",
+  "name": "Wilson Pigott Bridge (SR 31 over Caloosahatchee River)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2020-06",
+  "end": null,
+  "evidence": "FDOT project 440055-1 rehabilitated the SR 31 Wilson Pigott drawbridge; Seacoast Inc. began work June 22, 2020 (listed cost $2.6M). The full replacement is only in PD&E and procurement stages and has not been built.",
+  "sources": [
+   "https://swflroads.com/project/440055-1"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_MO_4282",
+  "name": "MO 376 over Fall Creek",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No MoDOT or news record of work on MO 376 over Fall Creek was found; the only reference is an inventory database entry, which is not independent evidence of construction.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MN_27875",
+  "name": "TH 55 ramps over I-35W (Minneapolis)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Found 2022 closures tied to removing downtown Seventh and Eighth Street bridges and the I-35W downtown rebuild, but none confirmed as work on this TH 55 interchange bridge.",
+  "sources": [
+   "https://kstp.com/kstp-news/traffic-news/i-35w-in-downtown-minneapolis-to-close-june-3-6/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NE_S08031446R",
+  "name": "I-80 over South Channel Platte River (Grand Island)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Found 2018 I-80 Grand Island work (repairs and overpass repairs at exits 314 and 318), not a river-crossing replacement; the 2018 reconstruction year appears only in a third-party inventory listing.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_KY_081B00067N",
+  "name": "US 68 over Lawrence Creek (Mason Co.)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2019",
+  "end": null,
+  "evidence": "A KYTC pre-bid meeting (Oct. 2019) describes a repair project, not a replacement, on the US 68 Lawrence Creek bridge (built 1997) to fix abutment settlement; a Maysville news item reports repair work underway, year not stated.",
+  "sources": [
+   "https://transportation.ky.gov/Construction-Procurement/Bulletins/Non-Mandatory%20Pre-Bid%20Meeting%20Minutes%20-%20Mason%20County%20-%20CID%2019-1056.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_CA_340033",
+  "name": "US 101 deck over Alemany Circle (San Francisco)",
+  "status": "construction_in_window",
+  "work_type": "deck",
+  "start": "2020-04",
+  "end": "2020",
+  "evidence": "Caltrans rebuilt about 800 ft of the US 101 deck over Alemany Circle starting April 25, 2020 (moved up during COVID light traffic), with seismic retrofit; the early-May finish target is stated but completion is not confirmed.",
+  "sources": [
+   "https://www.constructionequipmentguide.com/work-starts-on-us-101-bridge-deck-at-alemany-circle/48347?markdown=1",
+   "https://dot.ca.gov/caltrans-near-me/district-4/d4-projects/d4-101-alemanyproject"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_CA_56C0189",
+  "name": "Date Palm Drive bridge over Whitewater River (Cathedral City)",
+  "status": "construction_in_window",
+  "work_type": "widening",
+  "start": "2017-06",
+  "end": "2018-09",
+  "evidence": "A city update (June 2018) reports a roughly $20M widening and seismic retrofit of the Date Palm Drive bridge begun June 2017 with planned completion Sept. 21, 2018; the CEQA filing describes widening from four to six lanes with deck rehabilitation. Final completion is not confirmed.",
+  "sources": [
+   "https://ceqanet.lci.ca.gov/Project/2013081084",
+   "https://www.discovercathedralcity.com/wp-content/uploads/simple-file-list/Cathedral-City-Weekly-Newsletter134-6_7_2018.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_IL_058009800000000",
+  "name": "FAP 322 (US 51) over Sangamon River (Harristown)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Only an inventory listing (with a 2018 reconstruction year) and unrelated Harristown interchange bid notices turned up; no project record for this river bridge.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IL_092000600000000",
+  "name": "I-74 over Salt Fork Vermilion River (west of Danville)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": null,
+  "end": "2022",
+  "evidence": "A Kaskaskia Engineering case study says IDOT planned rehabilitation of both I-74 Salt Fork bridges (superstructure replacement, substructure repair) with estimated completion fall 2022; it is not confirmed which structure is the eastbound one, and the schedule may have slipped.",
+  "sources": [
+   "https://kaskaskiaeng.com/?p=1824"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_CA_42C0718",
+  "name": "Cobb Ranch Blvd over San Joaquin River (Ave 9)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Only inventory database listings were found, and they conflict on county and reconstruction year; no project record confirms construction in the window.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IA_000000000003684",
+  "name": "Scott Avenue bridge over Des Moines River (Des Moines)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2020-04",
+  "end": "2021",
+  "evidence": "The city closed the Scott Avenue bridge April 1, 2020 for rehabilitation (deck overlay, concrete repairs, railings, expansion joints) under the Bridges to Opportunity program; council change orders in Oct. 2020 and Aug. 2021 show the work ran into 2021.",
+  "sources": [
+   "https://patch.com/iowa/des-moines/scott-avenue-bridge-over-des-moines-river-closed-rehabilitation",
+   "https://councildocs.dmgov.org/resolutions/20210809/9.pdf"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_OR_11780A02500094",
+  "name": "DeJong Road bridge over Yamhill River (Bellevue)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No record of a DeJong Road bridge over the Yamhill River near Bellevue was found; the other Yamhill River bridge projects returned do not match this location.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MO_860",
+  "name": "US 54 over MNA Railroad (Cass St underpass, Nevada)",
+  "status": "construction_in_window",
+  "work_type": "deck",
+  "start": "2021-09",
+  "end": "2022-04",
+  "evidence": "MoDOT closed the US 54 bridge over the MNA railroad in Nevada in Sept. 2021 to strip the deck and install a new driving surface, and reopened it on a Thursday, April 7; that weekday matches 2022 but the notice does not state the year.",
+  "sources": [
+   "https://www.modot.org/node/23808",
+   "https://www.modot.org/node/25555"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_CA_531085R",
+  "name": "I-5 northbound over Burbank rail corridor (Burbank)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2020-04",
+  "end": "2021-07",
+  "evidence": "Part of the I-5 North/Empire project in Burbank: the Burbank Blvd I-5 overpass was demolished in a 36-hour closure in late April 2020 and the northbound bridge work was completed in July 2021. Union Pacific and this exact structure are not named in the sources, so identity is uncertain.",
+  "sources": [
+   "https://www.burbankca.gov/newsroom/-/newsdetail/20124/interstate-5-to-be-closed-in-los-angeles-area-on-april-25-27-drivers-must-use-other-routes-during-36-hours-for-bridge-demolition"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_AL_006547",
+  "name": "AL-3 South over Locust Fork Warrior River (Blount Co.)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Searches for a 2021 Alabama 3 bridge replacement over the Locust Fork turned up only unrelated covered-bridge and SR-79 projects.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_ME_2400",
+  "name": "Bridge St over St. John River (Madawaska)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No Bridge Street or US 1 crossing was found; the nearby Madawaska-Edmundston International Bridge is a new structure built about 1,400 ft upstream, not clearly this bridge.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IL_010002100000000",
+  "name": "I-74 over CN railway and Market St (Champaign)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2020-08",
+  "end": "2022",
+  "evidence": "IDOT's roughly $32.6M project replaced two I-74 bridges in Champaign, including the one over the Canadian National rail yard; staged construction began August 2020, and a trade report says the work was on track to finish in November 2022.",
+  "sources": [
+   "https://constructionmagazine.news/CN/article/D009734B-sangamo-construction-rehabs-i-74-bridges-in-champaign-urbana-on-accelerated-schedule",
+   "https://illinois.gov/news/press-release.25062.html"
+  ],
+  "confidence": "high"
+ },
+ {
+  "site": "nbi_TX_181750009301081",
+  "name": "IH 45 NB main lanes over Richland Creek (Navarro Co.)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "TxDOT project lists and inventory records for IH 45 over Richland Creek Relief show no 2018 replacement; no construction record was found.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_DE_1729056",
+  "name": "I-295 SB overpass of US 13 (Farnhurst interchange)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2016-02",
+  "end": "2019-04",
+  "evidence": "The Farnhurst interchange reconstruction ran Feb. 2016 to Apr. 2019 and included replacing the I-295 southbound overpass; the only source is AARoads, a non-agency site, and no DelDOT record was seen.",
+  "sources": [
+   "https://www.aaroads.com/guides/i-295-south-de"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_IN_042110",
+  "name": "I-70 over CSX Wye tracks (Indianapolis)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2020 reconstruction was found; an INDOT STIP entry lists concrete pavement restoration on I-70 at the CSX Wye tracks for 2024-2025, which is pavement work and not confirmed as bridge rehabilitation.",
+  "sources": [
+   "https://in.gov/indot/files/STIP_M24-73.pdf"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IN_040800",
+  "name": "I-69 NB over Pigeon Creek (Steuben Co.)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "The only 2019 reconstruction date is in an inventory listing for this bridge; searches found no INDOT or news record of the work.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_121020005008109",
+  "name": "US 290 over Jones Road (Harris Co.)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2018 bridge reconstruction at US 290 and Jones Road was found; the 2018 US 290 widening near FM 1960 may cover this corridor but no record names this crossing.",
+  "sources": [
+   "https://www.pressreader.com/usa/houston-chronicle/20180517/281930248632721"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IA_000000000041510",
+  "name": "I-35/I-80 over Des Moines River and path (Des Moines)",
+  "status": "construction_in_window",
+  "work_type": "widening",
+  "start": "2019",
+  "end": "2021",
+  "evidence": "An AARoads photo caption says construction from 2019 to 2021 expanded the bridges carrying I-35/I-80 over the Des Moines River; nothing was found specifically on the path beneath or on southbound-only work.",
+  "sources": [
+   "https://www.aaroads.com/guides/i-035-080-west-ia"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_041880027501037",
+  "name": "I-40 EB over Julian/Wolfin St (Amarillo)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "A TxDOT update from Oct. 2021 mentions milling at the Georgia and Julian intersection within the I-40 corridor program; no record was found of reconstruction of this overpass.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IL_081004000000000",
+  "name": "US 67 over Rock River (Milan to Rock Island)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2019",
+  "end": "2019",
+  "evidence": "IDOT's $8.7M contract repaired structural steel and bridge decks on the three US 67 bridges spanning the Rock River between Milan and Rock Island, with lane reductions until late November 2019; the source does not name the South Channel span specifically.",
+  "sources": [
+   "https://www.wvik.org/post/project-begins-fix-us-67-bridges-rock-island-milan"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_UT_3C830",
+  "name": "I-215 EB to I-15 SB ramp over Union Pacific RR (Salt Lake Co.)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "The only 2019 reconstruction date is in a third-party inventory listing; UDOT pages found do not confirm work on this ramp.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_VA_000000000003156",
+  "name": "Route 11 (Lee Hwy) over James River (Buchanan)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": null,
+  "end": "2023",
+  "evidence": "Brayman's VDOT project page describes rehabilitation of the Route 11 bridge over the James River at Buchanan (superstructure patching, expansion dam replacement) with a Sept. 2023 completion; the page does not name the counties, so the match is likely but not certain.",
+  "sources": [
+   "https://www.brayman.com/projects/vdot-h03-bridge-rehabilitation"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NE_S48000247A",
+  "name": "SB US-75 to EB Hwy 480 ramp (28th and Dodge, Omaha)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No record of a 2022 bridge replacement at the 28th and Dodge interchange was found; results covered other I-480 work.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NM_000000000008537",
+  "name": "US 550 SBL over Rio Grande (Bernalillo)",
+  "status": "construction_in_window",
+  "work_type": "new",
+  "start": "2019-10",
+  "end": "2022-07",
+  "evidence": "A $23.8M NMDOT project starting Oct. 2019 built a new bridge over the Rio Grande north of the existing ones and widened US 550; the rehabilitation of the southern bridge half was expected to finish by end of July 2022.",
+  "sources": [
+   "https://sandovalcountynm.gov/?p=9621"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_KS_000000000870300",
+  "name": "Ridge Rd over Big Arkansas River (Valley Center)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No Ridge Road bridge project was found; a Sedgwick County solicitation for a replacement over an Arkansas River tributary (bridge #805-E-3200) may relate but the road name is not stated.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NE_S12900107L",
+  "name": "I-129 / US-75 over Crystal Lake (Dakota City)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No 2021 reconstruction was found for the I-129/US 75 structure at Crystal Lake; the results were route guides dated 2015-2020.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MO_4442",
+  "name": "MO 34 over St. Francis River",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "A MoDOT notice reports rehabilitation of the MO 34 bridge over the St. Francis River in Wayne County near Silva, with no date given; the match to this record and the year are not confirmed.",
+  "sources": [
+   "https://www.modot.org/node/25207"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_KS_999907000892501",
+  "name": "Croco Road over I-70 (Topeka, Shawnee Co.)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": "2021-03",
+  "end": "2021-06",
+  "evidence": "KDOT ran a $202,300 bridge repair on I-70 at the SE Croco Road junction from March 8 to about mid-June 2021; this is a minor repair rather than a replacement or major rehabilitation, so it is classed as other.",
+  "sources": [
+   "https://www.ksdot.gov/Assets/wwwksdotorg/bureaus/TopekaMetro/pdf2021/BridgerepairoverI-70inShawneeCountytobeginMarch8.pdf",
+   "https://www.wibw.com/2021/03/07/bridge-work-begins-monday-at-i-70-and-se-croco-road"
+  ],
+  "confidence": "medium"
+ }
+]

@@ -1,0 +1,549 @@
+[
+ {
+  "site": "nbi_KY_026B00082N",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Searches found no project or news for HR-9006 over Red Bird River in Leslie County.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MT_000000201908003",
+  "name": "Yellowstone River Bridge, Billings Bypass Phase 2 (Lockwood to Billings Heights)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020",
+  "end": null,
+  "evidence": "MDT project sources say construction on the Yellowstone River bridge began in late 2020, with work restarting in May 2022 and completion expected by end of summer 2022 (not confirmed as finished).",
+  "sources": [
+   "https://www.mdt.mt.gov/pubinvolve/billingsbypass/docs/20220516-PressRelease.pdf",
+   "https://www.constructionequipmentguide.com/wadsworth-starts-construction-on-yellowstone-river-bridge/50701?markdown=1"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_022200000813530",
+  "name": "I-820 East Loop / SH 121 direct connectors (Ramp A, Trinity River and TRE crossing)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2018-07",
+  "end": null,
+  "evidence": "TxDOT's I-820 East Loop project started July 2018 and includes new direct connectors to SH 121; an Oct 2022 city update said old I-820 bridges over SH 121 and the Trinity Railway Express were being removed.",
+  "sources": [
+   "https://fortworthtexas.gov/news/2022/10/820-update"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NY_000000001019700",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a Route 28 bridge over Esopus Creek at this location; results only covered Route 28A Five Arches bridge in Boiceville, a different structure.",
+  "sources": [
+   "https://hudsonvalleyone.com/2021/10/29/nyc-dep-announces-33-million-project-to-replace-two-bridges-on-route-28a"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000055692",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a US 219 bridge over Buffalo Creek; results covered the Miller Road (T-685) bridge, a different structure.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_IN_042190",
+  "name": "I-70 bridge over White River at 4 Streets (Indianapolis)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": "2020",
+  "end": null,
+  "evidence": "Bridge inventory data lists a 2020 reconstruction; a state fact sheet describes the I-65/I-70 North Split reconstruction starting in late 2020 that replaces or rehabilitates interchange bridges, but does not name this bridge.",
+  "sources": [
+   "https://bridgecondition.com/bridge/indiana/in-042190",
+   "https://secure.in.gov/indot/files/North-Split-Fact-Sheet.pdf"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MO_13133",
+  "name": "Compton Avenue bridge over rail lines (St. Louis)",
+  "status": "unknown",
+  "work_type": "replacement",
+  "start": null,
+  "end": null,
+  "evidence": "Nov 2025 coverage says full replacement of the 114-year-old bridge was expected to start summer 2026 after bids in Dec 2025; start not confirmed.",
+  "sources": [
+   "https://www.firstalert4.com/2025/11/26/citys-quick-bumpy-fixes-compton-avenue-bridge-come-ahead-full-replacement-next-summer"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NY_000000005502200",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for Route 987G over Croton Dam Road / New Croton Reservoir replacement; results only covered the 2005 spillway bridge.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_MO_3214",
+  "name": "St. Clair County Route ZZ bridge over Truman Lake",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": "2020-05",
+  "end": "2020-09",
+  "evidence": "MoDOT notice says the Route ZZ bridge over Truman Lake closed May 2020 for deck removal and replacement, with completion expected by mid to late September 2020.",
+  "sources": [
+   "https://www.modot.org/node/18756",
+   "https://www.modot.org/projects/st-clair-county-routes-c-zz-bridge-rehabilitation-over-truman-lake-completed"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_OK_332450000000000",
+  "name": "E1530 culvert over creek near Ashland (Pittsburg County)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2023",
+  "end": null,
+  "evidence": "Bridge database lists this E1530 creek structure as built in 2023; no news or contract source found.",
+  "sources": [
+   "https://bridgelookup.com/bridge/e1530-over-creek-442192"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000039280",
+  "name": "I-676 / Vine Street ramp A (I-76 WB)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Nearby I-676 bridge replacements over 18th-22nd streets ran 2015-2018 and had overnight closures in 2016 and 2017, but no source ties them to this ramp.",
+  "sources": [
+   "https://www.phillymag.com/2016/11/14/i-676-construction-closures/",
+   "https://www.phillymag.com/news/2017/06/05/i-676-close-night-bridge-construction/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_210310AA0223001",
+  "name": "South Port Connector Road (Port of Brownsville)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020-08",
+  "end": null,
+  "evidence": "Port of Brownsville project road to SH 4 with two bridges over wetlands; construction began August 2020, and a March 2022 KRGV report gave a scheduled opening of March 4 2022.",
+  "sources": [
+   "https://www.portofbrownsville.com/progress-report-south-port-connector-road/",
+   "https://www.krgv.com/news/new-connector-road-to-assist-spacex-with-its-expansion/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_PA_000000000002868",
+  "name": "McKeesport-Duquesne Bridge ramp A (SR 0837 SB)",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search was rate-limited and returned no source for a 2018 ramp reconstruction; input data lists reconstruction in 2018.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_240720255204327",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for an SL 375 bridge over UP/BNSF rail and US 85; results covered other Loop 375 projects.",
+  "sources": [
+   "https://www.tdlr.texas.gov/TABS/Search/Print/TABS2025019067"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NY_000000001055789",
+  "name": "I-678 (Van Wyck Expressway) bridge over Flushing Creek / Meadow Lake",
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search was rate-limited; no source found for a 2022 reconstruction.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_CT_03160A",
+  "name": "I-84 EB bridge 03160A over Sigourney Street (Hartford)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": null,
+  "end": null,
+  "evidence": "CTDOT 2026 advisory covers rehabilitation of bridges 03160A and 03160B over Sigourney Street, awarded to Rotha Contracting with completion scheduled September 1, 2026.",
+  "sources": [
+   "https://portal.ct.gov/dot/ctdot-construction-advisories/2026/rehabilitation-of-bridges-carrying-i-84-east-and-westbound-in-hartford"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_CT_00571A",
+  "name": "Commodore Isaac Hull Memorial Bridge (Route 8 over Housatonic River, Exit 14)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2017-05",
+  "end": null,
+  "evidence": "CTDOT 2017 notice: full rehabilitation of the Route 8 Housatonic bridge underway, with the Route 110 northbound on-ramp closed from May 2017 until February 2019 (scheduled completion).",
+  "sources": [
+   "https://portal.ct.gov/dot/ctdot-construction-advisories/2017/closure-of-route-8-northbound-on-ramp-in-shelton",
+   "https://en.wikipedia.org/wiki/Commodore_Isaac_Hull_Memorial_Bridge"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_871182",
+  "name": "SR 90 (SW 8th St / Tamiami Trail) bridge west of SW 177 Ave",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2015-02",
+  "end": "2018-11",
+  "evidence": "FDOT Krome Avenue project (SR 90 portion, widening over C-4 canal) began Feb 2015 and is listed as completed Nov 2018; bridge records show a 2018 build year, but the link to this specific bridge is unconfirmed.",
+  "sources": [
+   "https://www.fdotmiamidade.com/current-projects/krome-avenue/sr-977krome-ave-from-sr-94kendall-dr-to-north-of-sr-90sw-8-strtamiami-trail.html",
+   "https://bridgelookup.com/bridge/91020"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_180610019603507",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search was rate-limited; no source found for Dickerson Parkway over IH 35E and DCTA rail.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_PA_000000000005221",
+  "name": "Penn Street Bridge (US 422 Business) over Schuylkill River, Reading",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": null,
+  "end": null,
+  "evidence": "PennDOT rehabilitation of the 1913 Penn Street Bridge (about $42 million) was covered in a 2020 ASCE webinar; start and end dates for the work are not stated.",
+  "sources": [
+   "https://sections.asce.org/philadelphia/node/339",
+   "https://americastransportationawards.org/pennsylvania-department-of-transportation-penn-street-bridge-rehabilitation/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NY_000000001007670",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a Route 10 bridge over Cannonsville Reservoir reconstruction.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_FL_870941",
+  "name": "Ramp A-2A MM 27.2 over HEFT/SR 836/NW 12 St/RR",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2023",
+  "end": null,
+  "evidence": "Bridge inventory records list this ramp as built in 2023, within the larger I-395/SR 836/I-95 Connecting Miami project whose completion was later pushed toward 2027.",
+  "sources": [
+   "https://bridgecondition.com/bridge/florida/fl-870941",
+   "https://www.cbsnews.com/miami/news/highway-officials-video-800m-project-i-395-sr-836-i-95/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_142270011308497",
+  "name": "US 290 bypass bridge over William Cannon Drive (Oak Hill Parkway, Austin)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2025",
+  "end": null,
+  "evidence": "Community Impact listings from fall and Dec 2025 describe the William Cannon Drive bypass bridge closed during late-2025 tie-in work, and a KXAN report says the westbound US 290 mainlanes and the new bridge over William Cannon Drive opened (date not shown).",
+  "sources": [
+   "https://editions.communityimpact.com/view/653375311/15/",
+   "https://www.kxan.com/traffic/route-opens-allowing-non-stop-travel-between-austin-dripping-springs/amp/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_022200237405726",
+  "name": "I-20 WB ramp bridge over IH 20 (Southeast Connector, Fort Worth)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": null,
+  "end": "ongoing",
+  "evidence": "Southeast Connector project rebuilds and widens about 16 miles of I-20 from Forest Hill Drive to Little Road, $2.1 billion, with completion expected by 2027; a Jan 2026 closure notice shows active work; this specific bridge is not named.",
+  "sources": [
+   "https://www.arlingtontx.gov/News-Articles/2026/January/Southeast-Connector-WB-I-20-Overnight-Closure-at-I-820-Interchange"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_FL_750648",
+  "name": "SR 91 Turnpike ramp bridge at I-4 / SR 400 interchange (Orlando)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": null,
+  "evidence": "Middlesex Corp. design-build for FDOT/Turnpike widened ramps at the I-4 interchange and built a new bridge for the Ramp C alignment; no completion year is given in the source.",
+  "sources": [
+   "https://middlesexco.com/projects/sr-91-at-i-4-sr-400-interchange-improvements/"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_CA_560896E",
+  "name": "15/91 Express Lanes Connector (Corona)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2021-04",
+  "end": "2023-11",
+  "evidence": "RCTC and Caltrans built the 15/91 Express Lanes Connector, with construction April 2021 to November 2023; RCTC announced the opening on November 21, 2023.",
+  "sources": [
+   "https://rctc.org/15-91connector",
+   "https://www.foxla.com/news/15-91-express-lanes-connector-opens-corona-riverside-county"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_110110",
+  "name": "SR 46 wildlife crossing bridge (Wekiva Parkway Section 6)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2019",
+  "end": null,
+  "evidence": "Wekiva Parkway Section 6 along SR 46 began construction Oct 2017; Florida Politics reports river and wildlife bridge construction began in 2019; sources cite an expected finish in 2021.",
+  "sources": [
+   "https://floridapolitics.com/?p=252459",
+   "https://www.wekivaparkway.com/wpcms/data/img/uploads/files/1513_WP_Section6_FactSheet_comp spring 2021.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_MO_552",
+  "name": "I-435 bridge over Missouri River (Kansas City)",
+  "status": "construction_in_window",
+  "work_type": "deck_replacement",
+  "start": null,
+  "end": null,
+  "evidence": "MoDOT describes a two-year rehabilitation of the I-435 Missouri River bridge that replaces the bridge deck and reinforces the steel, with work slated to finish around December 2021.",
+  "sources": [
+   "https://www.modot.org/node/16129",
+   "https://www.modot.org/node/18008"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_PA_000000000018578",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "No source found for a 2018 US 22 replacement over Norfolk Southern in Huntingdon; results covered a bill naming a bridge and a 2026 Cambria County project.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NY_000000001079602",
+  "name": "Route 17 / I-81 Prospect Mountain interchange bridge over Chenango River (Binghamton)",
+  "status": "unknown",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": null,
+  "evidence": "Prospect Mountain project Phase II adds two new NY 17 bridges over the Chenango River as direct connect ramps; the sources give no dates for this structure.",
+  "sources": [
+   "https://www.constructionequipmentguide.com/152m-binghamton-ny-project-reaches-milestone/39903?markdown=1"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_FL_750868",
+  "name": "SR 429 NB Ramp K bridge (Orange County)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2018",
+  "end": null,
+  "evidence": "Bridge database lists this SR 429 NB Ramp K structure as built in 2018; no contract or construction dates were found.",
+  "sources": [
+   "https://bridgecondition.com/bridge/florida/fl-750868"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_TX_142270026501134",
+  "name": "US 183 / SH 71 interchange bridges (183 South project, Austin)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2019-04",
+  "end": null,
+  "evidence": "A Mobility Authority notice tied an April 2019 SH 71 closure to bridge replacement at the US 183 and SH 71 interchange as part of the 183 South Project, which was projected to open in 2020.",
+  "sources": [
+   "https://mobilityauthority.com/press/lane-closure-sh71-20190426"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_141060041702003",
+  "name": "FM 110 North bridge over SH 21 (Hays County)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2022-03-01",
+  "end": "2023-12",
+  "evidence": "Webber LLC began FM 110 North construction March 1 2022, including a bridge over SH 21; TxDOT account reported by KVUE says it was finished December 2023.",
+  "sources": [
+   "https://www.constructionequipmentguide.com/webber-unclogs-notorious-texas-bottleneck/63687?markdown=1",
+   "https://communityimpact.com/san-marcos-buda-kyle/transportation/39m-extension-of-fm-110-opens"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_FL_703009",
+  "name": "NASA Causeway (SR 405) bridge over Indian River, Titusville",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2021-12",
+  "end": null,
+  "evidence": "The $126 million SR 405 NASA Causeway replacement began construction in December 2021; FDOT opened the first of two new high-rise bridges on June 9 2023.",
+  "sources": [
+   "https://news.yahoo.com/nasa-causeway-replacement-bridge-opens-155601386.html?fr=sycsrp_catchall",
+   "https://news.yahoo.com/ceremony-kicks-off-126-million-224901470.html"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_180430013511254",
+  "name": "Dallas North Tollway southbound bridge over US 380 (Collin County)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020-02",
+  "end": null,
+  "evidence": "NTTA's new four-lane DNT bridge over US 380 began construction February 2020; a later report says the southbound lanes are open while northbound was still a work zone (date not shown).",
+  "sources": [
+   "https://princetonherald.com/2020/02/27/work-begins-on-dnt-extension-over-us-380/",
+   "https://communityimpact.com/frisco/transportation/dallas-north-tollway-bridges-southbound-lanes-over-us-380-open/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NH_006502010002400",
+  "name": "US 4 / NH 16 (Spaulding Turnpike) southbound bridge over Little Bay Road (Little Bay Bridge approach)",
+  "status": "construction_in_window",
+  "work_type": "replacement",
+  "start": "2018-04-02",
+  "end": null,
+  "evidence": "NHDOT shifted southbound lanes onto a new alignment effective April 2 2018 for Little Bay Bridge reconstruction; a Sept 2018 update expected the southern approach in service in November 2018.",
+  "sources": [
+   "https://www.newington-dover.com/documents/construction_page/Spaulding%20Turnpike%20traffic%20shift%204-3-18.pdf",
+   "https://www.newington-dover.com/documents/construction_page/2018-09-04%20Project%20Update.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NJ_1300O29",
+  "name": null,
+  "status": "unknown",
+  "work_type": null,
+  "start": null,
+  "end": null,
+  "evidence": "Search returned no source for a CR 33 bridge over Branchport Creek; results covered a different Florence Avenue bridge in Union Beach.",
+  "sources": [],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_UT_035252F",
+  "name": "Terminal Drive (SLC International Airport terminal roadway)",
+  "status": "construction_in_window",
+  "work_type": "other",
+  "start": "2016",
+  "end": null,
+  "evidence": "Terminal Drive was rerouted in 2016 for the Terminal Redevelopment Program, with a 2019 exit detour planned until the new airport opened in September 2020; a May 2026 KSL report describes a repaving project on Terminal Drive.",
+  "sources": [
+   "https://www.Slcairport.Com/assets/pdfDocuments/Press-Releases/2016/Airport-Traffic-Pattern-to-Shift-on-Terminal-Drive.pdf",
+   "https://www.deseret.com/utah/2019/8/15/20807651/salt-lake-airport-new-exit-road"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_FL_871199",
+  "name": "I-395 WB bridge, Midtown Interchange (Miami)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": null,
+  "end": "ongoing",
+  "evidence": "The $802M I-395 rebuild by FDOT and MDX includes the signature bridge over Biscayne Blvd and NE 2nd Ave; the latest report found says completion is expected late 2027. This specific bridge is not named.",
+  "sources": [
+   "https://www.equipmentworld.com/roadbuilding/article/14970688/miamis-i395-to-receive-major-reconstruction"
+  ],
+  "confidence": "low"
+ },
+ {
+  "site": "nbi_NJ_1607171",
+  "name": "US 46 EB bridge over Ramp K and connectors (Route 3 / Route 46 interchange, Clifton-Little Falls)",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020-05",
+  "end": null,
+  "evidence": "NJDOT notice dated May 2020 announced ramp closures as the Route 3/46 interchange project advanced; an Oct 2023 notice says the project was nearing completion, with four new bridge structures in Contract B.",
+  "sources": [
+   "https://nj-dot.nj.gov/transportation/uploads/comm/news/details/comm_np_20200528_150708_Lower_Notch_Rd_and_Valley_Rd_ramps_to_close_as_Rt_3_Rt_46_interchange_improvement_project_advances.pdf",
+   "https://nj-dot.nj.gov/transportation/uploads/comm/news/details/comm_np_20231027_120357_Route46rampclosureanddetourbeginstonightasinterchangeimpovementprojectnearscompletion.pdf"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_NY_000000001007350",
+  "name": "Kingston-Port Ewen Suspension Bridge (Wurts St / Route 984, over Rondout Creek)",
+  "status": "construction_in_window",
+  "work_type": "rehabilitation",
+  "start": "2020-09",
+  "end": "2024-07",
+  "evidence": "NYSDOT rehabilitated the Kingston-Port Ewen Suspension Bridge between September 2020 and July 2024 for $63 million, per the America's Transportation Awards write-up. It was a rehabilitation, not a replacement.",
+  "sources": [
+   "https://americastransportationawards.org/2025/07/07/new-york-rehabilitation-of-the-kingston-port-ewen-suspension-bridge/"
+  ],
+  "confidence": "medium"
+ },
+ {
+  "site": "nbi_TX_180570051802007",
+  "name": "SH 183 / Loop 12 (Irving Interchange) LP 12 NB ramp bridge",
+  "status": "construction_in_window",
+  "work_type": "new_bridge",
+  "start": "2020",
+  "end": null,
+  "evidence": "TxDOT Irving Interchange project rebuilding the SH 183 / Loop 12 interchange began late 2020 and was anticipated to be complete mid-2024; a fall 2023 update said it was 81% complete with Loop 12 bridge work underway.",
+  "sources": [
+   "https://www.txdot.gov/projects/projects-studies/dallas/irving-interchange.html"
+  ],
+  "confidence": "low"
+ }
+]

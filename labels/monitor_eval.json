@@ -1,0 +1,54 @@
+{
+ "weights": {
+  "detector": 0.75,
+  "activity": 0.25
+ },
+ "auc": {
+  "all": 0.895,
+  "matched on length + region": 0.835,
+  "NY NJ CT PA": 0.749,
+  "rest of US": 0.907,
+  "over water": 0.833,
+  "over land": 0.905,
+  "pos = NBI new": 0.947,
+  "pos = reconstr./web": 0.659
+ },
+ "auc_detector_only": {
+  "all": 0.888,
+  "matched on length + region": 0.825,
+  "NY NJ CT PA": 0.747,
+  "rest of US": 0.896,
+  "over water": 0.827,
+  "over land": 0.898,
+  "pos = NBI new": 0.938,
+  "pos = reconstr./web": 0.654
+ },
+ "ops": {
+  "prec@80rec_all": 0.871,
+  "prec@80rec_tristate": 0.366,
+  "rec@90prec_all": 0.753,
+  "base_rate_tristate": 0.263
+ },
+ "thresholds": {
+  "likely": 0.5329971181556196,
+  "watch": 0.3253602305475504,
+  "s1_recent": 1.19
+ },
+ "n_sites": 1736,
+ "status_check": {
+  "flagship": {
+   "ongoing": 10,
+   "finished": 20,
+   "recall": 0.4,
+   "false_alarm": 0.25,
+   "precision": 0.444
+  },
+  "bridges": {
+   "ongoing": 17,
+   "finished": 182,
+   "recall": 0.529,
+   "false_alarm": 0.11,
+   "precision": 0.31
+  }
+ }
+}
