@@ -6,7 +6,7 @@ import csv, json
 import numpy as np
 from site_model import auc, data
 from experiments import prec_at_rec, rec_at_prec
-from monitor import L, W, status_check
+from monitor import L, final_score, status_check
 
 rng = np.random.default_rng(0)
 N = 2000
@@ -29,8 +29,7 @@ def main():
     sites = [s for s in D["site"] if s in det and s in act]
     idx = {s: i for i, s in enumerate(sites)}
     a = np.array([float(det[s]["detector"]) for s in sites]); b = np.array([float(act[s]["score"]) for s in sites])
-    r = lambda v: v.argsort().argsort() / (len(v) - 1)
-    oof = ((1 - W) * r(a) + W * r(b))[[idx[s] for s in F["site"]]]
+    oof = final_score(a, b)[[idx[s] for s in F["site"]]]
     out = {"auc": {}, "ops": {}}
     for g in ("all", "matched on length + region", "NY NJ CT PA", "pos = NBI new", "pos = reconstr./web"):
         m = np.where(groups[g])[0]

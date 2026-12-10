@@ -10,12 +10,12 @@ plus the data centers in labels/datacenters.csv (nbi_cls "datacenter", label fro
 Usage: <venv>/bin/python site_features.py"""
 import csv
 import numpy as np, torch
-from fetch_naip import ROOT, SITES
+from fetch_naip import ROOT, SITES, C40
 from track_data import YEARS_S2
 from track_model import load_model
 
 DEV = "mps" if torch.backends.mps.is_available() else "cpu"
-C64, C40 = slice(32, 96), slice(44, 84)
+C64 = slice(32, 96)
 
 
 def annual(x):

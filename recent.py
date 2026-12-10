@@ -7,9 +7,9 @@ Per site, 400 m box, Sentinel-2 quarterly composites (bands B2 B3 B4 B8 B11 B12)
 Writes labels/recent.csv. Usage: python3 recent.py"""
 import csv
 import numpy as np
-from fetch_naip import ROOT, SITES
+from fetch_naip import ROOT, SITES, C40
 
-C40, B = slice(44, 84), [1, 2, 3, 7, 11, 12]
+B = [1, 2, 3, 7, 11, 12]
 
 
 def s2_recent(d):

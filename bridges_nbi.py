@@ -11,10 +11,10 @@ Usage: python3 bridges_nbi.py <nbi_dir> [n_stable] [n_pos_us] [n_stable_us]   (n
 import csv, math, random, sys
 from collections import Counter
 from pathlib import Path
+from fetch_naip import HOME
 
 OUT = Path(__file__).parent / "labels" / "bridges.csv"
 MIN_LEN, SEP_KM = 150, 1.0
-HOME = ("NY", "NJ", "CT", "PA")
 
 
 def dms(s, w):  # NBI DDMMSSss / DDDMMSSss -> degrees

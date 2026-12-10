@@ -1,6 +1,9 @@
 import json, urllib.request, pathlib, sys
 from PIL import Image, ImageDraw
 
+HOME = ("NY", "NJ", "CT", "PA")   # the four-state area reported separately
+C40 = slice(44, 84)                # the 400 m box around the bridge, in the 128 x 128 px square
+
 # name -> (lat, lon); geocoded via Nominatim
 SITES = {
     "portal_north":      (40.75348, -74.09525),

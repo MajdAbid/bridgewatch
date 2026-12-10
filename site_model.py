@@ -13,10 +13,8 @@ import json
 import numpy as np, torch, torch.nn as nn
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
-from fetch_naip import ROOT
+from fetch_naip import ROOT, HOME, C40
 
-HOME = {"NY", "NJ", "CT", "PA"}
-C40 = slice(44, 84)
 FOLDS, REPEATS, EPOCHS = 5, 5, 300
 torch.set_num_threads(4)
 

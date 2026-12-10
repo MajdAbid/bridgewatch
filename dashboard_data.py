@@ -1,9 +1,6 @@
 """Data files for the monitoring dashboard -> labels/dashboard/*.json
   sites.json     one row per monitored site: who, where, label, model score and band, outcome against the label, onset near the bridge
   onsets.json    per site and year: hectares of lasting change near the bridge (400 m box) whose onset falls in that year (track.py)
-  eval.json      out-of-fold AUC per model and subgroup (site_model.py)
-  curve.json     learning curve of the best model
-  criteria.json  stakeholder acceptance criteria: target (proposed), measured result, verdict
 and the visual evidence per site in dashboard/proof/<site>/:
   strip.jpg      Sentinel-2 true colour, one annual median per year 2016-2026, 400 m box marked
   change.png     latest year with lasting-change pixels coloured by onset year (viridis 2016-2026), 400 m box in white
@@ -18,13 +15,11 @@ from multiprocessing import Pool
 import numpy as np
 from PIL import Image, ImageDraw
 from matplotlib import colormaps
-from fetch_naip import ROOT, SITES
+from fetch_naip import ROOT, SITES, HOME, C40
 from track_data import YEARS_S2
 
 L = ROOT.parent / "labels"
 OUT = L / "dashboard"
-HOME = {"NY", "NJ", "CT", "PA"}
-C40 = slice(44, 84)
 
 
 def onset_years(site):
@@ -149,42 +144,9 @@ def main():
     for x, r in zip(sites, scores):  # production status (monitor.py) overrides the activity model's own
         x["status"] = r.get("status") or x["status"]
         x["s1_recent"] = float(r["s1_recent"]) if r.get("s1_recent") else None
-    ev = json.load(open(L / "site_eval.json"))
-    evrows = [dict(model=k, group=g, auc=v["mean"], sd=v["sd"], n_pos=ev["group_sizes"][g][0], n_neg=ev["group_sizes"][g][1])
-              for k, gs in ev["auc"].items() for g, v in gs.items()]
-    curve = [dict(train_sites=int(n), auc=v["mean"], sd=v["sd"]) for n, v in ev["learning_curve"].items()]
-
-    # criteria: measured from the rows above
-    lab = [x for x in sites if x["group"] in ("Tristate bridge", "US bridge") and x["truth"] in ("construction", "no construction")]
-    def prec_at_recall(rows, r=0.8):
-        rows = sorted(rows, key=lambda x: -x["score"]); y = np.array([x["truth"] == "construction" for x in rows])
-        tp = np.cumsum(y); k = int(np.argmax(tp / y.sum() >= r)); return float(tp[k] / (k + 1)), float(y.mean())
-    p_home, base_home = prec_at_recall([x for x in lab if x["group"] == "Tristate bridge"])
-    flag = [x for x in sites if x["group"] == "Flagship project" and x["truth"] == "construction"]
-    on = lambda x: x["onset_est"] or x["main_onset_year"]  # activity model's onset, else track.py's rule
-    dated = [x for x in lab if x["truth"] == "construction" and x["start"][:4].isdigit() and on(x)]
-    within = np.mean([abs(on(x) - int(x["start"][:4])) <= 1 for x in dated])
-    ended = [x for x in lab if x["truth"] == "construction" and x["end"][:4].isdigit() and x["finish_est"]]
-    within_end = np.mean([abs(x["finish_est"] - int(x["end"][:4])) <= 1 for x in ended])
-    mon = json.load(open(L / "monitor_eval.json")) if (L / "monitor_eval.json").exists() else None  # production scorer (monitor.py)
-    A = (lambda g: mon["auc"][g]) if mon else (lambda g: ev["auc"][ev["best"]][g]["mean"])
-    src = "monitor.py production score" if mon else "site_model.py"
-    criteria = [
-        ("New or replaced bridges are told apart from quiet bridges", "AUC", 0.85, A("pos = NBI new"), f"{src}, positives = NBI new"),
-        ("Holds when bridges are matched on length and region", "AUC", 0.75, A("matched on length + region"), f"{src}, length-matched pairs"),
-        ("Works in the client's region (NY NJ CT PA)", "AUC", 0.75, A("NY NJ CT PA"), f"{src}, tristate bridges"),
-        ("Rehabilitation work is detected", "AUC", 0.70, A("pos = reconstr./web"), f"{src}, positives = reconstructions"),
-        ("Tristate flags are mostly real at 80 % recall", "precision", 0.60, p_home, f"out-of-fold scores, base rate {base_home:.0%}"),
-        ("Flagship projects under construction are flagged (likely or watch)", "share", 0.80,
-         np.mean([x["band"] != "quiet" for x in flag]), f"{len(flag)} projects with construction in their timelines"),
-        ("Onset year within 1 year of the reported start", "share", 0.70, float(within), f"{len(dated)} dated positives, activity-model onset (onset_model.py)"),
-        ("Completion year within 1 year of the reported end (added 2026-10-27)", "share", 0.70, float(within_end), f"{len(ended)} positives with a reported end year"),
-    ]
-    crit = [dict(id=i, criterion=c, metric=m, target=t, result=round(float(r), 3), verdict="met" if r >= t else "not met", evidence=e)
-            for i, (c, m, t, r, e) in enumerate(criteria, 1)]
-    for name, rows in (("sites", sites), ("onsets", onsets), ("eval", evrows), ("curve", curve), ("criteria", crit)):
+    for name, rows in (("sites", sites), ("onsets", onsets)):
         json.dump(rows, open(OUT / f"{name}.json", "w"))
-    print(len(sites), "sites", len(onsets), "onset rows"); print(json.dumps(crit, indent=0))
+    print(len(sites), "sites", len(onsets), "onset rows")
 
 
 if __name__ == "__main__":

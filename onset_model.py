@@ -103,7 +103,6 @@ def main():
     T, M = targets(F, y)
     X = inputs(F, use_s1)
     lab = {r["site"]: r for r in csv.DictReader(open(L / "bridge_labels.csv"))}
-    rule = {r["site"]: r["main_onset_year"] for r in json.load(open(L / "dashboard" / "sites.json"))}
     Psum = np.zeros((len(y), 11))
     res, ops, P0 = {g: [] for g in groups}, {"prec@80rec_all": [], "prec@80rec_tristate": [], "rec@90prec_all": []}, None
     on_hit, fin_hit = [], []
@@ -123,13 +122,9 @@ def main():
         if rep == 0:
             P0 = P
         print("repeat", rep, round(res["all"][-1], 3), "onset<=1y", round(on_hit[-1], 3), "finish<=1y", round(fin_hit[-1], 3), flush=True)
-    dated = [i for i, s in enumerate(F["site"]) if st[i] > 0 and rule.get(s)]
     m = lambda v: dict(mean=round(float(np.mean(v)), 3), sd=round(float(np.std(v)), 3))
-    on0, _ = onset_finish(P0)
     out = dict(inputs="s2+ae+trk+naip" + ("+s1" if use_s1 else ""), auc={g: m(v) for g, v in res.items()}, ops={k: m(v) for k, v in ops.items()},
-               onset_within_1y=m(on_hit), finish_within_1y=m(fin_hit), n_onset=int((st > 0).sum()), n_finish=int((en > 0).sum()),
-               same_sites_as_rule=dict(n=len(dated), model=round(float(np.mean([abs(on0[i] - st[i]) <= 1 for i in dated])), 3),
-                                       rule=round(float(np.mean([abs(rule[F["site"][i]] - st[i]) <= 1 for i in dated])), 3)))
+               onset_within_1y=m(on_hit), finish_within_1y=m(fin_hit), n_onset=int((st > 0).sum()), n_finish=int((en > 0).sum()))
     tag = "onset" + ("" if use_s1 else "_nos1")
     json.dump(out, open(L / f"{tag}_eval.json", "w"), indent=1)
     np.savez_compressed(L / f"{tag}_oof.npz", P=P0, site=F["site"], y=y)

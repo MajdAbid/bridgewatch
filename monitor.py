@@ -37,6 +37,11 @@ def status_check(sites, active):
     return out
 
 
+def final_score(a, b):  # a = detector scores, b = activity scores; ranks put both on the same 0-1 scale
+    r = lambda v: v.argsort().argsort() / (len(v) - 1)
+    return (1 - W) * r(a) + W * r(b)
+
+
 def main():
     D, ok, F, y, groups, _ = data()
     det = {r["site"]: r for r in csv.DictReader(open(L / "site_scores.csv"))}
@@ -44,8 +49,7 @@ def main():
     sites = [s for s in D["site"] if s in det and s in act]
     a = np.array([float(det[s].get("detector") or det[s]["score"]) for s in sites])
     b = np.array([float(act[s]["score"]) for s in sites])
-    r = lambda v: v.argsort().argsort() / (len(v) - 1)
-    score = (1 - W) * r(a) + W * r(b)
+    score = final_score(a, b)
     idx = {s: i for i, s in enumerate(sites)}
     lab = np.array([idx[s] for s in F["site"]])
     oof = score[lab]
