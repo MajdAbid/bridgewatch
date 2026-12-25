@@ -57,10 +57,5 @@
   "sd": 0.023
  },
  "n_onset": 276,
- "n_finish": 243,
- "same_sites_as_rule": {
-  "n": 162,
-  "model": 0.494,
-  "rule": 0.444
- }
+ "n_finish": 243
 }

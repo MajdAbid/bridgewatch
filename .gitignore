@@ -12,3 +12,4 @@ settings/
 __pycache__/
 .venv/
 .DS_Store
+_site/

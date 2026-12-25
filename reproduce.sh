@@ -8,5 +8,5 @@ $PY experiments.py all+naip+s1       # operating numbers (precision / recall) ->
 $PY onset_model.py                   # per-year activity -> labels/activity.csv, onset_eval.json
 $PY monitor.py                       # final score, bands, status -> labels/site_scores.csv, monitor_eval.json
 $PY bootstrap_ci.py                  # 90 % intervals -> labels/ci.json
-$PY export_csv.py                   # one row per site -> data/projectwatch.csv
+$PY export_csv.py                   # one row per site -> data/bridgewatch.csv
 $PY figures.py                       # reference-project chart -> figures/gantt.png

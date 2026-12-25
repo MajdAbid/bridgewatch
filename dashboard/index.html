@@ -3,723 +3,98 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bridge Construction Monitor</title>
-<!-- Local host: python3 -m http.server 8800 (from the project root), open http://localhost:8800/dashboard/
-     Data: labels/dashboard/*.json written by dashboard_data.py. The `dash` object below stands in for the hosted dashboard runtime. -->
+<title>Bridgewatch: bridge construction seen from space</title>
+<meta name="description" content="A map of 1,736 US bridges and building sites, with satellite and aerial pictures showing when work happened, 2016 to 2026.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='6.7' y='6.7' width='18.6' height='18.6' rx='2' transform='rotate(45 16 16)' fill='%23f47b20' stroke='%23000' stroke-width='1.5'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400&display=swap">
-<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
-<style>
-:root {
-  --color-fg: #1d232b; --color-fg-muted: #5d6673; --color-bg: #f4f5f7; --color-panel: #ffffff; --color-border-line: #dfe3e8;
-  --color-ok: #1e7d4f; --color-warn: #b26a00; --color-bad: #c23b30;
-  --c1: #2a6fdb; --c2: #0f8b8d; --c3: #7a5cd0; --c4: #d4652f;
-  --cds-chart-muted: #a9b1bc; --cds-chart-status-critical: #d2452f; --cds-chart-grid: #e7eaee; --cds-chart-axis: #c4cad2; --cds-chart-reference: #8d96a2;
-  --cds-surface-popover: #ffffff; --cds-border: #dfe3e8; --cds-shadow-popover: 0 4px 16px rgba(20, 30, 45, .12); --cds-text-secondary: #5d6673;
-  --cds-radius: 8px; --cds-pad-xs: 4px; --cds-pad-sm: 8px; --cds-pad-md: 12px; --cds-pad-lg: 18px; --cds-pad-xl: 28px;
-  --cds-gap-xs: 4px; --cds-gap-sm: 8px; --cds-gap-md: 14px; --cds-gap-lg: 22px; --cds-gap-xl: 32px;
-  --cds-font-size-caption: 12.5px; --cds-font-size-body: 15px; --cds-font-size-heading: 16px; --cds-font-size-title: 30px; --cds-font-weight-medium: 600;
-  --cds-dur-slow: 240ms; --cds-ease-out: cubic-bezier(.2, .8, .2, 1);
-  --font-anthropic-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif; --font-anthropic-serif: "Source Serif 4", Georgia, serif;
-}
-@media (prefers-color-scheme: dark) { :root {
-  --color-fg: #e8ebef; --color-fg-muted: #a3acb8; --color-bg: #12161b; --color-panel: #1a1f26; --color-border-line: #2c333d;
-  --color-ok: #52c08a; --color-warn: #e3a23c; --color-bad: #ef6b5f;
-  --c1: #5b97f0; --c2: #3cb7b9; --c3: #a08bea; --c4: #ee8a55;
-  --cds-chart-muted: #6c7480; --cds-chart-status-critical: #f0644d; --cds-chart-grid: #262c35; --cds-chart-axis: #3a424d; --cds-chart-reference: #7d8692;
-  --cds-surface-popover: #222831; --cds-border: #353d48; --cds-shadow-popover: 0 4px 16px rgba(0, 0, 0, .45); --cds-text-secondary: #a3acb8;
-  color-scheme: dark } }
-html, body { margin: 0; background: var(--color-bg); color: var(--color-fg); font-family: var(--font-anthropic-sans); }
-#dash-root { max-width: 1280px; margin: 0 auto; padding: 28px max(16px, var(--dash-gutter, 18px)); box-sizing: border-box; }
-.dash-skeleton { color: transparent !important; background: var(--cds-chart-grid); border-radius: 4px; min-width: 3ch; display: inline-block; }
-a { color: var(--c1); }
-[hidden] { display: none !important; }
-</style>
-<script>
-window.dash = (() => {
-  const files = ["sites", "onsets"], rows = {}, calcs = {}, fns = [];
-  let params = { group: "All" }, failed = {};
-  const fire = () => fns.forEach((f) => f());
-  const data = (id) => {
-    if (calcs[id]) {
-      const ins = calcs[id].inputs.map(data);
-      if (ins.some((d) => d.status === "error")) return { status: "error", data: [] };
-      if (ins.some((d) => d.status !== "ok")) return { status: "loading", data: [] };
-      return { status: "ok", data: calcs[id].fn(...ins.map((d) => d.data)) };
-    }
-    if (failed[id]) return { status: "error", data: [], message: failed[id] };
-    return id in rows ? { status: "ok", data: rows[id], columns: Object.keys(rows[id][0] || {}) } : { status: "loading", data: [] };
-  };
-  const get = (f) => fetch(`data/${f}.json`).then((r) => (r.ok ? r : fetch(`../labels/dashboard/${f}.json`))).then((r) => r.json());
-  files.forEach((f) => get(f).then((d) => { if (f === "sites") d.forEach((s) => { if (s.group === "Tristate bridge") s.group = "NY/NJ/CT/PA bridge"; if (s.group === "Flagship project") s.group = "Reference project"; }); rows[f] = d; fire(); }).catch((e) => { failed[f] = String(e); fire(); }));
-  // published copy carries pictures for a subset of sites only (data/proof_sites.json); locally every site has them
-  fetch("data/proof_sites.json").then((r) => (r.ok ? r.json() : null)).then((d) => { window.PROOF = d && new Set(d); fire(); }).catch(() => {});
-  addEventListener("resize", () => { clearTimeout(window.__rz); window.__rz = setTimeout(fire, 120); });
-  return {
-    colors: ["var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)"],
-    data, onData: (f) => { fns.push(f); f(); },
-    calc: (id, spec) => (calcs[id] = spec),
-    params: () => params, setParams: (o) => { params = { ...params, ...o }; fire(); }, resetParams: () => { params = { group: "All" }; fire(); },
-    setLink: (id) => history.replaceState(null, "", "#" + id), refresh: () => {},
-  };
-})();
-</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="dash-root">
-<style>
-#dash-root { --dash-gutter: var(--cds-pad-lg); }
-.bm { display: grid; gap: var(--cds-gap-lg); font-family: var(--font-anthropic-sans); font-variant-numeric: tabular-nums; }
-.bm-head { display: grid; gap: var(--cds-gap-xs); }
-.bm-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; text-wrap: balance; }
-.bm-take { color: var(--color-fg-muted); font-size: var(--cds-font-size-body); max-width: 75ch; margin: 0; }
-.bm-tabs { display: flex; gap: var(--cds-gap-xs); border-bottom: 1px solid var(--color-border-line); }
-.bm-tabs button { font: inherit; background: none; border: 0; border-bottom: 2px solid transparent; padding: var(--cds-pad-xs) var(--cds-pad-sm); color: var(--color-fg-muted); cursor: pointer; }
-.bm-tabs button[aria-selected="true"] { color: var(--color-fg); border-bottom-color: var(--color-fg); }
-.bm-tabs button:focus-visible, .bm button:focus-visible, .bm select:focus-visible, .bm input:focus-visible { outline: 2px solid var(--color-fg); outline-offset: 2px; }
-.bm-page { display: grid; gap: var(--cds-gap-lg); }
-.bm-controls { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm); align-items: center; }
-.bm-controls select, .bm-controls input { font: inherit; font-size: var(--cds-font-size-caption); padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); background: var(--color-panel); color: var(--color-fg); }
-.bm-controls input { min-width: 0; flex: 1 1 12rem; max-width: 20rem; }
-.bm-chip { font: inherit; font-size: var(--cds-font-size-caption); padding: var(--cds-pad-xs) var(--cds-pad-sm); border: 1px solid var(--color-border-line); border-radius: 999px; background: var(--color-panel); color: var(--color-fg); cursor: pointer; display: inline-flex; gap: 6px; align-items: center; }
-.bm-chip[aria-pressed="false"] { opacity: .45; }
-.bm-dot { width: .6rem; height: .6rem; border-radius: 50%; display: inline-block; flex: none; }
-.bm-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr)); gap: var(--cds-gap-md); }
-.bm-tile { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; gap: 2px; align-content: start; }
-.bm-tile .lab { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); display: flex; gap: 6px; align-items: center; }
-.bm-tile .val { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); font-weight: 400; line-height: 1.1; }
-.bm-tile .sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.bm-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr)); gap: var(--cds-gap-md); }
-.bm-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); align-content: start; min-width: 0; }
-.bm-card h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0; }
-.bm-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
-.bm-chart { position: relative; min-height: 260px; }
-.bm-tip { position: absolute; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); border-radius: var(--cds-radius); box-shadow: var(--cds-shadow-popover); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); max-width: 18rem; z-index: 2; }
-.bm-tip .k { color: var(--cds-text-secondary); }
-.bm-tablebox { max-height: 30rem; overflow: auto; border-top: 1px solid var(--color-border-line); }
-.bm table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); }
-.bm th { position: sticky; top: 0; background: var(--color-panel); text-align: left; font-weight: var(--cds-font-weight-medium); color: var(--color-fg-muted); border-bottom: 1px solid var(--color-border-line); padding: 0; z-index: 1; }
-.bm th button { font: inherit; color: inherit; background: none; border: 0; padding: var(--cds-pad-xs) var(--cds-pad-sm); cursor: pointer; width: 100%; text-align: left; white-space: nowrap; }
-.bm td { padding: var(--cds-pad-xs) var(--cds-pad-sm); border-bottom: 1px solid var(--color-border-line); vertical-align: top; }
-.bm tbody tr { cursor: pointer; }
-.bm tbody tr:hover, .bm tbody tr[aria-selected="true"] { background: var(--color-bg); }
-.bm td.num { text-align: right; }
-.bm-pill { display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; }
-.bm-name { max-width: 22rem; }
-@media (max-width: 720px) { .bm .hide-narrow { display: none; } }
-.bm-detail { display: grid; gap: var(--cds-gap-sm); }
-.bm-kv { display: grid; grid-template-columns: max-content 1fr; gap: 4px var(--cds-gap-md); font-size: var(--cds-font-size-caption); margin: 0; }
-.bm-kv dt { color: var(--color-fg-muted); }
-.bm-kv dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
-.bm-verdict { font-weight: var(--cds-font-weight-medium); }
-.bm .met { color: var(--color-ok); } .bm .notmet { color: var(--color-bad); }
-.bm-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-sm) var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.bm-legend span { display: inline-flex; gap: 6px; align-items: center; }
-[data-dash-source-state=refreshing] { opacity: .5; transition: opacity var(--cds-dur-slow); }
-[data-dash-source-state=empty] { color: transparent; }
-.bm-fail { display: flex; align-items: center; justify-content: center; gap: 6px; min-height: inherit; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
-.bm-fail::before { content: ""; width: .375rem; height: .375rem; border-radius: 50%; background: var(--color-bad); }
-.bm-ev { display: grid; gap: var(--cds-gap-md); min-width: 0; grid-template-columns: minmax(0, 1fr); }
-.bm-ev > * { min-width: 0; }
-.bm-strip { overflow-x: auto; }
-.bm-strip-inner { display: grid; grid-template-columns: repeat(11, 160px); column-gap: 4px; row-gap: 2px; width: max-content; }
-.bm-strip-inner img { grid-column: 1 / -1; display: block; height: 160px; width: auto; border-radius: 4px; }
-.bm-strip-inner span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); text-align: center; }
-.bm-strip-inner span.on { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
-.bm-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: var(--cds-gap-md); }
-.bm-fig { margin: 0; display: grid; gap: 4px; min-width: 0; }
-.bm-fig img { width: 100%; height: auto; display: block; border-radius: 4px; background: var(--color-bg); }
-.bm-fig figcaption { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.bm-ramp { height: 10px; border-radius: 3px; background: linear-gradient(90deg, #440154, #3b528b, #21918c, #5ec962, #fde725); }
-.bm-ramp-l { display: flex; justify-content: space-between; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.bm-gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 12rem), 1fr)); gap: var(--cds-gap-md); }
-.bm-ex { font: inherit; text-align: left; background: none; border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-sm); cursor: pointer; display: grid; gap: 4px; color: var(--color-fg); }
-.bm-ex:hover { border-color: var(--color-fg-muted); }
-.bm-ex .two { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
-.bm-ex img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 3px; background: var(--color-bg); }
-.bm-ex b { font-size: var(--cds-font-size-caption); font-weight: var(--cds-font-weight-medium); overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-.bm-ex small { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.bm-latest { display: flex; gap: var(--cds-gap-sm); overflow-x: auto; padding-bottom: 4px; align-items: end; }
-.bm-latest figure { margin: 0; display: grid; gap: 3px; flex: none; width: 172px; }
-.bm-latest img { width: 172px; height: 172px; display: block; border-radius: 4px; background: var(--color-bg); }
-.bm-latest figcaption { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); line-height: 1.3; }
-.bm-latest figcaption b { color: var(--color-fg); font-weight: var(--cds-font-weight-medium); }
-.bm-latest .sep { width: 1px; align-self: stretch; background: var(--color-border-line); flex: none; margin: 0 4px; }
-.bm-latest figure.newest img { outline: 2px solid var(--color-fg); outline-offset: 2px; }
-.bm-answer { display: grid; gap: var(--cds-gap-sm); }
-.bm-ans { display: grid; grid-template-columns: 4.6rem 1fr; gap: var(--cds-gap-md); align-items: baseline; background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); }
-.bm-ans b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: 24px; }
-.bm-ans p { margin: 0; font-size: var(--cds-font-size-body); }
-.bm-ans small { display: block; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
-.bm-ans.yes b { color: var(--color-ok); } .bm-ans.partly b { color: var(--color-warn); } .bm-ans.no b { color: var(--color-bad); }
-.bm-fix { font-size: var(--cds-font-size-body); margin: 0; }
-.bm-layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: var(--cds-gap-md); }
-.bm-layer { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-md) var(--cds-pad-lg); display: grid; gap: var(--cds-gap-sm); align-content: start; min-width: 0; margin: 0; }
-.bm-layer h3 { margin: 0; font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); }
-.bm-layer h3 small { display: block; font-weight: 400; color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
-.bm-layer img { width: 100%; height: auto; display: block; border-radius: 4px; background: var(--color-bg); }
-.bm-layer > img { width: auto; max-width: 100%; max-height: 13rem; }
-.bm-layer .two { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
-.bm-layer dl { margin: 0; display: grid; grid-template-columns: max-content 1fr; gap: 3px var(--cds-gap-sm); font-size: var(--cds-font-size-caption); }
-.bm-layer dt { color: var(--color-fg-muted); } .bm-layer dd { margin: 0; }
-.bm-layer dd.cant { color: var(--color-bad); }
-.bm-layer figcaption { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
-.bm-sec { font-size: 20px; font-family: var(--font-anthropic-serif); font-weight: 400; margin: 0; }
-.bm-foot { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0; }
-</style>
+<main id="app">
+  <div id="map" aria-label="Map of monitored sites"></div>
 
-<div class="bm">
-  <header class="bm-head">
-    <h1 id="title">Can we track bridge construction from free satellite images?</h1>
-  </header>
+  <aside id="panel">
+    <section id="browse">
+      <h1>Bridgewatch</h1>
+      <p class="intro">Bridge construction across the United States, found in free satellite pictures. Pick a site to see it change between 2016 and 2026.</p>
+      <label class="search"><span class="sr">Search by name or state</span>
+        <input id="q" type="search" placeholder="Search a bridge, road or state" autocomplete="off"></label>
+      <fieldset id="legend"><legend class="sr">Show sites by what was seen</legend></fieldset>
+      <label class="where">Where <select id="group">
+        <option value="">Everywhere</option>
+        <option value="Reference project">Large New York area projects</option>
+        <option value="NY/NJ/CT/PA bridge">Bridges in NY, NJ, CT and PA</option>
+        <option value="US bridge">Bridges in other states</option>
+        <option value="Data center (pilot)">Virginia data centers (test)</option>
+      </select></label>
+      <p id="count" role="status"></p>
+      <ol id="list"></ol>
+      <button id="more" class="plain">Show more sites</button>
+      <footer>
+        <button id="open-about" class="plain">How it works and how far to trust it</button>
+        <a href="https://github.com/MajdAbid/bridgewatch">Code and data</a>
+      </footer>
+    </section>
 
-  <section class="bm-answer" aria-label="Answer">
-    <div class="bm-ans yes"><b>Yes</b><p>for new or replaced bridges.<small>About 19 in 20 are flagged, and about 9 in 10 "likely" flags are real.</small></p></div>
-    <div class="bm-ans partly"><b>Partly</b><p>for when work started, and whether it is going on now.<small>The start year is right to within a year about half the time. About half of ongoing jobs show as active.</small></p></div>
-    <div class="bm-ans no"><b>No</b><p>for rehabilitation and deck work, especially on bridges over water.<small>Only about 3 in 10 such jobs reach "likely". In NY, NJ, CT and PA, where about half the jobs are this kind, only about 4 in 10 flags are real.</small></p></div>
-    <p class="bm-fix"><b>What would fix it:</b> state DOT permit and letting records for dates, and sharper aerial imagery (under 1 m, at least yearly) for deck work.</p>
-  </section>
+    <section id="site" hidden>
+      <button id="back" class="plain">Back to all sites</button>
+      <header class="sign"><h2 id="s-name" tabindex="-1"></h2><p id="s-where"></p></header>
+      <p id="s-verdict"></p>
 
-  <section class="bm-answer" aria-labelledby="layers-h">
-    <h2 class="bm-sec" id="layers-h">What each kind of evidence shows</h2>
-    <div class="bm-layers">
-      <figure class="bm-layer"><h3>Satellite photos<small>Sentinel-2 · every 5 days · 10 m</small></h3>
-        <img src="proof/_layers/s2_portal_north.jpg" alt="Portal North Bridge seen from Sentinel-2, one summer each year 2021 to 2024, the new bridge appearing" loading="lazy">
-        <figcaption>Portal North, 2021 to 2024.</figcaption>
-        <dl><dt>You see</dt><dd>Clearing, new roads and new structures on land.</dd><dt>It tells you</dt><dd>Work happened, and roughly when.</dd><dt>It can't</dt><dd class="cant">Show deck work or repairs: a deck is 1 to 3 pixels wide.</dd></dl></figure>
-      <figure class="bm-layer"><h3>Radar<small>Sentinel-1 · every 12 days · sees through cloud</small></h3>
-        <img src="proof/_layers/radar_portal_north.png" alt="Radar of Portal North in summer 2022 and summer 2023, and the change between them: cyan where steel appeared, red where it went" loading="lazy">
-        <figcaption>Portal North, summer 2022, summer 2023, change (cyan: new, red: gone).</figcaption>
-        <dl><dt>You see</dt><dd>Steel and cranes going up and coming down.</dd><dt>It tells you</dt><dd>Whether a site is active now.</dd><dt>It can't</dt><dd class="cant">Show what was built; single passes are noisy. Pictures exist for this one site; for the others, radar feeds the "active now" check.</dd></dl></figure>
-      <figure class="bm-layer"><h3>Aerial photos<small>NAIP · every 2–3 years · under 1 m</small></h3>
-        <div class="two"><img src="proof/portal_north/naip_a.jpg" alt="Earliest aerial photo of Portal North" loading="lazy"><img src="proof/portal_north/naip_b.jpg" alt="Latest aerial photo of Portal North, new bridge under construction" loading="lazy"></div>
-        <figcaption>Portal North, earliest and latest photo.</figcaption>
-        <dl><dt>You see</dt><dd>The bridge itself.</dd><dt>It tells you</dt><dd>What changed, so a person can confirm a flag.</dd><dt>It can't</dt><dd class="cant">Say when; photos are 2 to 3 years apart.</dd></dl></figure>
-      <figure class="bm-layer"><h3>Change map<small>from the satellite photos</small></h3>
-        <img src="proof/portal_north/change.png" alt="Change map of Portal North: areas of lasting change coloured by the year they began" loading="lazy">
-        <div><div class="bm-ramp" aria-hidden="true"></div><div class="bm-ramp-l"><span>2016</span><span>2021</span><span>2026</span></div></div>
-        <dl><dt>You see</dt><dd>Where in the site something changed for good.</dd><dt>It tells you</dt><dd>Roughly which year it began.</dd><dt>It can't</dt><dd class="cant">Say what changed; it misses some road and ramp work.</dd></dl></figure>
-      <div class="bm-layer"><h3>Site status<small>the tool's verdict, per site</small></h3>
-        <dl><dt>Likely</dt><dd>Treat as construction. About 9 in 10 are right.</dd><dt>Watch</dt><dd>Look at the pictures before deciding.</dd><dt>Quiet</dt><dd>No action.</dd><dt>Active now</dt><dd>Work seen this year; a reason for a site visit.</dd><dt>Years of work</dt><dd>When work was seen. The end year is closer than the start.</dd><dt>It can't</dt><dd class="cant">Replace the pictures: check them before acting on a flag.</dd></dl></div>
-    </div>
-  </section>
-
-  <nav class="bm-tabs" role="tablist" aria-label="Pages">
-    <button role="tab" id="tab-monitor" aria-selected="true" aria-controls="monitor">Monitor</button>
-    <button role="tab" id="tab-evaluation" aria-selected="false" aria-controls="evaluation">How reliable</button>
-  </nav>
-
-  <section class="bm-page" id="monitor" role="tabpanel" aria-labelledby="tab-monitor">
-    <div class="bm-controls">
-      <select id="f-group" aria-label="Which sites">
-        <option value="All">All sites</option>
-        <option value="Reference project">Large reference projects (30)</option>
-        <option value="NY/NJ/CT/PA bridge">NY, NJ, CT, PA bridges</option>
-        <option value="US bridge">Rest of US bridges</option>
-        <option value="Data center (pilot)">Data centers, N. Virginia (pilot)</option>
-      </select>
-      <select id="f-status" aria-label="Construction activity">
-        <option value="">Any activity</option>
-        <option value="started recently">Started recently</option>
-        <option value="active now">Active now</option>
-        <option value="completed">Completed</option>
-        <option value="quiet">Quiet</option>
-      </select>
-      <button class="bm-chip" data-band="likely" aria-pressed="true"><i class="bm-dot b-likely"></i>Construction likely</button>
-      <button class="bm-chip" data-band="watch" aria-pressed="true"><i class="bm-dot b-watch"></i>Watch</button>
-      <button class="bm-chip" data-band="quiet" aria-pressed="true"><i class="bm-dot b-quiet"></i>Quiet</button>
-      <input id="f-search" type="search" placeholder="Search name, state, site id" aria-label="Search sites">
-    </div>
-
-    <div class="bm-tiles" id="tiles">
-      <div class="bm-tile"><span class="lab"><i class="bm-dot b-likely"></i>Construction likely</span><span class="val dash-skeleton" id="t-likely" data-source="bands" data-field="n" data-where="group=All&amp;band=likely">—</span><span class="sub">about 9 in 10 are right</span></div>
-      <div class="bm-tile"><span class="lab"><i class="bm-dot b-watch"></i>Watch</span><span class="val dash-skeleton" id="t-watch" data-source="bands" data-field="n" data-where="group=All&amp;band=watch">—</span><span class="sub">look at the pictures</span></div>
-      <div class="bm-tile"><span class="lab"><i class="bm-dot b-quiet"></i>Quiet</span><span class="val dash-skeleton" id="t-quiet" data-source="bands" data-field="n" data-where="group=All&amp;band=quiet">—</span><span class="sub">no action</span></div>
-      <div class="bm-tile"><span class="lab">Known construction caught</span><span class="val dash-skeleton" id="t-caught" data-source="bands" data-field="caught" data-where="group=All&amp;band=likely">—</span><span class="sub">known jobs flagged likely or watch</span></div>
-    </div>
-
-    <div class="bm-grid">
-      <div class="bm-card" id="map-card">
-        <h2>Where the sites are</h2>
-        <p class="bm-note">Each dot is a site, coloured by status. Click one to open it.</p>
-        <div class="bm-chart" id="map" data-source="sites"></div>
-      </div>
-      <div class="bm-card" id="detail-card">
-        <h2 id="d-title">Site detail</h2>
-        <p class="bm-note" id="d-note">Pick a site on the map or in the table.</p>
-        <div class="bm-detail" id="detail" hidden>
-          <dl class="bm-kv" id="d-kv"></dl>
-          <p class="bm-note">New lasting change near the bridge, by the year it began. Shaded: when public records say work happened.</p>
-          <div class="bm-chart" id="onset-chart" data-source="onsets" style="min-height:170px"></div>
-          <p class="bm-note">How likely work was going on, each year. Filled bars: more likely than not.</p>
-          <div class="bm-chart" id="act-chart" data-source="sites" style="min-height:130px"></div>
+      <div id="aerial">
+        <div class="swipe" id="swipe">
+          <img id="air-a" alt=""><img id="air-b" alt="">
+          <span class="date left" id="air-a-d"></span><span class="date right" id="air-b-d"></span>
+          <i class="handle" aria-hidden="true"></i>
+          <input id="swipe-r" type="range" min="0" max="100" value="50" aria-label="Compare the earliest and latest aerial photos">
         </div>
+        <p class="cap">Aerial photos. Drag to compare. The box is the 400 m area the tool judges.</p>
       </div>
-    </div>
 
-    <div class="bm-card" id="evidence-card">
-      <h2 id="ev-title">Visual evidence</h2>
-      <p class="bm-note">What the images show for this site. The box marks the area the status is judged on.</p>
-      <p class="bm-note" id="ev-none" hidden>Pictures for this site are on the full local dashboard. Pictures here cover the 30 reference projects and the examples on the "How reliable" tab.</p>
-      <div class="bm-ev" id="evidence" data-source="sites">
-        <div>
-          <h3 class="bm-note" style="color:var(--color-fg)">Latest satellite photos, with the same season a year earlier</h3>
-          <div class="bm-latest" id="ev-latest"></div>
-          <p class="bm-note" id="ev-latest-note"></p>
+      <h3>Year by year</h3>
+      <div class="years">
+        <div class="frame"><div id="film" role="img"></div><b id="film-y"></b></div>
+        <div id="bars" role="group" aria-label="Choose a year"></div>
+        <div id="record"></div>
+      </div>
+      <p class="cap">Satellite photo for the chosen year (10 m per pixel). Taller bars mean work was more likely that year.</p>
+
+      <dl id="facts"></dl>
+
+      <details><summary>Where the ground changed</summary>
+        <div class="pair">
+          <figure><img id="chg" alt="Map of lasting change, coloured by the year it began"><div class="ramp years-ramp"></div><div class="ends"><span>2016</span><span>2026</span></div><figcaption>Lasting change found by the tool, by the year it began.</figcaption></figure>
+          <figure><img id="raw" alt="Map of how much the ground changed"><div class="ramp size-ramp"></div><div class="ends"><span>usual</span><span>6 times usual</span></div><figcaption>Size of the change from 2016–18 to 2023–25. Water is shaded blue.</figcaption></figure>
         </div>
-        <div>
-          <h3 class="bm-note" style="color:var(--color-fg)">One satellite photo per year</h3>
-          <div class="bm-strip"><div class="bm-strip-inner" id="ev-strip"></div></div>
-        </div>
-        <div class="bm-pair">
-          <figure class="bm-fig"><img id="ev-naip-a" alt="Earliest aerial photo of the site"><figcaption id="ev-naip-a-c">Aerial photo (NAIP, 0.6 m)</figcaption></figure>
-          <figure class="bm-fig"><img id="ev-naip-b" alt="Latest aerial photo of the site"><figcaption id="ev-naip-b-c">Aerial photo (NAIP, 0.6 m)</figcaption></figure>
-          <figure class="bm-fig"><img id="ev-raw" alt="Change between 2016-18 and 2023-25">
-            <figcaption>Where the ground changed most between 2016–18 and 2023–25, beyond normal year-to-year variation. Blue shading: water, where readings are least reliable.
-              <div class="bm-ramp" style="background:linear-gradient(90deg,#000004,#51127c,#b73779,#fc8961,#fcfdbf)" aria-hidden="true"></div><div class="bm-ramp-l"><span>normal variation</span><span>3×</span><span>6× or more</span></div></figcaption></figure>
-          <figure class="bm-fig"><img id="ev-change" alt="Lasting change found by the tracker, coloured by start year">
-            <figcaption>Where something changed for good, coloured by the year it began. It misses some road and ramp work.
-              <div class="bm-ramp" aria-hidden="true"></div><div class="bm-ramp-l"><span>2016</span><span>2021</span><span>2026</span></div></figcaption></figure>
-        </div>
-      </div>
-    </div>
+      </details>
+      <details id="latest-d"><summary>Latest satellite photo</summary>
+        <div class="pair" id="latest"></div>
+      </details>
+      <p class="links"><a id="gmap" target="_blank" rel="noopener">Open in Google Maps</a><button id="copy" class="plain">Copy link to this site</button></p>
+    </section>
+  </aside>
 
-    <div class="bm-card" id="table-card">
-      <h2>All monitored sites</h2>
-      <p class="bm-note" id="table-note">Strongest flags first. "Label" is what public records say.</p>
-      <div class="bm-tablebox">
-        <table id="site-table" data-source="sites" data-row-key="site">
-          <thead><tr>
-            <th data-field="name"><button data-sort="name">Site</button></th>
-            <th data-field="group" class="hide-narrow"><button data-sort="group">Group</button></th>
-            <th data-field="state"><button data-sort="state">State</button></th>
-            <th data-field="kind" class="hide-narrow"><button data-sort="kind">Recorded work</button></th>
-            <th data-field="band"><button data-sort="score">Status</button></th>
-            <th data-field="status"><button data-sort="status">Activity</button></th>
-            <th data-field="truth" class="hide-narrow"><button data-sort="truth">Label</button></th>
-            <th data-field="outcome"><button data-sort="outcome">Outcome</button></th>
-            <th data-field="onset_est" class="hide-narrow"><button data-sort="onset_est">Work began (est.)</button></th>
-            <th data-field="latest_date" class="hide-narrow"><button data-sort="latest_date">Latest image</button></th>
-            <th data-field="site" class="hide-narrow"><button data-sort="site">Site id</button></th>
-          </tr></thead>
-          <tbody></tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <section class="bm-page" id="evaluation" role="tabpanel" aria-labelledby="tab-evaluation" hidden>
-    <div class="bm-card">
-      <h2>How reliable, in plain numbers</h2>
-      <dl class="bm-kv">
-        <dt>New or replaced bridges</dt><dd>about 19 in 20 flagged</dd>
-        <dt>"Likely" flags</dt><dd>about 9 in 10 real</dd>
-        <dt>Rehabilitation and deck jobs</dt><dd>about 3 in 10 reach "likely"</dd>
-        <dt>Flags in NY, NJ, CT, PA</dt><dd>about 4 in 10 real, when 8 in 10 jobs are caught</dd>
-        <dt>Start year</dt><dd>right to within a year about half the time</dd>
-        <dt>End year</dt><dd>right to within a year about 6 times in 10</dd>
-        <dt>Active now</dt><dd>about half of ongoing jobs show; about 1 in 10 finished bridges show by mistake</dd>
-      </dl>
-    </div>
-
-    <div class="bm-card" id="examples-card">
-      <h2>Examples you can check by eye</h2>
-      <p class="bm-note">Earliest and latest aerial photo, strongest cases first. Click one to see all its evidence.</p>
-      <div class="bm-controls" id="ex-chips">
-        <button class="bm-chip" data-ex="detected" aria-pressed="true">Detected construction</button>
-        <button class="bm-chip" data-ex="missed" aria-pressed="false">Missed construction</button>
-        <button class="bm-chip" data-ex="false alarm" aria-pressed="false">False alarms</button>
-        <button class="bm-chip" data-ex="correctly quiet" aria-pressed="false">Correctly quiet</button>
-      </div>
-      <div class="bm-gallery" id="ex-gallery" data-source="sites"></div>
-    </div>
-
-    <div class="bm-card" id="outcome-card">
-      <h2>Status against public records</h2>
-      <p class="bm-note">"Watch" is neither a hit nor a miss: it asks for a person to look.</p>
-      <div class="bm-chart" id="outcomes" data-source="outcomes" style="min-height:200px"></div>
-    </div>
-  </section>
-  <p class="bm-foot"><a href="https://claude.ai/artifact/DbiqPPrPetFCJueACrXrd7" target="_blank" rel="noopener">Full technical report</a></p>
-</div>
-
-<script>
-window.BM = {
-  band: { likely: 'var(--cds-chart-status-critical)', watch: 'var(--color-warn)', quiet: 'var(--cds-chart-muted)' },
-  bandName: { likely: 'Construction likely', watch: 'Watch', quiet: 'Quiet' },
-  outcome: { 'detected': 'var(--color-ok)', 'correctly quiet': 'var(--color-ok)', 'missed': 'var(--color-bad)', 'false alarm': 'var(--color-bad)', 'watch': 'var(--color-warn)', 'unlabelled': 'var(--color-fg-muted)' },
-  bands: new Set(['likely', 'watch', 'quiet']),
-  search: '', sort: { key: 'score', dir: -1 }, picked: null,
-  fail: (el) => { el.replaceChildren(); const d = document.createElement('div'); d.className = 'bm-fail'; d.textContent = 'Failed to load'; el.append(d); },
-  tip: (box) => { let t = box.querySelector('.bm-tip'); if (!t) { t = document.createElement('div'); t.className = 'bm-tip'; t.hidden = true; box.append(t); } return t; },
-  place: (box, tip, x, y) => { const w = box.clientWidth; tip.style.left = Math.min(Math.max(0, x + 12), w - tip.offsetWidth - 4) + 'px'; tip.style.top = Math.max(0, y - tip.offsetHeight - 10) + 'px'; },
-};
-document.querySelectorAll('.b-likely').forEach((e) => (e.style.background = BM.band.likely));
-document.querySelectorAll('.b-watch').forEach((e) => (e.style.background = BM.band.watch));
-document.querySelectorAll('.b-quiet').forEach((e) => (e.style.background = BM.band.quiet));
-
-dash.calc('bands', {
-  inputs: ['sites'], title: 'Sites per status and group',
-  description: 'Counts sites per status band, per group and for all; caught = share of labelled construction sites flagged likely or watch.',
-  fn: (sites) => {
-    const out = [];
-    for (const group of ['All', 'Reference project', 'NY/NJ/CT/PA bridge', 'US bridge', 'Data center (pilot)']) {
-      const g = sites.filter((s) => group === 'All' || s.group === group);
-      const pos = g.filter((s) => s.truth === 'construction');
-      const caught = pos.length ? pos.filter((s) => s.band !== 'quiet').length / pos.length : null;
-      for (const band of ['likely', 'watch', 'quiet']) out.push({ group, band, n: g.filter((s) => s.band === band).length, caught });
-    }
-    return out;
-  },
-});
-dash.calc('outcomes', {
-  inputs: ['sites'], title: 'Outcome per group',
-  description: 'Labelled sites per group by outcome: status band compared with the public-record label.',
-  fn: (sites) => {
-    const out = [];
-    for (const group of ['Reference project', 'NY/NJ/CT/PA bridge', 'US bridge'])
-      for (const truth of ['construction', 'no construction'])
-        for (const outcome of truth === 'construction' ? ['detected', 'watch', 'missed'] : ['correctly quiet', 'watch', 'false alarm'])
-          out.push({ group, truth, outcome, n: sites.filter((s) => s.group === group && s.truth === truth && s.outcome === outcome).length });
-    return out;
-  },
-});
-const tabs = [...document.querySelectorAll('.bm-tabs button')];
-const show = (id) => {
-  tabs.forEach((b) => b.setAttribute('aria-selected', String(b.getAttribute('aria-controls') === id)));
-  document.querySelectorAll('.bm-page').forEach((p) => (p.hidden = p.id !== id));
-  dash.setLink(id);
-  window.BM.redraw && window.BM.redraw();
-};
-tabs.forEach((b) => b.addEventListener('click', () => show(b.getAttribute('aria-controls'))));
-window.BM.show = show;
-</script>
-
-<script>
-const fmt = d3.format('.2f');
-const groupSel = document.getElementById('f-group');
-const searchIn = document.getElementById('f-search');
-groupSel.addEventListener('change', () => dash.setParams({ group: groupSel.value }));
-document.getElementById('f-status').addEventListener('change', (e) => { BM.status = e.target.value; BM.redraw(); });
-searchIn.addEventListener('input', () => { BM.search = searchIn.value.trim().toLowerCase(); BM.redraw(); });
-document.querySelectorAll('.bm-chip').forEach((c) => c.addEventListener('click', () => {
-  const b = c.dataset.band;
-  BM.bands.has(b) ? BM.bands.delete(b) : BM.bands.add(b);
-  c.setAttribute('aria-pressed', String(BM.bands.has(b)));
-  BM.redraw();
-}));
-document.querySelectorAll('#site-table th button').forEach((b) => b.addEventListener('click', () => {
-  const k = b.dataset.sort;
-  BM.sort = { key: k, dir: BM.sort.key === k ? -BM.sort.dir : (k === 'score' || k === 'main_onset_year' ? -1 : 1) };
-  BM.redraw();
-}));
-document.querySelector('#site-table tbody').addEventListener('click', (e) => {
-  const tr = e.target.closest('tr[data-key]');
-  if (tr) { BM.picked = tr.dataset.key; BM.redraw(); document.getElementById('evidence-card').scrollIntoView({ block: 'start' }); }
-});
-
-function visible(rows) {
-  const g = dash.params().group || 'All';
-  return rows.filter((s) => (g === 'All' || s.group === g) && BM.bands.has(s.band) && (!BM.status || s.status === BM.status) &&
-    (!BM.search || `${s.name} ${s.state} ${s.site}`.toLowerCase().includes(BM.search)));
-}
-
-function drawTiles(bands) {
-  const g = dash.params().group || 'All';
-  for (const band of ['likely', 'watch', 'quiet']) {
-    const el = document.getElementById('t-' + band);
-    el.setAttribute('data-where', `group=${encodeURIComponent(g)}&band=${band}`);
-    const r = bands.find((x) => x.group === g && x.band === band);
-    el.textContent = r ? d3.format(',')(r.n) : '—';
-    el.classList.remove('dash-skeleton');
-  }
-  const c = document.getElementById('t-caught');
-  c.setAttribute('data-where', `group=${encodeURIComponent(g)}&band=likely`);
-  const r = bands.find((x) => x.group === g && x.band === 'likely');
-  c.textContent = r && r.caught != null ? d3.format('.0%')(r.caught) : '—';
-  c.classList.remove('dash-skeleton');
-}
-
-// Basemap: US Census state and county borders (us-atlas, public domain), loaded once
-let US = null;
-const usReady = d3.json('https://cdn.jsdelivr.net/npm/us-atlas@3.0.1/counties-10m.json').then((t) => (US = t)).catch(() => null);
-
-function drawBase(g, proj) {
-  const path = d3.geoPath(proj), o = US.objects;
-  g.append('path').datum(topojson.feature(US, o.nation)).attr('d', path).attr('fill', 'var(--color-bg)');
-  g.append('path').datum(topojson.mesh(US, o.counties, (a, b) => a !== b && (a.id / 1000 | 0) === (b.id / 1000 | 0)))
-    .attr('d', path).attr('fill', 'none').attr('stroke', 'var(--color-border-line)').attr('stroke-width', 0.5);
-  g.append('path').datum(topojson.mesh(US, o.states, (a, b) => a !== b)).attr('d', path).attr('fill', 'none')
-    .attr('stroke', 'var(--color-fg-muted)').attr('stroke-width', 0.8).attr('stroke-opacity', 0.6);
-  g.append('path').datum(topojson.mesh(US, o.nation)).attr('d', path).attr('fill', 'none').attr('stroke', 'var(--color-fg-muted)').attr('stroke-width', 0.8);
-}
-
-function drawMap(rows, all) {
-  const box = document.getElementById('map');
-  box.querySelector('svg')?.remove();
-  const W = box.clientWidth, H = Math.max(260, Math.round(W * 0.58));
-  box.style.minHeight = H + 'px';
-  const pts = rows.filter((s) => s.lat != null);
-  const anyFar = pts.some((s) => s.lon < -80.6 || s.lat < 38.8 || s.lat > 45.2);
-  const proj = anyFar && d3.geoAlbersUsa ? d3.geoAlbersUsa() : d3.geoMercator();
-  const fitTo = { type: 'MultiPoint', coordinates: (pts.length ? pts : all).map((s) => [s.lon, s.lat]) };
-  proj.fitExtent([[14, 14], [W - 14, H - 14]], fitTo);
-  const svg = d3.select(box).insert('svg', ':first-child').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Map of monitored sites');
-  const base = svg.append('g').attr('aria-hidden', 'true');
-  if (US) drawBase(base, proj); else usReady.then(() => US && svg.node().isConnected && drawBase(base, proj));
-  const ctx = all.filter((s) => s.lat != null).map((s) => proj([s.lon, s.lat])).filter(Boolean);
-  svg.append('g').selectAll('circle').data(ctx).join('circle').attr('cx', (d) => d[0]).attr('cy', (d) => d[1]).attr('r', 1.6).attr('fill', 'var(--cds-chart-grid)');
-  const order = { quiet: 0, watch: 1, likely: 2 };
-  const shown = pts.map((s) => ({ s, p: proj([s.lon, s.lat]) })).filter((d) => d.p).sort((a, b) => order[a.s.band] - order[b.s.band]);
-  const tip = BM.tip(box);
-  svg.append('g').selectAll('circle').data(shown).join('circle')
-    .attr('cx', (d) => d.p[0]).attr('cy', (d) => d.p[1])
-    .attr('r', (d) => (d.s.site === BM.picked ? 7 : d.s.group === 'Reference project' ? 5 : 3.6))
-    .attr('fill', (d) => BM.band[d.s.band]).attr('stroke', 'var(--color-panel)').attr('stroke-width', (d) => (d.s.site === BM.picked ? 2.5 : 1))
-    .style('cursor', 'pointer')
-    .on('mousemove', (e, d) => {
-      tip.hidden = false;
-      tip.replaceChildren();
-      const a = document.createElement('div'); a.className = 'k'; a.textContent = `${d.s.group}${d.s.state ? ' · ' + d.s.state : ''}`;
-      const b = document.createElement('div'); b.textContent = d.s.name;
-      const c = document.createElement('div'); c.textContent = `${BM.bandName[d.s.band]} · label: ${d.s.truth}`;
-      tip.append(a, b, c);
-      const [x, y] = d3.pointer(e, box); BM.place(box, tip, x, y);
-    })
-    .on('mouseleave', () => (tip.hidden = true))
-    .on('click', (e, d) => { BM.picked = d.s.site; BM.redraw(); });
-}
-
-function drawTable(rows) {
-  const tb = document.querySelector('#site-table tbody');
-  const { key, dir } = BM.sort;
-  const val = (s) => (s[key] == null ? (typeof rows[0]?.[key] === 'number' ? -Infinity : '') : s[key]);
-  const sorted = rows.slice().sort((a, b) => (val(a) < val(b) ? -dir : val(a) > val(b) ? dir : 0));
-  document.querySelectorAll('#site-table th').forEach((th) => {
-    const k = th.querySelector('button').dataset.sort;
-    th.setAttribute('aria-sort', k === key ? (dir > 0 ? 'ascending' : 'descending') : 'none');
-  });
-  document.getElementById('table-note').textContent = `${d3.format(',')(rows.length)} sites shown, sorted by ${key === 'score' ? 'status' : key.replace(/_/g, ' ')}. "Label" is what public records say.`;
-  const frag = document.createDocumentFragment();
-  for (const s of sorted) {
-    const tr = document.createElement('tr');
-    tr.dataset.key = s.site;
-    if (s.site === BM.picked) tr.setAttribute('aria-selected', 'true');
-    const cell = (text, cls) => { const td = document.createElement('td'); td.textContent = text ?? ''; if (cls) td.className = cls; tr.append(td); return td; };
-    cell(s.name, 'bm-name');
-    cell(s.group, 'hide-narrow');
-    cell(s.state);
-    cell(s.kind, 'hide-narrow');
-    const st = cell('', '');
-    const p = document.createElement('span'); p.className = 'bm-pill';
-    const dot = document.createElement('i'); dot.className = 'bm-dot'; dot.style.background = BM.band[s.band];
-    p.append(dot, document.createTextNode(s.band)); st.append(p);
-    cell(s.status ?? '');
-    cell(s.truth, 'hide-narrow');
-    const oc = cell(s.outcome); oc.style.color = BM.outcome[s.outcome];
-    cell(s.onset_est ?? '', 'hide-narrow num');
-    cell(s.latest_date ?? '', 'hide-narrow');
-    cell(s.site, 'hide-narrow');
-    frag.append(tr);
-  }
-  tb.replaceChildren(frag);
-}
-
-function drawDetail(sites, onsets) {
-  const s = sites.find((x) => x.site === BM.picked);
-  const det = document.getElementById('detail');
-  det.hidden = !s;
-  document.getElementById('d-note').hidden = !!s;
-  document.getElementById('d-title').textContent = s ? s.name : 'Site detail';
-  if (!s) return;
-  const kv = document.getElementById('d-kv'); kv.replaceChildren();
-  const add = (k, v, link) => {
-    const dt = document.createElement('dt'); dt.textContent = k;
-    const dd = document.createElement('dd');
-    if (link && v) { const a = document.createElement('a'); a.href = v; a.target = '_blank'; a.rel = 'noopener'; a.textContent = new URL(v).hostname.replace('www.', ''); dd.append(a); } else dd.textContent = v ?? '—';
-    kv.append(dt, dd);
-  };
-  add('Status', BM.bandName[s.band]);
-  add('Activity', s.status ? s.status + (s.onset_est ? `, work seen ${s.onset_est}${s.finish_est && s.finish_est !== s.onset_est ? '–' + s.finish_est : ''}` : '') : '—');
-  add('Label', s.truth);
-  add('Outcome', s.outcome);
-  add('Where', `${s.group}${s.state ? ', ' + s.state : ''}${s.over_water ? ', mostly over water' : ''}`);
-  add('Recorded work', s.kind + (s.length_m ? `, ${d3.format(',')(s.length_m)} m long` : ''));
-  add('Reported window', s.start || s.end ? `${s.start || '?'} to ${s.end || 'ongoing'}` : '—');
-  add('Source', s.source, true);
-  add('Site id', s.site);
-
-  drawActivity(s);
-  const box = document.getElementById('onset-chart');
-  box.querySelector('svg')?.remove();
-  if (onsets === null) { BM.fail(box); return; }
-  box.querySelector('.bm-fail')?.remove();
-  const years = d3.range(2016, 2027);
-  const by = new Map(onsets.filter((o) => o.site === s.site).map((o) => [o.year, o.ha]));
-  const data = years.map((y) => ({ y, ha: by.get(y) || 0 }));
-  const W = box.clientWidth, H = 170, m = { t: 10, r: 8, b: 22, l: 34 };
-  const x = d3.scaleBand(years, [m.l, W - m.r]).padding(0.25);
-  const ymax = Math.max(0.5, d3.max(data, (d) => d.ha));
-  const y = d3.scaleLinear([0, ymax], [H - m.b, m.t]).nice();
-  const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Lasting change by onset year');
-  const sy = parseInt(s.start), ey = s.end ? parseInt(s.end) : 2026;
-  if (sy) {
-    const a = Math.max(2016, sy), b = Math.min(2026, ey);
-    if (a <= b) svg.append('rect').attr('x', x(a) - x.step() * x.paddingOuter() / 2).attr('y', m.t).attr('width', x(b) + x.bandwidth() - x(a) + x.step() * x.paddingInner()).attr('height', H - m.b - m.t).attr('fill', 'var(--cds-chart-grid)').attr('opacity', 0.6);
-  }
-  svg.append('g').selectAll('line').data(y.ticks(3)).join('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', (d) => y(d)).attr('y2', (d) => y(d)).attr('stroke', 'var(--cds-chart-grid)');
-  svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (d) => x(d.y)).attr('width', x.bandwidth())
-    .attr('y', (d) => y(d.ha)).attr('height', (d) => y(0) - y(d.ha)).attr('rx', 3).attr('fill', dash.colors[0]);
-  const ax = svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(years.filter((v) => W > 420 || v % 2 === 0)).tickFormat(d3.format('d')).tickSize(0));
-  const ay = svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).ticks(3).tickFormat((v) => v + ' ha').tickSize(0));
-  for (const a of [ax, ay]) { a.attr('font-size', null).attr('font-family', null).select('.domain').remove(); a.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)'); }
-  ax.selectAll('text').attr('dy', '1em');
-}
-
-function drawActivity(s) {
-  const box = document.getElementById('act-chart');
-  box.querySelector('svg')?.remove();
-  if (!s || !s.activity) return;
-  const years = d3.range(2016, 2027), data = years.map((y, i) => ({ y, p: s.activity[i] }));
-  const W = box.clientWidth, H = 130, m = { t: 8, r: 8, b: 22, l: 34 };
-  const x = d3.scaleBand(years, [m.l, W - m.r]).padding(0.25), y = d3.scaleLinear([0, 1], [H - m.b, m.t]);
-  const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Probability construction is active per year');
-  svg.append('line').attr('x1', m.l).attr('x2', W - m.r).attr('y1', y(0.5)).attr('y2', y(0.5)).attr('stroke', 'var(--color-fg-muted)').attr('stroke-dasharray', '3 3');
-  svg.append('g').selectAll('rect').data(data).join('rect').attr('x', (d) => x(d.y)).attr('width', x.bandwidth()).attr('y', (d) => y(d.p)).attr('height', (d) => y(0) - y(d.p)).attr('rx', 3)
-    .attr('fill', (d) => d.p >= 0.5 ? dash.colors[1] : 'none').attr('stroke', dash.colors[1]).attr('stroke-width', 1.5)
-    .append('title').text((d) => `${d.y}: ${d3.format('.0%')(d.p)}`);
-  const ax = svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x).tickValues(years.filter((v) => W > 420 || v % 2 === 0)).tickFormat(d3.format('d')).tickSize(0));
-  const ay = svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 0.5, 1]).tickFormat(d3.format('.0%')).tickSize(0));
-  for (const a of [ax, ay]) { a.attr('font-size', null).attr('font-family', null).select('.domain').remove(); a.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)'); }
-  ax.selectAll('text').attr('dy', '1em');
-}
-
-function drawEvidence(sites) {
-  let s = sites.find((x) => x.site === BM.picked);
-  document.getElementById('evidence-card').hidden = !s;
-  if (!s) return;
-  document.getElementById('ev-title').textContent = 'Visual evidence: ' + s.name;
-  const has = !window.PROOF || window.PROOF.has(s.site);
-  document.getElementById('evidence').hidden = !has;
-  document.getElementById('ev-none').hidden = has;
-  if (!has) return;
-  if (window.PROOF) s = { ...s, latest_dates: (s.latest_dates || []).slice(0, 1) };
-  const base = `proof/${encodeURIComponent(s.site)}/`;
-  const strip = document.getElementById('ev-strip');
-  const img = document.createElement('img'); img.src = base + 'strip.jpg'; img.alt = 'Sentinel-2 image per year 2016 to 2026';
-  const sy = parseInt(s.start), ey = s.end ? parseInt(s.end) : 2026;
-  strip.replaceChildren(img, ...d3.range(2016, 2027).map((y) => { const t = document.createElement('span'); t.textContent = y + (y === s.main_onset_year ? ' ▲' : ''); if (sy && y >= sy && y <= ey) t.className = 'on'; return t; }));
-  for (const [tag, date, which] of [['a', s.naip_first, 'Earliest'], ['b', s.naip_last, 'Latest']]) {
-    const el = document.getElementById('ev-naip-' + tag), cap = document.getElementById(`ev-naip-${tag}-c`);
-    el.closest('figure').hidden = !date;
-    if (date) { el.src = base + `naip_${tag}.jpg`; cap.textContent = `${which} aerial photo (NAIP, 0.6 m): ${date}`; }
-  }
-  document.getElementById('ev-change').src = base + 'change.png';
-  document.getElementById('ev-raw').src = base + 'raw.png';
-  const row = document.getElementById('ev-latest'), note = document.getElementById('ev-latest-note');
-  const today = new Date(new Date().toISOString().slice(0, 10)), ago = (d) => Math.round((today - new Date(d)) / 864e5);
-  const fig = (date, title, cls) => {
-    const f = document.createElement('figure'); if (cls) f.className = cls;
-    const i = document.createElement('img'); i.loading = 'lazy'; i.src = base + `latest_${date}.jpg`; i.alt = `Sentinel-2 ${date}`;
-    const c = document.createElement('figcaption'); const b = document.createElement('b'); b.textContent = d3.utcFormat('%b %-d, %Y')(new Date(date));
-    c.append(b, document.createElement('br'), document.createTextNode(title)); f.append(i, c); return f;
-  };
-  const dates = (s.latest_dates || []).slice().reverse();
-  const items = [];
-  if (s.latest_year_before) { items.push(fig(s.latest_year_before, 'a year earlier')); const sep = document.createElement('div'); sep.className = 'sep'; items.push(sep); }
-  dates.forEach((d, i) => items.push(fig(d, ago(d) === 0 ? 'today' : `${ago(d)} days ago`, i === dates.length - 1 ? 'newest' : '')));
-  row.replaceChildren(...items);
-  note.textContent = dates.length ? `Newest picture ${ago(dates[dates.length - 1])} days old. Scenes count when at least 90 % of the square is cloud-free. Checked ${s.latest_checked?.replace('T', ' ') || ''}.`
-    : 'No cloud-free scene in the last 150 days.';
-}
-
-BM.exPick = 'detected';
-document.querySelectorAll('#ex-chips .bm-chip').forEach((c) => c.addEventListener('click', () => {
-  BM.exPick = c.dataset.ex;
-  document.querySelectorAll('#ex-chips .bm-chip').forEach((o) => o.setAttribute('aria-pressed', String(o === c)));
-  BM.redraw();
-}));
-document.getElementById('ex-gallery').addEventListener('click', (e) => {
-  const b = e.target.closest('.bm-ex'); if (!b) return;
-  BM.picked = b.dataset.site; BM.show('monitor');
-  document.getElementById('evidence-card').scrollIntoView({ block: 'start' });
-});
-
-function drawExamples(sites) {
-  const k = BM.exPick, strong = k === 'detected' || k === 'false alarm' ? -1 : 1;
-  const rows = sites.filter((s) => s.outcome === k && s.naip_first && s.naip_last && s.naip_first !== s.naip_last)
-    .sort((a, b) => strong * (a.score - b.score)).slice(0, 12);
-  document.getElementById('ex-gallery').replaceChildren(...rows.map((s) => {
-    const b = document.createElement('button'); b.className = 'bm-ex'; b.dataset.site = s.site;
-    const two = document.createElement('div'); two.className = 'two';
-    for (const [tag, date] of [['a', s.naip_first], ['b', s.naip_last]]) { const i = document.createElement('img'); i.loading = 'lazy'; i.src = `proof/${encodeURIComponent(s.site)}/naip_${tag}.jpg`; i.alt = `Aerial photo ${date}`; two.append(i); }
-    const t = document.createElement('b'); t.textContent = s.name;
-    const m = document.createElement('small'); m.textContent = `${s.naip_first.slice(0, 4)} → ${s.naip_last.slice(0, 4)} · ${s.group}${s.state ? ', ' + s.state : ''} · ${s.kind}`;
-    b.append(two, t, m); return b;
-  }));
-}
-
-function drawMonitor() {
-  const S = dash.data('sites'), B = dash.data('bands'), O = dash.data('onsets');
-  const map = document.getElementById('map');
-  if (S.status === 'error') { BM.fail(map); return; }
-  if (S.status !== 'ok') return;
-  map.querySelector('.bm-fail')?.remove();
-  if (!BM.picked) BM.picked = 'portal_north';
-  groupSel.value = dash.params().group || 'All';
-  if (B.status === 'ok') drawTiles(B.data);
-  const rows = visible(S.data);
-  drawMap(rows, S.data);
-  drawTable(rows);
-  drawDetail(S.data, O.status === 'ok' ? O.data : O.status === 'error' ? null : []);
-  drawEvidence(S.data);
-}
-
-function drawEvaluation() {
-  const SS = dash.data('sites'); if (SS.status === 'ok') drawExamples(SS.data);
-  drawOutcomes(dash.data('outcomes'));
-}
-
-function axisStyle(a) { a.attr('font-size', null).attr('font-family', null); a.select('.domain').attr('stroke', 'var(--cds-chart-axis)'); a.selectAll('text').attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)'); a.selectAll('line').attr('stroke', 'var(--cds-chart-grid)'); }
-
-function drawOutcomes(D) {
-  const box = document.getElementById('outcomes'); box.querySelector('svg')?.remove();
-  if (D.status === 'error') return BM.fail(box);
-  if (D.status !== 'ok') return;
-  const groups = ['Reference project', 'NY/NJ/CT/PA bridge', 'US bridge'], outs = ['detected', 'watch', 'missed', 'correctly quiet', 'false alarm'];
-  const col = { 'detected': 'var(--cds-chart-status-critical)', 'watch': 'var(--color-warn)', 'missed': 'var(--cds-chart-muted)', 'correctly quiet': dash.colors[0], 'false alarm': dash.colors[3] };
-  const W = box.clientWidth, rowH = 34, m = { t: 30, r: 10, b: 8, l: 136 }, H = m.t + rowH * groups.length * 2 + m.b;
-  const svg = d3.select(box).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Outcomes per group');
-  const lg = svg.append('g'); let lx = 0;
-  outs.forEach((o) => { const g = lg.append('g').attr('transform', `translate(${lx},8)`); g.append('rect').attr('width', 9).attr('height', 9).attr('rx', 2).attr('fill', col[o]); const t = g.append('text').attr('x', 13).attr('y', 8).text(o).attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)'); lx += 13 + t.node().getComputedTextLength() + 14; });
-  if (lx > W) lg.attr('transform', `scale(${W / lx})`);
-  groups.forEach((g, i) => {
-    const pos = ['detected', 'watch', 'missed'], neg = ['correctly quiet', 'watch', 'false alarm'];
-    [[pos, 'construction'], [neg, 'no construction']].forEach(([set, lab], j) => {
-      const rs = set.map((o) => ({ o, n: D.data.find((r) => r.group === g && r.truth === lab && r.outcome === o)?.n || 0 }));
-      const tot = d3.sum(rs, (r) => r.n);
-      const y0 = m.t + (i * 2 + j) * rowH;
-      svg.append('text').attr('x', 0).attr('y', y0 + 15).text(j === 0 ? g : '').attr('fill', 'var(--color-fg)').style('font-size', 'var(--cds-font-size-caption)');
-      svg.append('text').attr('x', 0).attr('y', y0 + 15 + (j === 0 ? 13 : 0)).text(`${lab} (${tot})`).attr('fill', 'var(--color-fg-muted)').style('font-size', 'var(--cds-font-size-caption)').attr('dy', j === 0 ? 0 : 0);
-      const x = d3.scaleLinear([0, Math.max(tot, 1)], [m.l, W - m.r]);
-      let acc = 0;
-      rs.forEach((r) => { if (!r.n) return; svg.append('rect').attr('x', x(acc) + 1).attr('y', y0 + 4).attr('width', Math.max(0, x(acc + r.n) - x(acc) - 2)).attr('height', 18).attr('rx', 3).attr('fill', col[r.o]);
-        if (x(acc + r.n) - x(acc) > 30) svg.append('text').attr('x', (x(acc) + x(acc + r.n)) / 2).attr('y', y0 + 17).attr('text-anchor', 'middle').text(r.n).attr('fill', 'var(--color-bg)').style('font-size', 'var(--cds-font-size-caption)');
-        acc += r.n; });
-    });
-  });
-}
-
-window.BM.redraw = () => {
-  if (!document.getElementById('monitor').hidden) drawMonitor();
-  if (!document.getElementById('evaluation').hidden) drawEvaluation();
-};
-dash.onData(() => BM.redraw());
-const named = location.hash.slice(1);
-if (named === 'evaluation' || named === 'monitor') BM.show(named);
-</script>
-
-</div>
+  <dialog id="about">
+    <button id="close-about" class="plain">Close</button>
+    <h2>How it works and how far to trust it</h2>
+    <p>Bridgewatch compares ten years of free Sentinel-1 and Sentinel-2 satellite pictures of each site and looks for ground that changed and stayed changed. A model then scores how much that change looks like construction, and in which years. It was tested on 1,391 bridges where public records say whether work took place.</p>
+    <table>
+      <tr><th>New bridges</th><td>About 19 in 20 are picked up.</td></tr>
+      <tr><th>Repairs and deck work</th><td>Mostly missed. Only about 1 in 3 get a strong flag, because a bridge deck is one to three pixels wide.</td></tr>
+      <tr><th>Strong flags</th><td>About 9 in 10 are real construction. In New York, New Jersey, Connecticut and Pennsylvania it is about 7 in 10.</td></tr>
+      <tr><th>Start year</th><td>Right to within a year about half the time.</td></tr>
+      <tr><th>Work under way</th><td>About half of ongoing projects show up. About 1 in 10 finished bridges are wrongly shown as under way.</td></tr>
+    </table>
+    <p>This is a research project and a snapshot, not a live feed: the pictures run to October 2026. The large map uses USGS imagery, which can be older than the photos beside it. Look at the photos before relying on a flag, and do not use it for safety decisions.</p>
+    <p>The record of which bridges had work comes from the National Bridge Inventory, checked against web sources by language-model agents. Nobody has audited it by hand, so some records will be wrong. Data center results are a test, and look better than they should because their labels come from the same satellite.</p>
+    <p class="cap">Contains modified Copernicus Sentinel data 2016–2026. Aerial photos: USDA NAIP. Map imagery: USGS The National Map. Bridges: FHWA National Bridge Inventory. Data center labels: Google and World Resources Institute, Dynamic World (CC BY 4.0). Data center locations: © OpenStreetMap contributors.</p>
+  </dialog>
+</main>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="app.js"></script>
 </body>
 </html>

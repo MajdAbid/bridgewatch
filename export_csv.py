@@ -1,4 +1,4 @@
-"""One portable file: data/projectwatch.csv, one row per monitored site with its labels and the model's outputs.
+"""One portable file: data/bridgewatch.csv, one row per monitored site with its labels and the model's outputs.
   kind = bridge             1,592 NBI bridges (labels/bridges.csv + bridge_labels.csv): the benchmark
          reference project  30 large New York-area projects with press-release timelines (labels/timelines.json)
          data center        119 Northern Virginia data centers, labelled from Dynamic World (labels/datacenters.csv)
@@ -7,7 +7,7 @@ import csv, json, re
 from pathlib import Path
 from fetch_naip import SITES
 
-L, OUT = Path(__file__).parent / "labels", Path(__file__).parent / "data" / "projectwatch.csv"
+L, OUT = Path(__file__).parent / "labels", Path(__file__).parent / "data" / "bridgewatch.csv"
 YEARS = range(2016, 2027)
 COLS = ["site", "kind", "name", "state", "lat", "lon", "cv_block", "label", "label_source", "work_type", "start", "end", "confidence",
         "sources", "length_m", "carries", "crosses", "year_built", "year_reconstructed", "nbi_class", "has_imagery",
