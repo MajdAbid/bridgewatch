@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bridgewatch: bridge construction seen from space</title>
+<meta name="description" content="A map of 1,736 US bridges and building sites, with satellite and aerial pictures showing when work happened, 2016 to 2026.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='6.7' y='6.7' width='18.6' height='18.6' rx='2' transform='rotate(45 16 16)' fill='%23f47b20' stroke='%23000' stroke-width='1.5'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app">
+  <div id="map" aria-label="Map of monitored sites"></div>
+
+  <aside id="panel">
+    <section id="browse">
+      <h1>Bridgewatch</h1>
+      <p class="intro">Bridge construction across the United States, found in free satellite pictures. Pick a site to see it change between 2016 and 2026.</p>
+      <label class="search"><span class="sr">Search by name or state</span>
+        <input id="q" type="search" placeholder="Search a bridge, road or state" autocomplete="off"></label>
+      <fieldset id="legend"><legend class="sr">Show sites by what was seen</legend></fieldset>
+      <label class="where">Where <select id="group">
+        <option value="">Everywhere</option>
+        <option value="Reference project">Large New York area projects</option>
+        <option value="NY/NJ/CT/PA bridge">Bridges in NY, NJ, CT and PA</option>
+        <option value="US bridge">Bridges in other states</option>
+        <option value="Data center (pilot)">Virginia data centers (test)</option>
+      </select></label>
+      <p id="count" role="status"></p>
+      <ol id="list"></ol>
+      <button id="more" class="plain">Show more sites</button>
+      <footer>
+        <button id="open-about" class="plain">How it works and how far to trust it</button>
+        <a href="https://github.com/MajdAbid/bridgewatch">Code and data</a>
+      </footer>
+    </section>
+
+    <section id="site" hidden>
+      <button id="back" class="plain">Back to all sites</button>
+      <header class="sign"><h2 id="s-name" tabindex="-1"></h2><p id="s-where"></p></header>
+      <p id="s-verdict"></p>
+
+      <div id="aerial">
+        <div class="swipe" id="swipe">
+          <img id="air-a" alt=""><img id="air-b" alt="">
+          <span class="date left" id="air-a-d"></span><span class="date right" id="air-b-d"></span>
+          <i class="handle" aria-hidden="true"></i>
+          <input id="swipe-r" type="range" min="0" max="100" value="50" aria-label="Compare the earliest and latest aerial photos">
+        </div>
+        <p class="cap">Aerial photos. Drag to compare. The box is the 400 m area the tool judges.</p>
+      </div>
+
+      <h3>Year by year</h3>
+      <div class="years">
+        <div class="frame"><div id="film" role="img"></div><b id="film-y"></b></div>
+        <div id="bars" role="group" aria-label="Choose a year"></div>
+        <div id="record"></div>
+      </div>
+      <p class="cap">Satellite photo for the chosen year (10 m per pixel). Taller bars mean work was more likely that year.</p>
+
+      <dl id="facts"></dl>
+
+      <details><summary>Where the ground changed</summary>
+        <div class="pair">
+          <figure><img id="chg" alt="Map of lasting change, coloured by the year it began"><div class="ramp years-ramp"></div><div class="ends"><span>2016</span><span>2026</span></div><figcaption>Lasting change found by the tool, by the year it began.</figcaption></figure>
+          <figure><img id="raw" alt="Map of how much the ground changed"><div class="ramp size-ramp"></div><div class="ends"><span>usual</span><span>6 times usual</span></div><figcaption>Size of the change from 2016–18 to 2023–25. Water is shaded blue.</figcaption></figure>
+        </div>
+      </details>
+      <details id="latest-d"><summary>Latest satellite photo</summary>
+        <div class="pair" id="latest"></div>
+      </details>
+      <p class="links"><a id="gmap" target="_blank" rel="noopener">Open in Google Maps</a><button id="copy" class="plain">Copy link to this site</button></p>
+    </section>
+  </aside>
+
+  <dialog id="about">
+    <button id="close-about" class="plain">Close</button>
+    <h2>How it works and how far to trust it</h2>
+    <p>Bridgewatch compares ten years of free Sentinel-1 and Sentinel-2 satellite pictures of each site and looks for ground that changed and stayed changed. A model then scores how much that change looks like construction, and in which years. It was tested on 1,391 bridges where public records say whether work took place.</p>
+    <table>
+      <tr><th>New bridges</th><td>About 19 in 20 are picked up.</td></tr>
+      <tr><th>Repairs and deck work</th><td>Mostly missed. Only about 1 in 3 get a strong flag, because a bridge deck is one to three pixels wide.</td></tr>
+      <tr><th>Strong flags</th><td>About 9 in 10 are real construction. In New York, New Jersey, Connecticut and Pennsylvania it is about 7 in 10.</td></tr>
+      <tr><th>Start year</th><td>Right to within a year about half the time.</td></tr>
+      <tr><th>Work under way</th><td>About half of ongoing projects show up. About 1 in 10 finished bridges are wrongly shown as under way.</td></tr>
+    </table>
+    <p>This is a research project and a snapshot, not a live feed: the pictures run to October 2026. The large map uses USGS imagery, which can be older than the photos beside it. Look at the photos before relying on a flag, and do not use it for safety decisions.</p>
+    <p>The record of which bridges had work comes from the National Bridge Inventory, checked against web sources by language-model agents. Nobody has audited it by hand, so some records will be wrong. Data center results are a test, and look better than they should because their labels come from the same satellite.</p>
+    <p class="cap">Contains modified Copernicus Sentinel data 2016–2026. Aerial photos: USDA NAIP. Map imagery: USGS The National Map. Bridges: FHWA National Bridge Inventory. Data center labels: Google and World Resources Institute, Dynamic World (CC BY 4.0). Data center locations: © OpenStreetMap contributors.</p>
+  </dialog>
+</main>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
